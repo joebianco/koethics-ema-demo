@@ -1,0 +1,30 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 393 ms
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 25 text nodes — 10 headings, 0 eyebrows, 5 CTAs, 10 body; 0 img
+  build: 25 text nodes — 1 headings, 0 eyebrows, 5 CTAs, 19 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 20 / build 20
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  build: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "footer"
+  source: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  build: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 9 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 9 · accepted 🟢 0 (owner 0, auto 0) · advisory 0
+  🟡 ROLE DOWNGRADE [main]: "What is EthicsPoint?" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "Can I remain anonymous if I file a repor" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "What happens when I report a concern?" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "How long does the investigation process " is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "Will I be informed about the outcome of " is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "What protections are in place against re" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "What if I lose my Report Key or forget t" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "Privacy Notices" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.
+  🟡 ROLE DOWNGRADE [main]: "What is CodeGPT?" is a heading in the source but body in build, same look — the outline lost it; restore the heading element.

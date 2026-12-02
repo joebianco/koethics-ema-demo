@@ -1,0 +1,201 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-01T00:24:00.812Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-01T00:24:00.812Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "domain-media-en-gui-51294-compliance-html",
+    "domain-media-es-gui-51294-compliance-html",
+    "domain-media-en-gui-51294-faq-html",
+    "domain-media-es-gui-51294-faq-html",
+    "domain-media-en-gui-51294-index-html",
+    "domain-media-es-gui-51294-index-html",
+    "domain-media-en-gui-51294-report-html",
+    "domain-media-es-gui-51294-report-html",
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "path": "/domain/media/en/gui/51294/compliance",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "compliance-tiles",
+          "edsBlockName": "compliance-tiles"
+        },
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "domain-media-es-gui-51294-compliance-html",
+      "path": "/domain/media/es/gui/51294/compliance",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "compliance-tiles",
+          "edsBlockName": "compliance-tiles",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        },
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "path": "/domain/media/en/gui/51294/faq",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "faq",
+          "edsBlockName": "faq"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-es-gui-51294-faq-html",
+      "path": "/domain/media/es/gui/51294/faq",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "faq",
+          "edsBlockName": "faq",
+          "convertedBy": "domain-media-en-gui-51294-faq-html"
+        },
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-en-gui-51294-index-html",
+      "path": "/domain/media/en/gui/51294",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hotline-banner",
+          "edsBlockName": "hotline-banner"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-es-gui-51294-index-html",
+      "path": "/domain/media/es/gui/51294",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "hotline-banner",
+          "edsBlockName": "hotline-banner",
+          "convertedBy": "domain-media-en-gui-51294-index-html"
+        },
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-en-gui-51294-report-html",
+      "path": "/domain/media/en/gui/51294/report",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "report-cards",
+          "edsBlockName": "report-cards"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "domain-media-es-gui-51294-report-html",
+      "path": "/domain/media/es/gui/51294/report",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "report-cards",
+          "edsBlockName": "report-cards",
+          "convertedBy": "domain-media-en-gui-51294-report-html"
+        },
+        {
+          "id": "bottom-logo",
+          "edsBlockName": "bottom-logo",
+          "convertedBy": "domain-media-en-gui-51294-compliance-html"
+        }
+      ]
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "portal-forms",
+          "edsBlockName": "portal-forms"
+        },
+        {
+          "id": "portal-intro",
+          "edsBlockName": "portal-intro"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

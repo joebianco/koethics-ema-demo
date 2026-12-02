@@ -1,0 +1,6218 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-30T23:33:06.716Z",
+    "script": "style-census.mjs",
+    "readArtifacts": [
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+      "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+      "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+      "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+      "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+      "https://secure.ethicspoint.com/domain/en/default_reporter.asp"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "userAgent": "browser-default",
+    "synthesizedInputs": [],
+    "failed": []
+  },
+  "pages": {
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 109,
+          "visible": 52
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Attention: This site is maintained by a…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Disclosures and Approvals Make disclosu…",
+            "selector": "#complianceSection > a",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 105,
+              "w": 360,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "10px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1095,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(1)",
+            "rect": {
+              "x": 10,
+              "y": 115,
+              "w": 340,
+              "h": 440
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(2)",
+            "rect": {
+              "x": 10,
+              "y": 555,
+              "w": 340,
+              "h": 440
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 4,
+            "area": 258400,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 7,
+            "area": 258625,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 11,
+            "sources": [
+              "#speak",
+              "#epAttention",
+              "#epAttention > strong"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 109,
+          "visible": 59
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Attention: This site is maintained by a…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Disclosures and Approvals Make disclosu…",
+            "selector": "#complianceSection > a",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 20,
+              "y": 108,
+              "w": 1400,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1098,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(1)",
+            "rect": {
+              "x": 20,
+              "y": 138,
+              "w": 1400,
+              "h": 230
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(2)",
+            "rect": {
+              "x": 20,
+              "y": 368,
+              "w": 1400,
+              "h": 230
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 4,
+            "area": 340480,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 340480,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 16,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 123,
+          "visible": 54
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "Frequently Asked Questions",
+            "selector": "main > div > h1",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What is EthicsPoint?",
+            "selector": "main > div > div:nth-of-type(1) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Can I remain anonymous if I file a repo…",
+            "selector": "main > div > div:nth-of-type(2) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What happens when I report a concern?",
+            "selector": "main > div > div:nth-of-type(3) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "How long does the investigation process…",
+            "selector": "main > div > div:nth-of-type(4) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Will I be informed about the outcome of…",
+            "selector": "main > div > div:nth-of-type(5) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What protections are in place against r…",
+            "selector": "main > div > div:nth-of-type(6) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What if I lose my Report Key or forget …",
+            "selector": "main > div > div:nth-of-type(7) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Privacy Notices",
+            "selector": "main > div > div:nth-of-type(8) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What is CodeGPT?",
+            "selector": "main > div > div:nth-of-type(9) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [],
+        "links": [],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 18,
+              "y": 105,
+              "w": 324,
+              "h": 1358
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1523,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div",
+            "rect": {
+              "x": 18,
+              "y": 135,
+              "w": 324,
+              "h": 1258
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "10px 25px",
+            "maxWidth": "none",
+            "borderRadius": "20px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 1,
+            "area": 407592,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 407817,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 11,
+            "sources": [
+              "#speak",
+              "#epAttention",
+              "#epAttention > strong"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 10,
+            "sources": [
+              "main > div > h1",
+              "main > div > div:nth-of-type(1) > h2",
+              "main > div > div:nth-of-type(2) > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(210, 210, 215)",
+            "count": 9,
+            "sources": [
+              "main > div > div:nth-of-type(1)",
+              "main > div > div:nth-of-type(2)",
+              "main > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 123,
+          "visible": 61
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "Frequently Asked Questions",
+            "selector": "main > div > h1",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What is EthicsPoint?",
+            "selector": "main > div > div:nth-of-type(1) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Can I remain anonymous if I file a repo…",
+            "selector": "main > div > div:nth-of-type(2) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What happens when I report a concern?",
+            "selector": "main > div > div:nth-of-type(3) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "How long does the investigation process…",
+            "selector": "main > div > div:nth-of-type(4) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Will I be informed about the outcome of…",
+            "selector": "main > div > div:nth-of-type(5) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What protections are in place against r…",
+            "selector": "main > div > div:nth-of-type(6) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What if I lose my Report Key or forget …",
+            "selector": "main > div > div:nth-of-type(7) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Privacy Notices",
+            "selector": "main > div > div:nth-of-type(8) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "What is CodeGPT?",
+            "selector": "main > div > div:nth-of-type(9) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [],
+        "links": [],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 220,
+              "y": 108,
+              "w": 1000,
+              "h": 880
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1048,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div",
+            "rect": {
+              "x": 220,
+              "y": 138,
+              "w": 1000,
+              "h": 780
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "10px 25px",
+            "maxWidth": "none",
+            "borderRadius": "20px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 1,
+            "area": 780000,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "area": 780000,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 16,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 10,
+            "sources": [
+              "main > div > h1",
+              "main > div > div:nth-of-type(1) > h2",
+              "main > div > div:nth-of-type(2) > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(210, 210, 215)",
+            "count": 9,
+            "sources": [
+              "main > div > div:nth-of-type(1)",
+              "main > div > div:nth-of-type(2)",
+              "main > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 100,
+          "visible": 43
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Attention: This site is maintained by a…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Report a Concern Click here to file a r…",
+            "selector": "body > banner > div > div > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Privacy Statement",
+            "selector": "#epNAVEXFooter > table > tbody > tr > td > div:nth-of-type(2) > span:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1065,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 3,
+            "area": 97200,
+            "sources": [
+              "body > banner > div > div > a:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2)",
+              "body > banner > div > div > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 6,
+            "area": 229680,
+            "sources": [
+              "header",
+              "#navBg",
+              "body > banner > div > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 3,
+            "area": 225,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 15,
+            "sources": [
+              "#speak",
+              "body > banner > div > div > a:nth-of-type(1) > span:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2) > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 100,
+          "visible": 50
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Attention: This site is maintained by a…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Home",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Report a Concern Click here to file a r…",
+            "selector": "body > banner > div > div > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Privacy Statement",
+            "selector": "#epNAVEXFooter > table > tbody > tr > td > div:nth-of-type(2) > span:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1068,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 3,
+            "area": 105000,
+            "sources": [
+              "body > banner > div > div > a:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2)",
+              "body > banner > div > div > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 6,
+            "area": 549960,
+            "sources": [
+              "header",
+              "#navBg",
+              "body > banner > div > div > a:nth-of-type(1)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 20,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 99,
+          "visible": 45
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Report a Concern Online",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Report a Concern by Phone",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Report confidentially and anonymously o…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Report confidentially and anonymously b…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Report Online",
+            "selector": "#reportSection > span > a",
+            "count": 2,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 105,
+              "w": 360,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "10px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1065,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section",
+            "rect": {
+              "x": 10,
+              "y": 115,
+              "w": 340,
+              "h": 625
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "50px",
+            "count": 4,
+            "area": 55508,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span > a",
+              "#reportSection > span"
+            ]
+          },
+          {
+            "value": "20px",
+            "count": 2,
+            "area": 185300,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "220px",
+            "count": 2,
+            "area": 61248,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 5,
+            "area": 185525,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 2,
+            "area": 27754,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 13,
+            "sources": [
+              "#speak",
+              "#reportSection > span > a",
+              "#reportSection > span > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > p",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 99,
+          "visible": 52
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "Speak Up. Your Voice Matters.",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Report a Concern Online",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Report a Concern by Phone",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Report confidentially and anonymously o…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Report confidentially and anonymously b…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Report Online",
+            "selector": "#reportSection > span > a",
+            "count": 2,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 20,
+              "y": 108,
+              "w": 1400,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1068,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section",
+            "rect": {
+              "x": 20,
+              "y": 138,
+              "w": 1400,
+              "h": 276
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "50px",
+            "count": 4,
+            "area": 45706,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span > a",
+              "#reportSection > span"
+            ]
+          },
+          {
+            "value": "20px",
+            "count": 2,
+            "area": 278208,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "220px",
+            "count": 2,
+            "area": 88862,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 2,
+            "area": 278208,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 2,
+            "area": 22853,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 18,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > p",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 109,
+          "visible": 52
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Atención: Este sitio es mantenido por u…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Divulgaciones y aprobaciones Realice la…",
+            "selector": "#complianceSection > a",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 105,
+              "w": 360,
+              "h": 988
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "10px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1183,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(1)",
+            "rect": {
+              "x": 10,
+              "y": 115,
+              "w": 340,
+              "h": 528
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(2)",
+            "rect": {
+              "x": 10,
+              "y": 643,
+              "w": 340,
+              "h": 440
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 4,
+            "area": 288320,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 7,
+            "area": 288545,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 11,
+            "sources": [
+              "#speak",
+              "#epAttention",
+              "#epAttention > strong"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 109,
+          "visible": 59
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Atención: Este sitio es mantenido por u…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Divulgaciones y aprobaciones Realice la…",
+            "selector": "#complianceSection > a",
+            "count": 4,
+            "color": "rgb(0, 0, 0)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "borderColor": "rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 20,
+              "y": 108,
+              "w": 1400,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1098,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(1)",
+            "rect": {
+              "x": 20,
+              "y": 138,
+              "w": 1400,
+              "h": 240
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section:nth-of-type(2)",
+            "rect": {
+              "x": 20,
+              "y": 378,
+              "w": 1400,
+              "h": 230
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 4,
+            "area": 349440,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 349440,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 16,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)",
+              "#complianceSection > a > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#complianceSection",
+              "#complianceSection",
+              "#complianceSection"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 123,
+          "visible": 54
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "Preguntas frecuentes",
+            "selector": "main > div > h1",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué es EthicsPoint?",
+            "selector": "main > div > div:nth-of-type(1) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Puedo permanecer anónimo si presento u…",
+            "selector": "main > div > div:nth-of-type(2) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué sucede cuando denuncio una inquiet…",
+            "selector": "main > div > div:nth-of-type(3) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Cuánto dura el proceso de investigació…",
+            "selector": "main > div > div:nth-of-type(4) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Se me informará el resultado de una in…",
+            "selector": "main > div > div:nth-of-type(5) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué protecciones se encuentran impleme…",
+            "selector": "main > div > div:nth-of-type(6) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué pasa si pierdo la clave de denunci…",
+            "selector": "main > div > div:nth-of-type(7) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Avisos de privacidad",
+            "selector": "main > div > div:nth-of-type(8) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué es CodeGPT?",
+            "selector": "main > div > div:nth-of-type(9) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [],
+        "links": [],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 18,
+              "y": 105,
+              "w": 324,
+              "h": 1481
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1646,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div",
+            "rect": {
+              "x": 18,
+              "y": 135,
+              "w": 324,
+              "h": 1381
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "10px 25px",
+            "maxWidth": "none",
+            "borderRadius": "20px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 1,
+            "area": 447444,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 4,
+            "area": 447669,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 11,
+            "sources": [
+              "#speak",
+              "#epAttention",
+              "#epAttention > strong"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 10,
+            "sources": [
+              "main > div > h1",
+              "main > div > div:nth-of-type(1) > h2",
+              "main > div > div:nth-of-type(2) > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(210, 210, 215)",
+            "count": 9,
+            "sources": [
+              "main > div > div:nth-of-type(1)",
+              "main > div > div:nth-of-type(2)",
+              "main > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 123,
+          "visible": 61
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h1",
+            "text": "Preguntas frecuentes",
+            "selector": "main > div > h1",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué es EthicsPoint?",
+            "selector": "main > div > div:nth-of-type(1) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Puedo permanecer anónimo si presento u…",
+            "selector": "main > div > div:nth-of-type(2) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué sucede cuando denuncio una inquiet…",
+            "selector": "main > div > div:nth-of-type(3) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Cuánto dura el proceso de investigació…",
+            "selector": "main > div > div:nth-of-type(4) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Se me informará el resultado de una in…",
+            "selector": "main > div > div:nth-of-type(5) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué protecciones se encuentran impleme…",
+            "selector": "main > div > div:nth-of-type(6) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué pasa si pierdo la clave de denunci…",
+            "selector": "main > div > div:nth-of-type(7) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Avisos de privacidad",
+            "selector": "main > div > div:nth-of-type(8) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "¿Qué es CodeGPT?",
+            "selector": "main > div > div:nth-of-type(9) > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [],
+        "buttons": [],
+        "links": [],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 220,
+              "y": 108,
+              "w": 1000,
+              "h": 908
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1076,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > div",
+            "rect": {
+              "x": 220,
+              "y": 138,
+              "w": 1000,
+              "h": 808
+            },
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "10px 25px",
+            "maxWidth": "none",
+            "borderRadius": "20px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 1,
+            "area": 808000,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 1,
+            "area": 808000,
+            "sources": [
+              "main > div"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 16,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 10,
+            "sources": [
+              "main > div > h1",
+              "main > div > div:nth-of-type(1) > h2",
+              "main > div > div:nth-of-type(2) > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(210, 210, 215)",
+            "count": 9,
+            "sources": [
+              "main > div > div:nth-of-type(1)",
+              "main > div > div:nth-of-type(2)",
+              "main > div > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 100,
+          "visible": 43
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Atención: Este sitio es mantenido por u…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Denunciar una irregularidad Haga clic a…",
+            "selector": "body > banner > div > div > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Privacy Statement",
+            "selector": "#epNAVEXFooter > table > tbody > tr > td > div:nth-of-type(2) > span:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1065,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 3,
+            "area": 97200,
+            "sources": [
+              "body > banner > div > div > a:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2)",
+              "body > banner > div > div > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 6,
+            "area": 229680,
+            "sources": [
+              "header",
+              "#navBg",
+              "body > banner > div > div > a:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 3,
+            "area": 225,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 15,
+            "sources": [
+              "#speak",
+              "body > banner > div > div > a:nth-of-type(1) > span:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2) > span:nth-of-type(1)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 100,
+          "visible": 50
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Atención: Este sitio es mantenido por u…",
+            "selector": "#epAttention",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Inicio",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "600",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Denunciar una irregularidad Haga clic a…",
+            "selector": "body > banner > div > div > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          },
+          {
+            "text": "Privacy Statement",
+            "selector": "#epNAVEXFooter > table > tbody > tr > td > div:nth-of-type(2) > span:nth-of-type(1) > a",
+            "count": 4,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "underline",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(51, 51, 51)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1068,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "20px",
+            "count": 3,
+            "area": 105000,
+            "sources": [
+              "body > banner > div > div > a:nth-of-type(1)",
+              "body > banner > div > div > a:nth-of-type(2)",
+              "body > banner > div > div > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 6,
+            "area": 549960,
+            "sources": [
+              "header",
+              "#navBg",
+              "body > banner > div > div > a:nth-of-type(1)"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 20,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html": {
+      "360": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 99,
+          "visible": 45
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Denunciar una inquietud en línea",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Denunciar una inquietud por teléfono",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Presente una denuncia en línea de maner…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Presente una denuncia por teléfono de m…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Presentar una denuncia en línea",
+            "selector": "#reportSection > span > a",
+            "count": 2,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 105
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 121,
+              "y": 0,
+              "w": 239,
+              "h": 70
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "relative",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 0,
+              "y": 105,
+              "w": 360,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "10px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1065,
+              "w": 360,
+              "h": 193
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section",
+            "rect": {
+              "x": 10,
+              "y": 115,
+              "w": 340,
+              "h": 748
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "50px",
+            "count": 4,
+            "area": 89320,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span > a",
+              "#reportSection > span"
+            ]
+          },
+          {
+            "value": "20px",
+            "count": 2,
+            "area": 227120,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "220px",
+            "count": 2,
+            "area": 70180,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 3600,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 5,
+            "area": 227345,
+            "sources": [
+              "nav > div:nth-of-type(1) > div:nth-of-type(1)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(2)",
+              "nav > div:nth-of-type(1) > div:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 132480,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 2,
+            "area": 44660,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 13,
+            "sources": [
+              "#speak",
+              "#reportSection > span > a",
+              "#reportSection > span > a"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > p",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html"
+      },
+      "1440": {
+        "title": "EthicsPoint - The Coca-Cola Company",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 99,
+          "visible": 52
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "No se quede callado. Su voz es importan…",
+            "selector": "#speak",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)"
+          },
+          {
+            "tag": "h2",
+            "text": "Denunciar una inquietud en línea",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "h2",
+            "text": "Denunciar una inquietud por teléfono",
+            "selector": "#reportSection > h2",
+            "fontFamily": "UnityBold, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "Presente una denuncia en línea de maner…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          },
+          {
+            "tag": "p",
+            "text": "Presente una denuncia por teléfono de m…",
+            "selector": "#reportSection > p",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(0, 0, 0)"
+          }
+        ],
+        "buttons": [],
+        "links": [
+          {
+            "text": "Presentar una denuncia en línea",
+            "selector": "#reportSection > span > a",
+            "count": 2,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [
+          {
+            "matched": "header",
+            "selector": "header",
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 108
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "nav",
+            "selector": "nav",
+            "rect": {
+              "x": 347,
+              "y": 0,
+              "w": 1000,
+              "h": 73
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "20px"
+          },
+          {
+            "matched": "main",
+            "selector": "main",
+            "rect": {
+              "x": 20,
+              "y": 108,
+              "w": 1400,
+              "h": 900
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "30px 0px 70px",
+            "maxWidth": "1400px",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          },
+          {
+            "matched": "footer",
+            "selector": "footer",
+            "rect": {
+              "x": 0,
+              "y": 1068,
+              "w": 1440,
+              "h": 128
+            },
+            "backgroundColor": "rgb(0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "14px"
+          },
+          {
+            "matched": "main > *",
+            "selector": "main > section",
+            "rect": {
+              "x": 20,
+              "y": 138,
+              "w": 1400,
+              "h": 276
+            },
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "20px 0px",
+            "maxWidth": "none",
+            "borderRadius": "0px",
+            "boxShadow": "none",
+            "position": "static",
+            "fontFamily": "UnityRegular, sans-serif",
+            "fontSize": "16px"
+          }
+        ],
+        "radii": [
+          {
+            "value": "50px",
+            "count": 4,
+            "area": 71342,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span > a",
+              "#reportSection > span"
+            ]
+          },
+          {
+            "value": "20px",
+            "count": 2,
+            "area": 278208,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "220px",
+            "count": 2,
+            "area": 88862,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "shadows": [],
+        "gradients": [
+          {
+            "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+            "count": 1,
+            "area": 14400,
+            "sources": [
+              "body > hr"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 3,
+            "area": 444960,
+            "sources": [
+              "header",
+              "#navBg",
+              "footer"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 2,
+            "area": 278208,
+            "sources": [
+              "#reportSection",
+              "#reportSection"
+            ]
+          },
+          {
+            "value": "rgb(244, 0, 0)",
+            "count": 2,
+            "area": 35671,
+            "sources": [
+              "#reportSection > span",
+              "#reportSection > span"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 18,
+            "sources": [
+              "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(2)",
+              "nav > div:nth-of-type(2) > a:nth-of-type(3)"
+            ]
+          },
+          {
+            "value": "rgb(0, 0, 0)",
+            "count": 4,
+            "sources": [
+              "#reportSection > h2",
+              "#reportSection > p",
+              "#reportSection > h2"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(128, 128, 128)",
+            "count": 1,
+            "sources": [
+              "header > hr"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [
+          {
+            "family": "UnityRegular",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityBold",
+            "weight": "normal",
+            "style": "normal",
+            "status": "loaded"
+          },
+          {
+            "family": "UnityItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          },
+          {
+            "family": "UnityBoldItalic",
+            "weight": "normal",
+            "style": "normal",
+            "status": "unloaded"
+          }
+        ],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html"
+      }
+    },
+    "https://secure.ethicspoint.com/domain/en/default_reporter.asp": {
+      "360": {
+        "title": "NAVEX - Incident Reporting",
+        "viewport": {
+          "width": 360,
+          "height": 900
+        },
+        "elements": {
+          "total": 318,
+          "visible": 81
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "File a New Report via EthicsPoint®",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+            "fontFamily": "Helvetica, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(245, 124, 32)"
+          },
+          {
+            "tag": "h1",
+            "text": "Follow-up on an Existing Report",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1",
+            "fontFamily": "Helvetica, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(245, 124, 32)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "NAVEX's goal is to ensure that you can …",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          },
+          {
+            "tag": "p",
+            "text": "We strive to make reporting issues and …",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(4)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          },
+          {
+            "tag": "p",
+            "text": "After submitting your report, you'll be…",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(5)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Submit",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+            "count": 2,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(110, 52, 4)",
+            "borderRadius": "4px",
+            "padding": "8.5px 18px",
+            "border": "1px solid rgb(65, 64, 66)",
+            "borderColor": "rgb(65, 64, 66)",
+            "boxShadow": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+            "fontFamily": "helvetica, serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(78, 97, 41)",
+              "borderColor": "rgb(167, 168, 144)",
+              "boxShadow": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Privacy Statement",
+            "selector": "#footer > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [],
+        "radii": [
+          {
+            "value": "4px",
+            "count": 5,
+            "area": 35212,
+            "sources": [
+              "#CompanyName",
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "#username"
+            ]
+          },
+          {
+            "value": "8px",
+            "count": 2,
+            "area": 158346,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(0, 0, 0, 0.7) 0px 0px 0px 0px inset",
+            "count": 3,
+            "sources": [
+              "#CompanyName",
+              "#username",
+              "#password"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.9) 0px 1px 2px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 0px inset",
+            "count": 2,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+            "count": 2,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "-webkit-linear-gradient(top, rgb(255, 255, 255), rgb(170, 170, 170))",
+            "count": 2,
+            "area": 158346,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "-webkit-linear-gradient(top, rgb(255, 207, 171), rgb(245, 124, 32))",
+            "count": 2,
+            "area": 5710,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          },
+          {
+            "value": "linear-gradient(rgb(170, 170, 170), rgb(65, 64, 66))",
+            "count": 1,
+            "area": 56100,
+            "sources": [
+              "#footer"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(240, 240, 240)",
+            "count": 3,
+            "area": 29502,
+            "sources": [
+              "#CompanyName",
+              "#username",
+              "#password"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 2,
+            "area": 1126770,
+            "sources": [
+              "#page",
+              "#feature"
+            ]
+          },
+          {
+            "value": "rgb(35, 35, 35)",
+            "count": 1,
+            "area": 277560,
+            "sources": [
+              "body"
+            ]
+          },
+          {
+            "value": "rgb(0, 56, 99)",
+            "count": 1,
+            "area": 56100,
+            "sources": [
+              "#footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(51, 51, 51)",
+            "count": 7,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(4)",
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > ol > li:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(245, 124, 32)",
+            "count": 5,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+              "#companyform > table > tbody > tr:nth-of-type(1) > td > span > label",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 5,
+            "sources": [
+              "#footer > div > div:nth-of-type(2)",
+              "#footer > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#footer > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(245, 126, 32)",
+            "count": 1,
+            "sources": [
+              "#tagline"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(170, 170, 170)",
+            "count": 5,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#CompanyName",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "rgb(65, 64, 66)",
+            "count": 2,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/en/default_reporter.asp"
+      },
+      "1440": {
+        "title": "NAVEX - Incident Reporting",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "elements": {
+          "total": 318,
+          "visible": 81
+        },
+        "occluders": [],
+        "headings": [
+          {
+            "tag": "h1",
+            "text": "File a New Report via EthicsPoint®",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+            "fontFamily": "Helvetica, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(245, 124, 32)"
+          },
+          {
+            "tag": "h1",
+            "text": "Follow-up on an Existing Report",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1",
+            "fontFamily": "Helvetica, Arial, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "700",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(245, 124, 32)"
+          }
+        ],
+        "text": [
+          {
+            "tag": "p",
+            "text": "NAVEX's goal is to ensure that you can …",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          },
+          {
+            "tag": "p",
+            "text": "We strive to make reporting issues and …",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(4)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          },
+          {
+            "tag": "p",
+            "text": "After submitting your report, you'll be…",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(5)",
+            "fontFamily": "Arial, Helvetica, sans-serif",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16px",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(51, 51, 51)"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "Submit",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+            "count": 2,
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(110, 52, 4)",
+            "borderRadius": "4px",
+            "padding": "8.5px 18px",
+            "border": "1px solid rgb(65, 64, 66)",
+            "borderColor": "rgb(65, 64, 66)",
+            "boxShadow": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+            "fontFamily": "helvetica, serif",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(78, 97, 41)",
+              "borderColor": "rgb(167, 168, 144)",
+              "boxShadow": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+              "changed": true
+            }
+          }
+        ],
+        "links": [
+          {
+            "text": "Privacy Statement",
+            "selector": "#footer > div > div:nth-of-type(2) > a:nth-of-type(1)",
+            "count": 3,
+            "color": "rgb(255, 255, 255)",
+            "textDecoration": "none",
+            "fontWeight": "400",
+            "hover": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "borderColor": "rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "changed": true
+            }
+          }
+        ],
+        "surfaces": [],
+        "radii": [
+          {
+            "value": "4px",
+            "count": 5,
+            "area": 35212,
+            "sources": [
+              "#CompanyName",
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "#username"
+            ]
+          },
+          {
+            "value": "8px",
+            "count": 2,
+            "area": 158346,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          }
+        ],
+        "shadows": [
+          {
+            "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(0, 0, 0, 0.7) 0px 0px 0px 0px inset",
+            "count": 3,
+            "sources": [
+              "#CompanyName",
+              "#username",
+              "#password"
+            ]
+          },
+          {
+            "value": "rgba(0, 0, 0, 0.9) 0px 1px 2px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 0px inset",
+            "count": 2,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+            "count": 2,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          }
+        ],
+        "gradients": [
+          {
+            "value": "-webkit-linear-gradient(top, rgb(255, 255, 255), rgb(170, 170, 170))",
+            "count": 2,
+            "area": 158346,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "-webkit-linear-gradient(top, rgb(255, 207, 171), rgb(245, 124, 32))",
+            "count": 2,
+            "area": 5710,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          },
+          {
+            "value": "linear-gradient(rgb(170, 170, 170), rgb(65, 64, 66))",
+            "count": 1,
+            "area": 56100,
+            "sources": [
+              "#footer"
+            ]
+          }
+        ],
+        "bgColors": [
+          {
+            "value": "rgb(240, 240, 240)",
+            "count": 3,
+            "area": 29502,
+            "sources": [
+              "#CompanyName",
+              "#username",
+              "#password"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 2,
+            "area": 1126770,
+            "sources": [
+              "#page",
+              "#feature"
+            ]
+          },
+          {
+            "value": "rgb(35, 35, 35)",
+            "count": 1,
+            "area": 1110240,
+            "sources": [
+              "body"
+            ]
+          },
+          {
+            "value": "rgb(0, 56, 99)",
+            "count": 1,
+            "area": 56100,
+            "sources": [
+              "#footer"
+            ]
+          }
+        ],
+        "textColors": [
+          {
+            "value": "rgb(51, 51, 51)",
+            "count": 7,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(4)",
+              "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > ol > li:nth-of-type(1)"
+            ]
+          },
+          {
+            "value": "rgb(245, 124, 32)",
+            "count": 5,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+              "#companyform > table > tbody > tr:nth-of-type(1) > td > span > label",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1"
+            ]
+          },
+          {
+            "value": "rgb(255, 255, 255)",
+            "count": 5,
+            "sources": [
+              "#footer > div > div:nth-of-type(2)",
+              "#footer > div > div:nth-of-type(2) > a:nth-of-type(1)",
+              "#footer > div > div:nth-of-type(2) > a:nth-of-type(2)"
+            ]
+          },
+          {
+            "value": "rgb(245, 126, 32)",
+            "count": 1,
+            "sources": [
+              "#tagline"
+            ]
+          }
+        ],
+        "borderColors": [
+          {
+            "value": "rgb(170, 170, 170)",
+            "count": 5,
+            "sources": [
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+              "#CompanyName",
+              "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            ]
+          },
+          {
+            "value": "rgb(65, 64, 66)",
+            "count": 2,
+            "sources": [
+              "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+              "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            ]
+          }
+        ],
+        "customProps": {},
+        "fonts": [],
+        "logoCandidates": [],
+        "iconFont": null,
+        "consent": {
+          "dismissed": null
+        },
+        "finalUrl": "https://secure.ethicspoint.com/domain/en/default_reporter.asp"
+      }
+    }
+  },
+  "aggregate": {
+    "counts": {
+      "pages": 9,
+      "widths": [
+        360,
+        1440
+      ],
+      "measurements": 18
+    },
+    "colors": [
+      {
+        "hex": "#ffffff",
+        "values": [
+          "rgb(255, 255, 255)"
+        ],
+        "weight": 372,
+        "bgArea": 6903852,
+        "by": {
+          "text": 250,
+          "background": 56,
+          "link": 50,
+          "heading": 16
+        },
+        "roles": [
+          "background",
+          "text"
+        ],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+            "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#000000",
+        "values": [
+          "rgb(0, 0, 0)"
+        ],
+        "weight": 196,
+        "bgArea": 5023920,
+        "by": {
+          "text": 72,
+          "background": 60,
+          "link": 16,
+          "heading": 48
+        },
+        "roles": [
+          "surface",
+          "heading"
+        ],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+            "selector": "main > div > h1",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+            "selector": "main > div > h1",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+            "selector": "header",
+            "prop": "background"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+            "selector": "header",
+            "prop": "background"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+            "selector": "#complianceSection > a",
+            "prop": "link"
+          }
+        ]
+      },
+      {
+        "hex": "#d2d2d7",
+        "values": [
+          "rgb(210, 210, 215)"
+        ],
+        "weight": 36,
+        "by": {
+          "border": 36
+        },
+        "roles": [
+          "border"
+        ],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+            "selector": "main > div > div:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+            "selector": "main > div > div:nth-of-type(1)",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#414042",
+        "values": [
+          "rgb(65, 64, 66)"
+        ],
+        "weight": 8,
+        "by": {
+          "border": 4,
+          "button-border": 4
+        },
+        "roles": [
+          "accent"
+        ],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+            "prop": "button-border"
+          }
+        ]
+      },
+      {
+        "hex": "#f40000",
+        "values": [
+          "rgb(244, 0, 0)"
+        ],
+        "weight": 24,
+        "bgArea": 130938,
+        "by": {
+          "border": 16,
+          "background": 8
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+            "selector": "#complianceSection",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+            "selector": "#complianceSection",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+            "selector": "#reportSection > span",
+            "prop": "background"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+            "selector": "#reportSection > span",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#808080",
+        "values": [
+          "rgb(128, 128, 128)"
+        ],
+        "weight": 16,
+        "by": {
+          "border": 16
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+            "selector": "header > hr",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+            "selector": "header > hr",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+            "selector": "header > hr",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+            "selector": "header > hr",
+            "prop": "border"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+            "selector": "header > hr",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#f57c20",
+        "values": [
+          "rgb(245, 124, 32)",
+          "rgb(245, 126, 32)"
+        ],
+        "weight": 16,
+        "by": {
+          "text": 12,
+          "heading": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+            "prop": "text"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+            "prop": "heading"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1",
+            "prop": "heading"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#tagline",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#333333",
+        "values": [
+          "rgb(51, 51, 51)"
+        ],
+        "weight": 14,
+        "by": {
+          "text": 14
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+            "prop": "text"
+          }
+        ]
+      },
+      {
+        "hex": "#aaaaaa",
+        "values": [
+          "rgb(170, 170, 170)"
+        ],
+        "weight": 10,
+        "by": {
+          "border": 10
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+            "prop": "border"
+          }
+        ]
+      },
+      {
+        "hex": "#f0f0f0",
+        "values": [
+          "rgb(240, 240, 240)"
+        ],
+        "weight": 6,
+        "bgArea": 59004,
+        "by": {
+          "background": 6
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#CompanyName",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#6e3404",
+        "values": [
+          "rgb(110, 52, 4)"
+        ],
+        "weight": 4,
+        "by": {
+          "button-text": 4
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+            "prop": "button-text"
+          }
+        ]
+      },
+      {
+        "hex": "#003863",
+        "values": [
+          "rgb(0, 56, 99)"
+        ],
+        "weight": 2,
+        "bgArea": 112200,
+        "by": {
+          "background": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#footer",
+            "prop": "background"
+          }
+        ]
+      },
+      {
+        "hex": "#232323",
+        "values": [
+          "rgb(35, 35, 35)"
+        ],
+        "weight": 2,
+        "bgArea": 1387800,
+        "by": {
+          "background": 2
+        },
+        "roles": [],
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "body",
+            "prop": "background"
+          }
+        ]
+      }
+    ],
+    "type": {
+      "families": [
+        {
+          "family": "UnityBold",
+          "count": 48,
+          "headings": 48,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "family": "UnityRegular",
+          "count": 32,
+          "headings": 16,
+          "text": 16,
+          "buttons": 0
+        },
+        {
+          "family": "Arial",
+          "count": 6,
+          "headings": 0,
+          "text": 6,
+          "buttons": 0
+        },
+        {
+          "family": "Helvetica",
+          "count": 4,
+          "headings": 4,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "family": "helvetica",
+          "count": 4,
+          "headings": 0,
+          "text": 0,
+          "buttons": 4
+        }
+      ],
+      "headingFamily": "UnityBold",
+      "bodyFamily": "UnityRegular",
+      "sizes": [
+        {
+          "px": 24,
+          "count": 28,
+          "headings": 28,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 20,
+          "count": 18,
+          "headings": 18,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 18,
+          "count": 6,
+          "headings": 6,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 16,
+          "count": 8,
+          "headings": 0,
+          "text": 8,
+          "buttons": 0
+        },
+        {
+          "px": 15,
+          "count": 16,
+          "headings": 16,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "px": 14,
+          "count": 12,
+          "headings": 0,
+          "text": 8,
+          "buttons": 4
+        },
+        {
+          "px": 12,
+          "count": 6,
+          "headings": 0,
+          "text": 6,
+          "buttons": 0
+        }
+      ],
+      "weights": [
+        {
+          "weight": "400",
+          "count": 70,
+          "headings": 44,
+          "text": 22,
+          "buttons": 4
+        },
+        {
+          "weight": "600",
+          "count": 16,
+          "headings": 16,
+          "text": 0,
+          "buttons": 0
+        },
+        {
+          "weight": "700",
+          "count": 8,
+          "headings": 8,
+          "text": 0,
+          "buttons": 0
+        }
+      ],
+      "levels": {
+        "h1": {
+          "fontSize": 15,
+          "fontWeight": "600",
+          "count": 16,
+          "score": 90
+        },
+        "h2": {
+          "fontSize": 24,
+          "fontWeight": "400",
+          "count": 26,
+          "score": 122.38
+        }
+      }
+    },
+    "motifs": {
+      "radius": {
+        "mode": "20px",
+        "areaMode": "20px",
+        "pill": null,
+        "values": [
+          {
+            "value": "20px",
+            "count": 40,
+            "area": 5052912,
+            "sources": [
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+                "selector": "#complianceSection"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+                "selector": "main > div"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+                "selector": "body > banner > div > div > a:nth-of-type(1)"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+                "selector": "body > banner > div > div > a:nth-of-type(2)"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+                "selector": "body > banner > div > div > a:nth-of-type(3)"
+              }
+            ]
+          },
+          {
+            "value": "50px",
+            "count": 16,
+            "area": 261876,
+            "sources": [
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+                "selector": "#reportSection > span"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+                "selector": "#reportSection > span > a"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+                "selector": "#reportSection > span"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+                "selector": "#reportSection > span > a"
+              }
+            ]
+          },
+          {
+            "value": "4px",
+            "count": 10,
+            "area": 70424,
+            "sources": [
+              {
+                "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+                "selector": "#CompanyName"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+                "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+                "selector": "#username"
+              }
+            ]
+          },
+          {
+            "value": "220px",
+            "count": 8,
+            "area": 309152,
+            "sources": [
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+                "selector": "#reportSection > h2"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+                "selector": "#reportSection > h2"
+              }
+            ]
+          },
+          {
+            "value": "8px",
+            "count": 4,
+            "area": 316692,
+            "sources": [
+              {
+                "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+                "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+              },
+              {
+                "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+                "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+              }
+            ]
+          }
+        ]
+      },
+      "shadows": [
+        {
+          "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(0, 0, 0, 0.7) 0px 0px 0px 0px inset",
+          "count": 6,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#CompanyName"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#username"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#password"
+            }
+          ]
+        },
+        {
+          "value": "rgba(0, 0, 0, 0.9) 0px 1px 2px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 0px inset",
+          "count": 4,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            }
+          ]
+        },
+        {
+          "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+          "count": 4,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            }
+          ]
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+          "count": 16,
+          "area": 144000,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+              "selector": "body > hr"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+              "selector": "body > hr"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+              "selector": "body > hr"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+              "selector": "body > hr"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+              "selector": "body > hr"
+            }
+          ]
+        },
+        {
+          "value": "-webkit-linear-gradient(top, rgb(255, 207, 171), rgb(245, 124, 32))",
+          "count": 4,
+          "area": 11420,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+            }
+          ]
+        },
+        {
+          "value": "-webkit-linear-gradient(top, rgb(255, 255, 255), rgb(170, 170, 170))",
+          "count": 4,
+          "area": 316692,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            }
+          ]
+        },
+        {
+          "value": "linear-gradient(rgb(170, 170, 170), rgb(65, 64, 66))",
+          "count": 2,
+          "area": 112200,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#footer"
+            }
+          ]
+        }
+      ]
+    },
+    "hover": [
+      {
+        "kind": "button",
+        "from": {
+          "color": "rgb(110, 52, 4)",
+          "borderColor": "rgb(65, 64, 66)"
+        },
+        "to": {
+          "color": "rgb(78, 97, 41)",
+          "borderColor": "rgb(167, 168, 144)"
+        },
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+          }
+        ]
+      }
+    ],
+    "logo": {
+      "source": "none",
+      "url": null,
+      "selector": null
+    },
+    "iconFont": null
+  }
+}

@@ -10,6 +10,7 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
 } from './aem.js';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
@@ -156,11 +157,37 @@ export function decorateMain(main) {
 }
 
 /**
+ * The page language: `Language` metadata, else the locale segment of a hotline path
+ * (/domain/media/<lang>/…), else English. The canon's :lang() rules key off it.
+ * @returns {string} a BCP 47 language tag
+ */
+export function pageLanguage() {
+  const meta = getMetadata('language');
+  if (meta) return meta.toLowerCase();
+  const match = window.location.pathname.match(/^\/domain\/media\/([a-z]{2})\//);
+  return match ? match[1] : 'en';
+}
+
+/**
+ * The chrome document (nav or footer) for this page: `nav` / `footer` metadata wins; the
+ * portal template reads /portal/<name>; other locales read /<lang>/<name>; else /<name>.
+ * @param {string} name 'nav' or 'footer'
+ * @returns {string} the document path
+ */
+export function chromeDocPath(name) {
+  const meta = getMetadata(name);
+  if (meta) return new URL(meta, window.location).pathname;
+  if (document.body.classList.contains('navex-portal')) return `/portal/${name}`;
+  const lang = document.documentElement.lang || 'en';
+  return lang === 'en' ? `/${name}` : `/${lang}/${name}`;
+}
+
+/**
  * Loads everything needed to get to LCP.
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  document.documentElement.lang = pageLanguage();
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

@@ -1,0 +1,99 @@
+/* bottom-logo — hotline brand sign-off + rainbow rule. Values lifted from the source ciCLIENT.css. */
+.bottom-logo .bottom-logo-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+}
+
+.bottom-logo .bottom-logo-mark {
+  position: relative;
+  right: 0;
+  bottom: 10px;
+  width: 150px;
+  height: 50px;
+}
+
+.bottom-logo .bottom-logo-mark:lang(ar),
+.bottom-logo .bottom-logo-mark:lang(ur) {
+  right: unset;
+  left: 0;
+}
+
+.bottom-logo .bottom-logo-mark picture,
+.bottom-logo .bottom-logo-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.bottom-logo hr.rainbow {
+  height: 10px;
+  margin: 0;
+  border: none;
+  background: var(--cc-rainbow);
+}
+
+/* variant `start`: the mark at the start of the row, in a taller box (compliance tools) */
+.bottom-logo.start .bottom-logo-mark {
+  right: unset;
+  left: 0;
+  height: 80px;
+}
+
+.bottom-logo.start .bottom-logo-mark:lang(ar),
+.bottom-logo.start .bottom-logo-mark:lang(ur) {
+  right: 0;
+  left: unset;
+}
+
+@media (width >= 481px) {
+  .bottom-logo .bottom-logo-mark {
+    width: 200px;
+  }
+}
+
+@media (width >= 769px) {
+  .bottom-logo .bottom-logo-mark {
+    right: 20px;
+    width: 275px;
+  }
+
+  .bottom-logo .bottom-logo-mark:lang(ar),
+  .bottom-logo .bottom-logo-mark:lang(ur) {
+    right: unset;
+    left: 20px;
+  }
+
+  .bottom-logo.start .bottom-logo-mark {
+    right: unset;
+    left: 0;
+  }
+
+  .bottom-logo.start .bottom-logo-mark:lang(ar),
+  .bottom-logo.start .bottom-logo-mark:lang(ur) {
+    right: 0;
+    left: unset;
+  }
+}
+
+@media (width >= 1025px) {
+  .bottom-logo .bottom-logo-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .bottom-logo.start .bottom-logo-mark {
+    left: 50px;
+  }
+
+  .bottom-logo.start .bottom-logo-mark:lang(ar),
+  .bottom-logo.start .bottom-logo-mark:lang(ur) {
+    right: 50px;
+    left: unset;
+  }
+}

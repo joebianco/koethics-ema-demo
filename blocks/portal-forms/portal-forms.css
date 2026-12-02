@@ -1,0 +1,172 @@
+/*
+ * Portal forms — stardust/prototypes/index.css (.portal-forms, .portal-form, .form-*),
+ * the source's style_home.css values. The block also carries the column box of the source's
+ * #mainContent / #feature (margin 0 20px, feature grid 0 2px), as sections carry no spacing.
+ */
+.portal-forms {
+  display: flex;
+  gap: 2px;
+  margin: 2px 22px 0;
+  color: var(--portal-text);
+}
+
+.portal-forms a {
+  color: var(--portal-link);
+}
+
+.portal-forms a:hover {
+  color: var(--portal-link-hover);
+}
+
+/* two form columns: the source's 2px-spaced layout grid (cells 412 + 392, 1px inset) */
+.portal-forms .portal-forms-cell {
+  box-sizing: border-box;
+  padding: 1px;
+}
+
+.portal-forms .portal-forms-cell-left {
+  flex: 0 0 412px;
+}
+
+.portal-forms .portal-forms-cell-right {
+  flex: 0 0 392px;
+}
+
+.portal-forms .portal-form-left {
+  float: left;
+  width: 385px;
+  margin-top: 15px;
+  padding-left: 10px;
+}
+
+.portal-forms .portal-form-right {
+  float: left;
+  width: 375px;
+  margin: 15px 0 20px;
+}
+
+/* the form titles: the source's two h1.form-title (the second authored h2: one h1 a page) */
+.portal-forms .portal-form :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: normal;
+  color: var(--portal-orange);
+  text-shadow: #fcf9f7 0 1px 0;
+}
+
+.portal-forms .form-container {
+  width: 300px;
+  min-width: 300px;
+  padding: 20px;
+  border: 1px solid var(--portal-border);
+  border-radius: 8px;
+  background: linear-gradient(#fff, #aaa);
+  box-shadow: rgb(0 0 0 / 90%) 0 1px 2px, inset rgb(255 255 255 / 40%) 0 0 0;
+  font-family: 'Helvetica Neue', helvetica, sans-serif;
+  vertical-align: middle;
+}
+
+.portal-forms .form-grid {
+  display: table;
+  width: 90%;
+  margin: 0 auto;
+  border-spacing: 2px;
+}
+
+.portal-forms .form-grid-row {
+  display: table-row;
+}
+
+.portal-forms .form-grid-row-spacer {
+  height: 68px;
+}
+
+.portal-forms .form-grid-cell {
+  display: table-cell;
+  padding: 1px;
+  vertical-align: middle;
+}
+
+/* field labels (authored paragraphs): the source's span.form-title above a <br> */
+.portal-forms .form-grid-cell p {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+  color: var(--portal-orange);
+  text-shadow: #fcf9f7 0 1px 0;
+}
+
+.portal-forms .form-field {
+  width: 280px;
+  margin-bottom: 20px;
+  padding: 8px;
+  border: 1px solid var(--portal-border);
+  border-radius: 4px;
+  background: #f0f0f0;
+  color: var(--portal-field-text);
+  box-shadow: rgb(255 255 255 / 40%) 0 1px 0, inset rgb(0 0 0 / 70%) 0 0 0;
+  font: revert;
+}
+
+.portal-forms .form-field:focus {
+  background: #fff;
+  color: #343231;
+}
+
+.portal-forms .submit-container {
+  text-align: right;
+}
+
+/* the authored submit paragraph: its link is the button */
+.portal-forms .submit-container p {
+  margin: 0;
+  padding: 0;
+  line-height: normal;
+}
+
+.portal-forms .submit-container a:any-link {
+  display: inline-block;
+  margin-top: 0.5em;
+  padding: 8.5px 18px;
+  border: 1px solid #414042;
+  border-radius: 4px;
+  background: linear-gradient(#ffcfab, #f57c20);
+  box-shadow: rgb(255 255 255 / 40%) 0 1px 0, inset rgb(255 255 255 / 40%) 0 1px 0;
+  text-shadow: #bcbdbb 0 1px 0;
+  color: #6e3404;
+  font-family: helvetica, serif;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: normal;
+  text-decoration: none;
+  vertical-align: middle;
+  cursor: default;
+}
+
+.portal-forms .submit-container a:any-link:hover {
+  border: 1px solid #a7a890;
+  text-shadow: #e2e3c7 0 1px 0;
+  background: linear-gradient(#fff, #b5be35);
+  color: #4e6129;
+}
+
+.portal-forms .submit-container a:any-link:active {
+  border: 1px solid #a7a890;
+  text-shadow: #4a4d0d 0 1px 0;
+  background: linear-gradient(#6aa436, #8dc059);
+  color: #fff;
+}
+
+/* the named submitter the link submits with (kept for Enter-key submission, never seen) */
+.portal-forms .form-submitter {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

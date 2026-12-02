@@ -1,0 +1,409 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-01T00:23:55.963Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-01T02:14:28.898Z",
+  "pages": [
+    {
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "path": "/domain/media/en/gui/51294/compliance",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/domain/media/en/gui/51294/compliance.html",
+        "metaJson": "stardust/migrated/domain/media/en/gui/51294/compliance._meta.json",
+        "sourceHash": "sha256:5654951d57a0845894a0b0de5c67b28218960f3846aa16ef8d05143e752a84e4",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html"
+      },
+      "blocks": [
+        "compliance-tiles",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/en/gui/51294/compliance",
+        "deployedAt": "2026-12-01T01:32:14.548Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.21,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "path": "/domain/media/en/gui/51294/faq",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/domain/media/en/gui/51294/faq.html",
+        "metaJson": "stardust/migrated/domain/media/en/gui/51294/faq._meta.json",
+        "sourceHash": "sha256:3d412bd1dd406d25bdb85365fa950ea2ada27526178e28edf4eee84ef51cff3e",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html"
+      },
+      "blocks": [
+        "faq",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/en/gui/51294/faq",
+        "deployedAt": "2026-12-01T01:31:54.739Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-en-gui-51294-index-html",
+      "path": "/domain/media/en/gui/51294",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/domain/media/en/gui/51294/index.html",
+        "metaJson": "stardust/migrated/domain/media/en/gui/51294/_meta.json",
+        "sourceHash": "sha256:c317862511bf402b7424168bfe5d307d104f3f8928c6143aeebe63d5b0d86002",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html"
+      },
+      "blocks": [
+        "hotline-banner",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.page/domain/media/en/gui/51294/",
+        "deployedAt": "2026-12-01T01:18:27.997Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.24,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-en-gui-51294-report-html",
+      "path": "/domain/media/en/gui/51294/report",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/domain/media/en/gui/51294/report.html",
+        "metaJson": "stardust/migrated/domain/media/en/gui/51294/report._meta.json",
+        "sourceHash": "sha256:8c7f1177fec962515cce5af399ae7c0996ae1fbc77c54ce96b4915829d13aded",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html"
+      },
+      "blocks": [
+        "report-cards",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/en/gui/51294/report",
+        "deployedAt": "2026-12-01T01:23:42.461Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-es-gui-51294-compliance-html",
+      "path": "/domain/media/es/gui/51294/compliance",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "representative": "domain-media-en-gui-51294-compliance-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:09898321ed2dbc76ce636c8a3db6a8f4751e8e09b9cb0d3295d2d8f70a5d2449",
+        "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-compliance-html.json",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html"
+      },
+      "blocks": [
+        "compliance-tiles",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/compliance",
+        "deployedAt": "2026-12-01T01:53:09.278Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.19,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-es-gui-51294-faq-html",
+      "path": "/domain/media/es/gui/51294/faq",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "representative": "domain-media-en-gui-51294-faq-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8249f213d56b594ff14e9b6e516d1cd87b21a991677fb723f1d0cbbe5bb095aa",
+        "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-faq-html.json",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html"
+      },
+      "blocks": [
+        "faq",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/faq",
+        "deployedAt": "2026-12-01T01:44:12.421Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-es-gui-51294-index-html",
+      "path": "/domain/media/es/gui/51294",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "representative": "domain-media-en-gui-51294-index-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f06fe5b361741dcfeaf76d00f68ce226a5f6c7d2f998288ca5c6f62148763576",
+        "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-index-html.json",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html"
+      },
+      "blocks": [
+        "hotline-banner",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/",
+        "deployedAt": "2026-12-01T02:14:28.733Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.24,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "domain-media-es-gui-51294-report-html",
+      "path": "/domain/media/es/gui/51294/report",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "representative": "domain-media-en-gui-51294-report-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c34dfd5ee0b80434ab2ad009622032fad445bea4853e57c8549b35cc399435e6",
+        "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-report-html.json",
+        "sourceUrl": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html"
+      },
+      "blocks": [
+        "report-cards",
+        "bottom-logo"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/report",
+        "deployedAt": "2026-12-01T01:35:49.333Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "NAVEX - Incident Reporting",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:be80901e79a20df3aaaf0272410095568c358c820d0c2c7c36967a223c44de9c",
+        "sourceUrl": "https://secure.ethicspoint.com/"
+      },
+      "blocks": [
+        "portal-forms",
+        "portal-intro"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--e13aac51--aemcoder.aem.page/",
+        "deployedAt": "2026-12-01T01:13:19.226Z",
+        "verifiedAt": "2026-12-01T02:14:28.898Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-01T02:10:50.384Z"
+        }
+      }
+    }
+  ]
+}

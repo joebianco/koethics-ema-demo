@@ -1,0 +1,38 @@
+{"ts":"2026-11-30T23:28:15Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics over the 9 planned pages of secure.ethicspoint.com (desktop,mobile = 1440,360)"}
+{"ts":"2026-11-30T23:40:39Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"9/9 pages live (Playwright, technique=chrome), 5 page types: hotline-home 2, faq 2, compliance-tools 2, report-options 2, navex-portal 1; uncaptured first-level targets: none (no locale root captured)"}
+{"ts":"2026-11-30T23:41:00Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"verbatim promotion of current spec, empty register, dynamics triage"}
+{"ts":"2026-11-30T23:41:06Z","skill":"stardust:dynamics","phase":"detect","event":"start","detail":"archetypes of 5 page types"}
+{"ts":"2026-11-30T23:43:17Z","skill":"stardust:dynamics","phase":"detect","event":"end","detail":"4 findings (3 first-party beacons, 2 portal forms, 1 third-party host)"}
+{"ts":"2026-11-30T23:43:17Z","skill":"stardust:dynamics","phase":"triage","event":"start"}
+{"ts":"2026-11-30T23:43:49Z","skill":"stardust:dynamics","phase":"triage","event":"end","detail":"8 rows dispositioned: 6 self rebuild-native, 2 interim forms, 1 embed-passthrough (seal); 0 decided-out"}
+{"ts":"2026-11-30T23:43:56Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"verbatim promotion; register empty (pure replica); dynamics 8 rows dispositioned"}
+{"ts":"2026-11-30T23:44:10Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"5 archetypes: hotline-home, faq, compliance-tools, report-options, navex-portal at 1440,360"}
+{"ts":"2026-12-01T00:04:07Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"start","detail":"per-archetype gates at 1440,360"}
+{"ts":"2026-12-01T00:22:13Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"5/5 archetypes recreated (shared canon + per-archetype CSS)"}
+{"ts":"2026-12-01T00:22:13Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"1440: home 0.00% Δh0, faq 0.00% Δh0, compliance 0.00% Δh0, report 0.00% Δh0, portal 0.05% Δh0; 360: all 0.00% Δh0; prototype tables 5/5 PASS at both widths; cap-probe PASS ×5; register R-01 applied"}
+{"ts":"2026-12-01T00:22:30Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"migrate → deploy → rollout to main--e13aac51--aemcoder (publish)"}
+{"ts":"2026-12-01T00:23:40Z","skill":"stardust:rollout","phase":"A-inventory","event":"start"}
+{"ts":"2026-12-01T00:24:00Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"9 pages (5 archetypes pending, 4 ES siblings content-pending), 5 templates","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-12-01T00:24:00Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
+{"ts":"2026-12-01T00:24:05Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"7 distinct blocks (18 instances), plan 9 pages representative-first","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-12-01T00:24:05Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start"}
+{"ts":"2026-12-01T00:25:30Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"dynamic-features.md verified: 4 fresh findings = triage input, 8 rows dispositioned, 0 new","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-12-01T00:25:35Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"C0 foundation unit first"}
+{"ts":"2026-12-01T02:11:43Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"9/9 pages live in 11 units (foundation, 5 archetype, 5 cluster) + final gate-all 1440 9/9 PASS, 360 9/9 PASS, wide 9/9; blocks 7; requests 0"}
+{"ts":"2026-12-01T02:11:55Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap, redirects sheet, root check, served-sitemap verify"}
+{"ts":"2026-12-01T02:12:28Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 9 = assembled 9; redirects wired (9 rows, published); / 200"}
+{"ts":"2026-12-01T02:12:40Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"parity replay of 8 dispositioned rows on the live host"}
+{"ts":"2026-12-01T02:14:00Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity 12/12 checks PASS on live (9 features; 2 portal forms interim, endpoints on source)"}
+{"ts":"2026-12-01T02:14:00Z","skill":"stardust:rollout","phase":"E-full-site","event":"start"}
+{"ts":"2026-12-01T02:14:35Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"9/9 verified on live; redirects 11 rows"}
+{"ts":"2026-12-01T02:14:46Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start"}
+{"ts":"2026-12-01T02:15:02Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"internal hrefs 8/8 200 on live; out-of-scope targets absolute to source (direction.md)"}
+{"ts":"2026-12-01T02:15:02Z","skill":"stardust:rollout","phase":"F-optimize","event":"start"}
+{"ts":"2026-12-01T02:15:12Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"health 100/100; open P1 0 P2 0 P3 0; 14 source-parity informational"}
+{"ts":"2026-12-01T02:15:12Z","skill":"stardust:rollout","phase":"G-aem","event":"start"}
+{"ts":"2026-12-01T02:15:17Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"0 candidates (no open findings)"}
+{"ts":"2026-12-01T02:15:33Z","skill":"stardust:rollout","phase":"H-report","event":"start"}
+{"ts":"2026-12-01T02:15:33Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"pages 9/9 verified, templates 5, blocks 7+chrome, health 100, open P1 0, to-deliver 0"}
+{"ts":"2026-12-01T02:15:33Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start"}
+{"ts":"2026-12-01T02:15:37Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard: 9 identified, 9 deployed, 9 optimised"}
+{"ts":"2026-12-01T02:15:49Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"done-check complete: 9/9 live + verified, gate-all 1440 9/9 / 360 9/9 / wide 9/9, optimize 100, parity 12/12, sitemap 9=9, redirects 11"}

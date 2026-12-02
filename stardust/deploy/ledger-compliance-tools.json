@@ -1,0 +1,20 @@
+{
+  "/domain/media/en/gui/51294/compliance": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-01T01:23:39.857Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/domain/media/es/gui/51294/compliance": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-01T01:46:38.551Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

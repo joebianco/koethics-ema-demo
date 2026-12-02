@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://secure.ethicspoint.com/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/index",
+    "capturedAt": "2026-12-01T02:10:14.586Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/index/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-01T02:10:42.337Z"
+}

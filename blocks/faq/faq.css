@@ -1,0 +1,119 @@
+/*
+ * faq — the FAQ page's white card + accordion. Values lifted from the source ciCLIENT.css
+ * (main.contain, .col-100, div.faq …, .faq h1, .faq h2, .faq .expand-button-*).
+ * The block is the card (.col-100); its wrapper stands for the page's main.contain
+ * (width, 30px / 70px spacing).
+ */
+.faq-container > .faq-wrapper {
+  width: 90%;
+  margin: 0 auto;
+  padding: 30px 0 70px;
+}
+
+.faq {
+  display: inline-block;
+  width: 100%;
+  padding: 10px 25px;
+  color: var(--cc-black);
+  background-color: var(--cc-white);
+  border-radius: var(--cc-radius);
+}
+
+.faq a {
+  color: var(--cc-black);
+}
+
+/* the title (source h1; authored as the page's second heading level, styled as the h1) */
+.faq .faq-head :is(h1, h2, h3, h4, h5, h6) {
+  padding: 0 0 10px;
+  color: var(--cc-black);
+  font: normal 700 18px var(--cc-font-bold);
+  text-align: start;
+}
+
+/* rows (source: div.faq div) */
+.faq .faq-item,
+.faq .faq-answer-box {
+  padding: 1.5em;
+  color: var(--cc-black);
+}
+
+.faq .faq-item {
+  border-top: 1px solid #d2d2d7;
+}
+
+.faq .faq-item:last-child {
+  border-bottom: 1px solid #d2d2d7;
+}
+
+/* question row */
+.faq .faq-question :is(h1, h2, h3, h4, h5, h6) {
+  display: flex;
+  position: relative;
+  align-items: center;
+  margin-right: 2em;
+  padding: 0;
+  color: var(--cc-black);
+  font: normal 400 1.25em var(--cc-font-bold);
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq .faq-question :is(h1, h2, h3, h4, h5, h6):lang(ar) {
+  margin-right: 0;
+  margin-left: 2em;
+}
+
+.faq .faq-question :is(h1, h2, h3, h4, h5, h6)::after {
+  position: absolute;
+  right: -1.25em;
+  color: grey;
+  content: '+';
+}
+
+.faq .expand-opened .faq-question :is(h1, h2, h3, h4, h5, h6)::after {
+  content: 'x';
+}
+
+.faq .faq-question :is(h1, h2, h3, h4, h5, h6):lang(ar)::after {
+  right: auto;
+  left: -1.25em;
+}
+
+/* answer */
+.faq p,
+.faq .faq-answer-text {
+  text-align: justify;
+}
+
+.faq .faq-answer-text {
+  margin: 1em 0;
+  color: var(--cc-text);
+}
+
+.faq .faq-answer[hidden] {
+  display: none;
+}
+
+@media (width >= 481px) {
+  .faq .faq-head :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 20px;
+  }
+}
+
+@media (width >= 769px) {
+  .faq .faq-head :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 24px;
+  }
+
+  .faq .faq-question :is(h1, h2, h3, h4, h5, h6) {
+    font-size: 24px;
+    text-align: inherit;
+  }
+}
+
+@media (width >= 1025px) {
+  .faq-container > .faq-wrapper {
+    width: var(--cc-contain);
+  }
+}

@@ -1,20 +1,147 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/*
+ * Footer — two chrome templates, lifted from the gated prototypes:
+ *   .site-footer   Coca-Cola hotline (stardust/prototypes/shared/canon.css § Footer)
+ *   .portal-footer NAVEX portal (stardust/prototypes/index.css § footer)
+ */
+
+/* ---------- hotline ---------- */
+footer .site-footer {
+  padding: 20px 0;
+  background-color: var(--cc-black);
+  color: var(--cc-white);
+  font-size: 14px;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .ep-attention {
+  padding: 10px 0;
+  color: var(--cc-white);
+  text-align: center;
 }
 
-footer .footer p {
-  margin: 0;
+/*
+ * The NAVEX line sits in the 1000px container on the hotline home template only: the
+ * source gives #epNAVEXFooter the .contain class there and on no other template.
+ */
+body.hotline-home footer #ep-navex-footer {
+  margin: 0 auto;
+  width: 90%;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+footer .site-footer table {
+  margin: 15px auto 0 !important;
+  width: 90% !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+}
+
+footer .site-footer th {
+  display: none;
+}
+
+footer .site-footer td {
+  padding: 5px 0 0 !important;
+  white-space: nowrap;
+}
+
+footer .site-footer .line1 {
+  float: left;
+  padding-left: 10px;
+}
+
+footer .site-footer .line2 {
+  float: right;
+  padding-right: 10px;
+  color: var(--cc-white);
+}
+
+footer .site-footer .line2 a {
+  color: var(--cc-white);
+}
+
+@media (width >= 1025px) {
+  body.hotline-home footer #ep-navex-footer {
+    width: var(--cc-contain);
   }
+
+  footer .site-footer table {
+    width: 1000px !important;
+  }
+}
+
+/* ---------- portal ---------- */
+body.navex-portal > footer {
+  background: linear-gradient(#aaa, #414042);
+  background-color: #003863;
+}
+
+footer .portal-footer {
+  display: block;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(#aaa, #414042);
+  background-color: #003863;
+}
+
+footer .portal-footer-inner {
+  padding: 15px;
+}
+
+footer .portal-footer a:link,
+footer .portal-footer a:visited {
+  color: #fff;
+  font-weight: normal;
+  text-decoration: none;
+}
+
+footer .portal-footer a:hover,
+footer .portal-footer a:active {
+  color: #fff;
+  text-decoration: underline;
+  border: 0;
+}
+
+footer .portal-footer-img,
+footer .portal-footer-text {
+  display: inline-block;
+}
+
+footer .portal-footer-text {
+  text-align: left;
+}
+
+footer .portal-footer-img {
+  width: 180px;
+}
+
+footer .portal-footer-img img {
+  vertical-align: inherit;
+}
+
+footer .portal-footer-img picture {
+  display: inline;
+}
+
+footer .portal-footer-logo img {
+  float: right;
+  width: auto;
+  height: 24px;
+  max-width: none;
+  padding-right: 20px;
+}
+
+footer .portal-footer-seal {
+  float: right;
+}
+
+footer .portal-footer-seal img {
+  display: block;
+  border: none;
+  height: 33px;
+  width: 104px;
+}
+
+footer .portal-footer-copyright {
+  color: #fff;
+  text-align: left;
 }

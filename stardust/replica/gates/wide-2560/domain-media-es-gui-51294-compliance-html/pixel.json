@@ -1,0 +1,131 @@
+{
+  "a": "stardust/replica/gates/wide-2560/domain-media-es-gui-51294-compliance-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/domain-media-es-gui-51294-compliance-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1226,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 43911,
+  "pct": 1.4,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/domain-media-es-gui-51294-compliance-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 2.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1226,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 1.4,
+    "differingPixels": 43911,
+    "compared": {
+      "width": 2560,
+      "height": 1226,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1226,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 1.4,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/compliance",
+    "key": {
+      "v": 3,
+      "build": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/compliance",
+      "source": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "dd0f673c06bad31f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "e0578499a3c2d880",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "589bd19de58c0d45",
+      "shared code": "9e9384eada0880d0",
+      "block bottom-logo": "64aad5f889c9ce16",
+      "block compliance-tiles": "47be2684c658c896"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 21,
+          "controls": 14,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T02:07:53.443Z"
+  }
+}

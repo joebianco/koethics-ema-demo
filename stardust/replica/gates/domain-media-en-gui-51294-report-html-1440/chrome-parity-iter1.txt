@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html (live side from cache stardust/replica/gates/domain-media-en-gui-51294-report-html-1440/chrome-live.json, probed 2026-12-01T00:08:03.814Z — delete the file to re-probe)
+  build: http://localhost:8791/domain-media-en-gui-51294-report-html-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 0/0 icons
+  region live:  header.fill — outermost <header>, box 0,0 1440×108; selector body > header
+  region build: header.site-header.fill — outermost <header>, box 0,0 1440×108; selector body > header
+
+■ footer: ✓ parity — 10 paired of 10/10 texts, 0/0 icons
+  region live:  footer.fill — outermost <footer>, box 0,1068 1440×128; selector body > footer
+  region build: footer.site-footer.fill — outermost <footer>, box 0,1068 1440×128; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

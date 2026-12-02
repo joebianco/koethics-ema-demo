@@ -1,0 +1,249 @@
+{
+  "archetype": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "tile": ".col-33",
+    "title": ".col-33 .title",
+    "flex": "section.flex",
+    "logo": ".bottom-logo-ethics"
+  },
+  "archetypeRaw": {
+    "sections": [
+      {
+        "label": "flex",
+        "h": 230
+      },
+      {
+        "label": "flex",
+        "h": 230
+      }
+    ],
+    "probes": {
+      "tile": {
+        "sel": ".col-33",
+        "count": 4,
+        "first": {
+          "rect": {
+            "w": 448,
+            "h": 190
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "10px 25px 10px 25px",
+          "font": "unityregular 20px/normal 600",
+          "borderRadius": "20px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Disclosures and Approvals Make disclosures and seek approval"
+      },
+      "title": {
+        "sel": ".col-33 .title",
+        "count": 4,
+        "first": {
+          "rect": {
+            "w": 392,
+            "h": 26
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "font": "unityregular 22px/normal 600",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Disclosures and Approvals"
+      },
+      "flex": {
+        "sel": "section.flex",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 1400,
+            "h": 230
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "20px 0px 20px 0px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Disclosures and Approvals Make disclosures and seek approval"
+      },
+      "logo": {
+        "sel": ".bottom-logo-ethics",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 275,
+            "h": 80
+          },
+          "backgroundLayers": [
+            "url(…)"
+          ],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "0px 0px 0px 0px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": ""
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+      "findings": [
+        {
+          "kind": "SECTION HEIGHTS",
+          "msg": "flex 230→240"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "tile",
+          "msg": "rect{h 190 → 200}"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "flex",
+          "msg": "rect{h 230 → 240}"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "flex",
+            "h": 240
+          },
+          {
+            "label": "flex",
+            "h": 230
+          }
+        ],
+        "probes": {
+          "tile": {
+            "sel": ".col-33",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 448,
+                "h": 200
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "10px 25px 10px 25px",
+              "font": "unityregular 20px/normal 600",
+              "borderRadius": "20px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Divulgaciones y aprobaciones Realice las divulgaciones y pro"
+          },
+          "title": {
+            "sel": ".col-33 .title",
+            "count": 4,
+            "first": {
+              "rect": {
+                "w": 392,
+                "h": 26
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 0px 0px 0px",
+              "font": "unityregular 22px/normal 600",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Divulgaciones y aprobaciones"
+          },
+          "flex": {
+            "sel": "section.flex",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 1400,
+                "h": 240
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "20px 0px 20px 0px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Divulgaciones y aprobaciones Realice las divulgaciones y pro"
+          },
+          "logo": {
+            "sel": ".bottom-logo-ethics",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 275,
+                "h": 80
+              },
+              "backgroundLayers": [
+                "url(…)"
+              ],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "SECTION HEIGHTS",
+      "tile",
+      "flex"
+    ]
+  }
+}

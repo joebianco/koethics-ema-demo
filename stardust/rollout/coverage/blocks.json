@@ -1,0 +1,167 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-01T00:24:00.633Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-01T01:32:14.797Z",
+  "blocks": [
+    {
+      "id": "bottom-logo",
+      "label": "bottom-logo",
+      "kind": "module",
+      "signature": "module:bottom-logo",
+      "source": null,
+      "usedByTemplates": [
+        "domain-media-en-gui-51294-compliance-html",
+        "domain-media-en-gui-51294-faq-html",
+        "domain-media-en-gui-51294-index-html",
+        "domain-media-en-gui-51294-report-html"
+      ],
+      "usedByPages": [
+        "domain-media-en-gui-51294-compliance-html",
+        "domain-media-en-gui-51294-faq-html",
+        "domain-media-en-gui-51294-index-html",
+        "domain-media-en-gui-51294-report-html",
+        "domain-media-es-gui-51294-compliance-html",
+        "domain-media-es-gui-51294-faq-html",
+        "domain-media-es-gui-51294-index-html",
+        "domain-media-es-gui-51294-report-html"
+      ],
+      "instanceCount": 8,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "bottom-logo",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "compliance-tiles",
+      "label": "compliance-tiles",
+      "kind": "module",
+      "signature": "module:compliance-tiles",
+      "source": null,
+      "usedByTemplates": [
+        "domain-media-en-gui-51294-compliance-html"
+      ],
+      "usedByPages": [
+        "domain-media-en-gui-51294-compliance-html",
+        "domain-media-es-gui-51294-compliance-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "compliance-tiles",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "faq",
+      "label": "faq",
+      "kind": "module",
+      "signature": "module:faq",
+      "source": null,
+      "usedByTemplates": [
+        "domain-media-en-gui-51294-faq-html"
+      ],
+      "usedByPages": [
+        "domain-media-en-gui-51294-faq-html",
+        "domain-media-es-gui-51294-faq-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "faq",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hotline-banner",
+      "label": "hotline-banner",
+      "kind": "module",
+      "signature": "module:hotline-banner",
+      "source": null,
+      "usedByTemplates": [
+        "domain-media-en-gui-51294-index-html"
+      ],
+      "usedByPages": [
+        "domain-media-en-gui-51294-index-html",
+        "domain-media-es-gui-51294-index-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hotline-banner",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "portal-forms",
+      "label": "portal-forms",
+      "kind": "module",
+      "signature": "module:portal-forms",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "portal-forms",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "portal-intro",
+      "label": "portal-intro",
+      "kind": "module",
+      "signature": "module:portal-intro",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "portal-intro",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "report-cards",
+      "label": "report-cards",
+      "kind": "module",
+      "signature": "module:report-cards",
+      "source": null,
+      "usedByTemplates": [
+        "domain-media-en-gui-51294-report-html"
+      ],
+      "usedByPages": [
+        "domain-media-en-gui-51294-report-html",
+        "domain-media-es-gui-51294-report-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "report-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

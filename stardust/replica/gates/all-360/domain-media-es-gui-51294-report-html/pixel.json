@@ -1,0 +1,200 @@
+{
+  "a": "stardust/replica/gates/all-360/domain-media-es-gui-51294-report-html/origin.png",
+  "b": "stardust/replica/gates/all-360/domain-media-es-gui-51294-report-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1258,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 97,
+  "pct": 0.02,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/domain-media-es-gui-51294-report-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0,
+  "textBoxes": 32,
+  "textPixels": 108644,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1258,
+      "pct": 0.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.02,
+    "differingPixels": 97,
+    "compared": {
+      "width": 360,
+      "height": 1258,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1258,
+        "pct": 0.1,
+        "unaligned": 0.1
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.02,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/report",
+    "key": {
+      "v": 3,
+      "build": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/report",
+      "source": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "fde14edb263767ca",
+      "options": "bf5047b0a5c65691",
+      "reference": "ea6f96c754681a8d",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9f1e159514fdc7dd",
+      "instruments": "d2a04275ebc8a03a",
+      "page content": "92f896eb7aff2434",
+      "shared code": "9e9384eada0880d0",
+      "block bottom-logo": "64aad5f889c9ce16",
+      "block report-cards": "d2db74c945e0edc0"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 2,
+          "textNodes": 17,
+          "controls": 8,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": null,
+            "path": "tbody > tr > td > div.line1",
+            "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": null,
+            "path": "td > div.line2 > span > a",
+            "text": "cookie statement",
+            "cutMin": 41,
+            "cutMax": 41
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 2,
+          "textNodes": 17,
+          "controls": 7,
+          "total": 0
+        },
+        "source": "content-presence"
+      },
+      "units": {
+        "verdict": {
+          "units": 2,
+          "within": 8,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T02:02:35.670Z"
+  }
+}

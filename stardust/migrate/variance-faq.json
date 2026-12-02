@@ -1,0 +1,126 @@
+{
+  "archetype": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "faq": "div.faq",
+    "item": "div.faq > div"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "faq": {
+        "sel": "div.faq",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1000,
+            "h": 780
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "10px 25px 10px 25px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "20px",
+          "heading": "h1 unitybold 24px/normal 700 rgb(0, 0, 0)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Frequently Asked Questions What is EthicsPoint? EthicsPoint "
+      },
+      "item": {
+        "sel": "div.faq > div",
+        "count": 9,
+        "first": {
+          "rect": {
+            "w": 950,
+            "h": 77
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "24px 24px 24px 24px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "What is EthicsPoint? EthicsPoint is a confidential service p"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "faq",
+          "msg": "rect{h 780 → 808}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "faq": {
+            "sel": "div.faq",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1000,
+                "h": 808
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "10px 25px 10px 25px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "20px",
+              "heading": "h1 unitybold 24px/normal 700 rgb(0, 0, 0)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Preguntas frecuentes ¿Qué es EthicsPoint? EthicsPoint es un "
+          },
+          "item": {
+            "sel": "div.faq > div",
+            "count": 9,
+            "first": {
+              "rect": {
+                "w": 950,
+                "h": 77
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "24px 24px 24px 24px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "¿Qué es EthicsPoint? EthicsPoint es un servicio confidencial"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "faq"
+    ]
+  }
+}

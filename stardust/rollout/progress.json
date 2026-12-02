@@ -1,0 +1,379 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "hotline-home",
+        "faq",
+        "compliance-tools",
+        "report-options",
+        "navex-portal"
+      ],
+      "pages": 0,
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "crop": {
+            "header": {
+              "en": "0.00%",
+              "es": "0.00%",
+              "home": "0.00%",
+              "portal": "0.03% (first viewport, R-01)"
+            },
+            "footer": {
+              "en": "0.01%",
+              "es": "0.00%",
+              "home": "0.01%",
+              "portal": "0.00% (first viewport, R-01)"
+            }
+          },
+          "pixel": "n/a: as 1440"
+        },
+        "1440": {
+          "crop": {
+            "header": {
+              "en": "0.00%",
+              "es": "0.00%",
+              "home": "0.00%",
+              "portal": "0.14% (column)"
+            },
+            "footer": {
+              "en": "0.00%",
+              "es": "0.00%",
+              "home": "0.00%",
+              "portal": "0.00% (column)"
+            }
+          },
+          "pixel": "n/a: no page content in C0; full-page pixel belongs to each archetype unit"
+        },
+        "crop": "header/footer bands vs source on published-origin preview shells (/drafts/foundation/*, preview-only, removed after); all <= 0.14%, bar 2%",
+        "chrome": "chrome-parity 0 deltas header+footer @1440/360 (en report, es report, en home; portal by region topnav/brandbar/footer); header contract chrome-compare published stage PASS, 0 errors (round 1 of 3)"
+      },
+      "startedAt": "2026-12-01T00:25:35Z",
+      "endedAt": "2026-12-01T00:57:15Z",
+      "files": [
+        "styles/styles.css",
+        "styles/fonts.css",
+        "styles/images/*",
+        "fonts/unity-regular.ttf",
+        "fonts/unity-bold.ttf",
+        "fonts/LICENSING.md",
+        "blocks/header/header.js",
+        "blocks/header/header.css",
+        "blocks/footer/footer.js",
+        "blocks/footer/footer.css",
+        "scripts/scripts.js",
+        "favicon.ico",
+        "stardust/runtime-contract.json",
+        "content/nav.html",
+        "content/footer.html",
+        "content/es/nav.html",
+        "content/es/footer.html",
+        "content/portal/nav.html",
+        "content/portal/footer.html"
+      ],
+      "verdict": "foundation: chrome docs 6/6 live (nav/footer EN, ES, portal), blocks 2 (header, footer), crops 1440 <=0.14% / 360 <=0.03%, chrome parity 0 deltas, header contract PASS, frozen"
+    },
+    "archetype-hotline-home": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "hotline-home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T00:59:35Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:19:22Z",
+      "gates": {
+        "360": {
+          "pixel": "0.24%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.07%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.00%/0.00%, footer 0.00%/0.01% (1440/360)",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "archetype-hotline-home: pages 1/1 live, blocks 2, gate 1440 0.07% / 360 0.24%, requests 0"
+    },
+    "archetype-navex-portal": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "navex-portal"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T00:59:35Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:13:57Z",
+      "gates": {
+        "360": {
+          "pixel": "0.00%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.05%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.08%/0.03%, footer 0.00%/0.00% (1440/360)",
+        "chrome": "chrome parity 0 deltas 1440+360"
+      },
+      "verdict": "archetype-navex-portal: pages 1/1 live, blocks 2, gate 1440 0.05% / 360 0%, requests 0"
+    },
+    "cluster-navex-portal": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "navex-portal"
+      ],
+      "pages": 0,
+      "blocks": 0,
+      "startedAt": "2026-12-01T01:14:09Z",
+      "endedAt": "2026-12-01T01:14:09Z",
+      "gates": {},
+      "verdict": "cluster-navex-portal: pages 0/0 (no siblings: archetype index is the template's only page), blocks 0, requests 0"
+    },
+    "archetype-faq": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "faq"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:19:33Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:32:49Z",
+      "gates": {
+        "360": {
+          "pixel": "0.02%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.01%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.00%/0.00%, footer 0.00%/0.01% (1440/360)",
+        "chrome": "chrome parity 0 deltas 1440+360"
+      },
+      "verdict": "archetype-faq: pages 1/1 live, blocks 2 (faq new, bottom-logo reused), gate 1440 0.01% / 360 0.02%, requests 0"
+    },
+    "archetype-compliance-tools": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "compliance-tools"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:19:33Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:34:20Z",
+      "gates": {
+        "360": {
+          "pixel": "0.21%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.00%/0.00%, footer 0.00%/0.01% (1440/360)",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "archetype-compliance-tools: pages 1/1 live, blocks 2, gate 1440 0% / 360 0.21%, requests 0"
+    },
+    "archetype-report-options": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "report-options"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:19:33Z",
+      "blocks": 1,
+      "endedAt": "2026-12-01T01:32:22Z",
+      "gates": {
+        "360": {
+          "pixel": "0.02%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "1440": {
+          "pixel": "0.01%",
+          "dh": 0,
+          "clipped": 0
+        },
+        "crop": "header 0.00%/0.00%, footer 0.00%/0.01% (1440/360)",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "archetype-report-options: pages 1/1 live, blocks 1 (report-cards new, bottom-logo reused), gate 1440 0.01% / 360 0.02%, requests 0"
+    },
+    "cluster-report-options": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "report-options"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:32:34Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:44:21Z",
+      "gates": {
+        "360": {
+          "sibling": "0.02%",
+          "dh": 0
+        },
+        "1440": {
+          "sibling": "0.01%",
+          "dh": 0
+        },
+        "crop": "header/footer 0.00% both widths",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "cluster-report-options: pages 1/1 live, blocks 2 (report-cards and the shared bottom-logo reused, no code change), gate 1440 0.01% / 360 0.02%, requests 0"
+    },
+    "cluster-hotline-home": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "hotline-home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:34:20Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:43:54Z",
+      "gates": {
+        "360": {
+          "sibling": "0.24%",
+          "dh": 0
+        },
+        "1440": {
+          "sibling": "0.07%",
+          "dh": 0
+        },
+        "crop": "header/footer 0.00% both widths",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "cluster-hotline-home: pages 1/1 live, blocks 2 (reused, unchanged), gate 1440 0.07% / 360 0.24%, requests 0"
+    },
+    "cluster-faq": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "faq"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:34:20Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:45:07Z",
+      "gates": {
+        "360": {
+          "sibling": "0.02%",
+          "dh": 0
+        },
+        "1440": {
+          "sibling": "0.01%",
+          "dh": 0
+        },
+        "crop": "header/footer 0.00% both widths",
+        "chrome": "chrome parity 0 deltas 1440+360; accordion probe pass"
+      },
+      "verdict": "cluster-faq: pages 1/1 live, blocks 2 (faq, bottom-logo; no block code changed), gate 1440 0.01% / 360 0.02%, requests 0"
+    },
+    "cluster-compliance-tools": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "compliance-tools"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:43:54Z",
+      "blocks": 2,
+      "endedAt": "2026-12-01T01:53:53Z",
+      "gates": {
+        "360": {
+          "sibling": "0.19%",
+          "dh": 0
+        },
+        "1440": {
+          "sibling": "0.00%",
+          "dh": 0
+        },
+        "crop": "header/footer 0.00% both widths",
+        "chrome": "chrome parity within tolerance 1440+360"
+      },
+      "verdict": "cluster-compliance-tools: pages 1/1 live, blocks 2, gate 1440 0% / 360 0.19%, requests 0"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "hotline-home",
+        "faq",
+        "compliance-tools",
+        "report-options",
+        "navex-portal"
+      ],
+      "pages": 9,
+      "startedAt": "2026-12-01T01:54:04Z",
+      "endedAt": "2026-12-01T02:00:18Z",
+      "gates": {
+        "1440": {
+          "summary": "stardust/replica/gates/all-1440/summary.json",
+          "pass": 9,
+          "fail": 0,
+          "maxPixel": "2.81% (es compliance; en compliance 2.46%) — live edge cache served compliance-tiles.css from before the padding fix (preview 0%); code purged, re-check after edge expiry"
+        }
+      },
+      "verdict": "gate-all-1440: 9 PASS / 0 FAIL / 0 error of 9 on the live host; all Δh 0; compliance pair 2.46%/2.81% from a stale edge copy of compliance-tiles.css, others <= 0.07%"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "hotline-home",
+        "faq",
+        "compliance-tools",
+        "report-options",
+        "navex-portal"
+      ],
+      "pages": 9,
+      "startedAt": "2026-12-01T02:00:29Z",
+      "endedAt": "2026-12-01T02:02:42Z",
+      "gates": {
+        "360": {
+          "summary": "stardust/replica/gates/all-360/summary.json",
+          "pass": 9,
+          "fail": 0,
+          "maxPixel": "0.24%"
+        }
+      },
+      "verdict": "gate-all-360: 9 PASS / 0 FAIL / 0 error of 9 on the live host; all Δh 0; max 0.24%"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "pages": 9,
+      "startedAt": "2026-12-01T02:02:50Z",
+      "endedAt": "2026-12-01T02:11:43Z",
+      "gates": {
+        "2560": {
+          "summary": "stardust/replica/gates/wide-2560/summary.json",
+          "pass": 9,
+          "maxPixel": "1.4% (es compliance, stale edge css)"
+        }
+      },
+      "verdict": "gate-all-wide: wide 2560px: 0 pages over threshold or off in height (9 PASS, max 1.4%); coverage --gate 1440+360: 9/9 matched, 0 flips"
+    }
+  }
+}

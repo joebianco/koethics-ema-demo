@@ -1,0 +1,24 @@
+{
+  "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-12-01T02:20:00Z" },
+  "method": "rebuilt natively in EDS blocks (portal-forms, faq, hotline-banner, compliance-tiles) and the foundation header; forms post to the source endpoints unchanged; presence + no-error replay on the live host (form submissions are not replayed against the production hotline endpoints — the portal unit's intercepted-submit probe verified the field set)",
+  "features": [
+    { "id": "f-form-companyform", "feature": "portal organisation search form", "class": "F", "pages": 1, "disposition": "rebuild-native", "reproducibility": "needs-backend", "status": "interim", "verifiedBy": "intercepted submit: same field set as source, POST to https://secure.ethicspoint.com/domain/en/report_company.asp", "owner": "confirm the production form endpoints stay on secure.ethicspoint.com",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": "form#companyform input[name='CompanyName']", "min": 1 } ] },
+    { "id": "f-form-loginform", "feature": "portal follow-up login form", "class": "F", "pages": 1, "disposition": "rebuild-native", "reproducibility": "needs-backend", "status": "interim", "verifiedBy": "intercepted submit: username + password POST to https://secure.ethicspoint.com/domain/en/login_reporter.asp", "owner": "confirm the production form endpoints stay on secure.ethicspoint.com",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": "form#LoginForm input[name='password']", "min": 1 } ] },
+    { "id": "t-truste-seal", "feature": "TRUSTe privacy seal link", "class": "T", "pages": 1, "disposition": "embed-passthrough", "reproducibility": "self", "status": "interim",
+      "checks": [ { "type": "dom-count", "path": "/", "selector": "a[href*='truste'] img", "min": 1 } ] },
+    { "id": "chrome-ask-a-question", "feature": "header Ask a Question flyout", "class": "M", "pages": 8, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "dom-count", "path": "/domain/media/en/gui/51294/", "selector": "#ep-resources a", "min": 2 } ] },
+    { "id": "chrome-language-modal", "feature": "header language chooser", "class": "M", "pages": 8, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "dom-count", "path": "/domain/media/en/gui/51294/", "selector": "#ep-lang-modal a", "min": 23 } ] },
+    { "id": "chrome-hamburger", "feature": "mobile nav toggle", "class": "M", "pages": 8, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "dom-count", "path": "/domain/media/en/gui/51294/report", "selector": "#nav-links", "min": 1 } ] },
+    { "id": "faq-accordion", "feature": "FAQ accordion", "class": "M", "pages": 2, "disposition": "rebuild-native", "reproducibility": "self", "status": "done", "verifiedBy": "cluster probes: click/Enter open+close, marker x, 0 page errors (en + es)",
+      "checks": [ { "type": "dom-count", "path": "/domain/media/en/gui/51294/faq", "selector": ".faq .faq-item", "min": 2 }, { "type": "dom-count", "path": "/domain/media/es/gui/51294/faq", "selector": ".faq .faq-item", "min": 2 } ] },
+    { "id": "tile-roll-text", "feature": "tile hover roll text", "class": "M", "pages": 4, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "dom-count", "path": "/domain/media/en/gui/51294/", "selector": ".hotline-banner a", "min": 2 }, { "type": "dom-count", "path": "/domain/media/en/gui/51294/compliance", "selector": ".compliance-tiles a", "min": 2 } ] },
+    { "id": "page-errors", "feature": "no uncaught errors", "class": "M", "pages": 9, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "no-page-errors", "paths": ["/", "/domain/media/en/gui/51294/", "/domain/media/en/gui/51294/faq", "/domain/media/en/gui/51294/report", "/domain/media/en/gui/51294/compliance", "/domain/media/es/gui/51294/", "/domain/media/es/gui/51294/faq", "/domain/media/es/gui/51294/report", "/domain/media/es/gui/51294/compliance"] } ] }
+  ]
+}

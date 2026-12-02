@@ -1,0 +1,194 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-11-30T23:46:38.785Z",
+  "url": "https://secure.ethicspoint.com/",
+  "width": 360,
+  "main": "#mainContent",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 900,
+  "scrollWidth": 850,
+  "root": "#mainContent",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Arial, Helvetica, sans-serif",
+    "n": 7
+   },
+   {
+    "stack": "\"Helvetica Neue\", Helvetica, sans-serif",
+    "n": 3
+   },
+   {
+    "stack": "Helvetica, Arial, sans-serif",
+    "n": 3
+   }
+  ],
+  "loadedFaces": [],
+  "textStyles": [
+   {
+    "key": "12/normal 400 Arial",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "li": 4
+    },
+    "sample": "Enter the name of the organization for which you are submitting a report and se…"
+   },
+   {
+    "key": "13.33/normal 400 Arial",
+    "fontSize": 13.33,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "field": 3
+    },
+    "sample": "CompanyName"
+   },
+   {
+    "key": "12/normal 400 Helvetica Neue",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Helvetica Neue",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "span": 3
+    },
+    "sample": "Enter Organization Name"
+   },
+   {
+    "key": "12/16 400 Arial",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "NAVEX's goal is to ensure that you can communicate issues and concerns associat…"
+   },
+   {
+    "key": "18/normal 700 Helvetica",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 2
+    },
+    "sample": "File a New Report via EthicsPoint®"
+   },
+   {
+    "key": "14/normal 400 helvetica",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "helvetica",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "field": 2
+    },
+    "sample": "Submit"
+   },
+   {
+    "key": "12/normal 700 Helvetica",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "Helvetica",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Providing anonymous, confidential hotlines for organizations worldwide."
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(51, 51, 51)",
+    "n": 7
+   },
+   {
+    "color": "rgb(245, 124, 32)",
+    "n": 5
+   },
+   {
+    "color": "rgb(65, 64, 66)",
+    "n": 3
+   },
+   {
+    "color": "rgb(110, 52, 4)",
+    "n": 2
+   },
+   {
+    "color": "rgb(245, 126, 32)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 57,
+   "right": 5,
+   "content": 298,
+   "leftCommon": {
+    "x": 57,
+    "n": 2
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"main","y":105,"h":300,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"tr","firstText":"File a New Report via EthicsPoint®"},
+  {"i":1,"region":"main","y":407,"h":276,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"tr","firstText":"Providing anonymous, confidential hotlines for organization…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"File a New Report via EthicsPoint®","x":33,"y":121,"w":385,"h":21,"fontFamily":"Helvetica","fontSize":18,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 124, 32)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"Enter Organization Name","x":57,"y":176,"w":135,"h":14,"fontFamily":"Helvetica Neue","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 124, 32)","lines":1},
+  {"section":0,"region":"main","kind":"control","tag":"input","role":"field","text":"CompanyName","x":57,"y":190,"w":298,"h":33,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(65, 64, 66)","lines":1},
+  {"section":0,"region":"main","kind":"control","tag":"input","role":"field","text":"Submit","x":273,"y":324,"w":82,"h":35,"fontFamily":"helvetica","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(110, 52, 4)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Follow-up on an Existing Report","x":437,"y":121,"w":375,"h":21,"fontFamily":"Helvetica","fontSize":18,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 124, 32)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"Report Key","x":461,"y":176,"w":60,"h":14,"fontFamily":"Helvetica Neue","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 124, 32)","lines":1},
+  {"section":0,"region":"main","kind":"control","tag":"input","role":"field","text":"username","x":461,"y":190,"w":298,"h":33,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(65, 64, 66)","lines":1},
+  {"section":0,"region":"main","kind":"text","tag":"span","role":null,"text":"Password","x":461,"y":247,"w":53,"h":14,"fontFamily":"Helvetica Neue","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 124, 32)","lines":1},
+  {"section":0,"region":"main","kind":"control","tag":"input","role":"field","text":"password","x":461,"y":261,"w":298,"h":33,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(65, 64, 66)","lines":1},
+  {"section":0,"region":"main","kind":"control","tag":"input","role":"field","text":"Submit","x":678,"y":325,"w":82,"h":35,"fontFamily":"helvetica","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(110, 52, 4)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"Providing anonymous, confidential hotlines for organizations worldwide.","x":23,"y":408,"w":804,"h":24,"fontFamily":"Helvetica","fontSize":12,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(245, 126, 32)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"NAVEX's goal is to ensure that you can communicate issues and concerns associat…","x":43,"y":462,"w":764,"h":42,"fontFamily":"Arial","fontSize":12,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We strive to make reporting issues and concerns via EthicsPoint® as straightfor…","x":43,"y":514,"w":764,"h":42,"fontFamily":"Arial","fontSize":12,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Enter the name of the organization for which you are submitting a report and se…","x":83,"y":568,"w":724,"h":14,"fontFamily":"Arial","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Click on the Violation Category that best describes the issue you are reporting","x":83,"y":582,"w":724,"h":14,"fontFamily":"Arial","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Agree to the \"Terms and Conditions\" then complete the form","x":83,"y":596,"w":724,"h":14,"fontFamily":"Arial","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Before submitting your report, create a password to follow-up on your report.","x":83,"y":610,"w":724,"h":14,"fontFamily":"Arial","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"After submitting your report, you'll be assigned a report key. Your password an…","x":43,"y":636,"w":764,"h":26,"fontFamily":"Arial","fontSize":12,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(51, 51, 51)","lines":1}
+ ]
+}

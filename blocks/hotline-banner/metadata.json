@@ -1,0 +1,11 @@
+{
+  "variantName": "hotline-banner",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Row of full-width action tiles that are links, each with an icon at the left edge and a bold title that swaps to roll-over text on hover.",
+  "contentPattern": "One row per tile: an icon image and a paragraph with a link whose bold run is the title and the following text is the roll-over text.",
+  "options": [],
+  "usage": "Hotline home action tiles (Report a Concern, Follow Up, etc.).",
+  "reuseGuidance": "Reuse for primary call-to-action tiles where the whole tile is a link.",
+  "memberVariantIds": []
+}

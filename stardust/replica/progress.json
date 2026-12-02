@@ -1,0 +1,356 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica",
+    "writtenAt": "2026-12-01T00:19:40.571Z"
+  },
+  "archetypes": {
+    "compliance-tools": {
+      "pageType": "compliance-tools",
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+      "prototype": "stardust/prototypes/domain-media-en-gui-51294-compliance-html-proposed.html",
+      "css": [
+        "stardust/prototypes/shared/canon.css",
+        "stardust/prototypes/domain-media-en-gui-51294-compliance-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js"
+      ],
+      "contentRoot": "main",
+      "widths": {
+        "360": {
+          "rounds": 1,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full first round; iter2 post-motion confirmation pixel 0.00%, Δh 0)"
+        },
+        "1440": {
+          "rounds": 1,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full first round; iter2 post-motion confirmation pixel 0.00%, Δh 0)"
+        }
+      },
+      "sourceSpecCompare": "exit 0 at 1440 and 360 (0 sections with height delta, 0 nodes off/missing/extra)",
+      "capProbe": "PASS at 2560 — 0 of 3 rows failed",
+      "chromeParity": "quiet at 1440 and 360 (gate chrome-parity within tolerance, live cache from source-spec capture)",
+      "motion": {
+        "observed": "motion-observe live+build @1440 (hover .col-33 a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger): 0 animations/transitions on live; class 'active' on .nav-links parity at 360; build-only 'is-open' class on the language modal (advisory, canon mechanism)",
+        "implemented": [
+          "tile hover title -> roll-text via source :hover display swap (dynamic-features row 8; display swap, not visible to the motion probe)",
+          "hamburger .nav-links.active and language modal via shared/chrome.js (unchanged canon)"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "hover transitions on .col-33 a and .resources (no animated property)"
+        ]
+      },
+      "residuals": [],
+      "passed": true,
+      "notes": "Live main is <main class=containReport> on both sides, so --main 'main'. Header/footer pasted unchanged from the hotline-home prototype; body.compliance swaps the background to gradient.jpg in per-archetype CSS. Bottom logo: .bottom-logo-ethics (ethics.png) + an unstyled .bottom-logo-check (source rule 'bottom-logo-check' lacks its selector dot, so check.png is never requested — replicated as an empty box). Tiles: source repeats id=complianceSection 4x (invalid); the prototype uses class .col-33.tile (two-class specificity keeps the ≤1024 margin-bottom:10px override). Back-port candidate: on compliance the source #epNAVEXFooter has no .contain class (index has it); compensated with 'body.compliance #epNAVEXFooter { width:auto; margin:0 }' in the per-archetype CSS — canon could make .contain on #epNAVEXFooter page-dependent. unit-geometry NOT RUN: no family for this slug in stardust/replica/units.json (4 tiles are a repeated unit; coordinator may declare one). Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+    },
+    "faq": {
+      "pageType": "faq",
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+      "prototype": "stardust/prototypes/domain-media-en-gui-51294-faq-html-proposed.html",
+      "css": [
+        "stardust/prototypes/shared/canon.css",
+        "stardust/prototypes/domain-media-en-gui-51294-faq-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js",
+        "stardust/prototypes/domain-media-en-gui-51294-faq-html.js"
+      ],
+      "contentRoot": "main",
+      "widths": {
+        "360": {
+          "rounds": 2,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full: content-diff none, unit-geometry 9/9, clip advisory horizontal 2 = live footer nowrap line, same both sides; iter2 post-motion pixel round 0.00%)"
+        },
+        "1440": {
+          "rounds": 3,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter2 --full: content-diff none, unit-geometry 9/9; iter3 post-motion pixel round 0.00%; iter1 failed only on 9 nothing-lost ROLE DOWNGRADE from a <button> inside each question h2, fixed by keeping the text in the h2)"
+        }
+      },
+      "sourceSpec": "source-spec compare exit 0 at 1440 and 360 (0 sections with a height delta, 0 nodes off, 0 missing, 0 extra)",
+      "capProbe": "PASS at 2560 — 0 of 11 rows failed",
+      "chromeParity": "quiet at 1440 and 360 (gate chrome-parity within tolerance; header/footer pasted unchanged from the hotline-home prototype)",
+      "motion": {
+        "observed": "motion-observe live+build @1440 with --click '.faq h2': class expand-button-opened on the h2 and expand-text-opened on the answer fired on live (closed class removed); no CSS animations/transitions, no widget frame change, header static",
+        "implemented": [
+          "FAQ accordion (dynamic-features row 7): rows render collapsed; click (or Enter/Space on the focusable h2) swaps expand-button-closed/-opened (+ / x marker via source ::after rules) and expand-text-closed/-opened, toggles the answer's hidden attribute — motion-compare parity 2/2, 0 missing, 0 extra"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "accordion height animation (no animation/transition or sampled change recorded on live)"
+        ]
+      },
+      "units": "stardust/replica/units.json family faq-rows (origin 'div.faq > div', build '.faq > .faq-item', n 9) — PASS 9/9 at both widths",
+      "residuals": [],
+      "passed": true,
+      "backPortCandidates": [
+        "Live FAQ footer #epNAVEXFooter has no .contain (hotline-home's has); compensated per-archetype with '.faq-page #epNAVEXFooter { width: auto; margin: 0; }'. Canon could make the .contain on #epNAVEXFooter page-specific (or move this rule into canon keyed off a body class)."
+      ],
+      "notes": "Body has no class on live; prototype uses body.faq-page (not 'faq', which would let the source rule '.faq h1 {color:#000}' hit the #speak strapline). Answers verbatim from the captured HTML; first eight are <p class=expand-text>, CodeGPT is a <div class=expand-text> with two <p> (granularity kept — the source 'div.faq div' padding applies only to it). Links: mailto via link.asp and consentFR.html resolved to absolute https://secure.ethicspoint.com/..., KOEthics.com kept. A11y candidate: question h2 is focusable (tabindex=0, aria-controls, Enter/Space) rather than wrapping a <button>, because a button inside the h2 tripped content-diff's role-downgrade check. Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+    },
+    "hotline-home": {
+      "pageType": "hotline-home",
+      "slug": "domain-media-en-gui-51294-index-html",
+      "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+      "prototype": "stardust/prototypes/domain-media-en-gui-51294-index-html-proposed.html",
+      "css": [
+        "stardust/prototypes/shared/canon.css",
+        "stardust/prototypes/domain-media-en-gui-51294-index-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js"
+      ],
+      "contentRoot": "body > .fill:not(header):not(footer)",
+      "widths": {
+        "360": {
+          "rounds": 2,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full, iter2 post-motion pixel round)"
+        },
+        "1440": {
+          "rounds": 3,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter3 --full, post-motion confirmation; iter1/iter2 failed only on root selector split and the header-contract probe not yet compared, pixel 0.00% in all three)"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 5 rows failed",
+      "chromeParity": "quiet at 1440 and 360 (header 6/6 and 1/1 texts, footer 10/10); header contract chrome-compare 0 errors (390,1440) → stardust/chrome/header-parity.json",
+      "motion": {
+        "observed": "motion-observe live+build @1440 (hover .buttons a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger): no animations/transitions on live; class 'active' on .nav-links fired on live and matched on build",
+        "implemented": [
+          "hamburger toggles .nav-links.active (parity)",
+          "language modal open via globe / close via ✖, Escape, backdrop (display swap; build uses .is-open class — advisory extra class, live toggles inline display)",
+          "tile hover title→roll-text and Ask a Question flyout via source :hover rules (display swaps, not visible to the motion probe; verified on build)"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "hover transitions on .buttons a and .resources (no animated property)"
+        ]
+      },
+      "residuals": [],
+      "passed": true,
+      "notes": "Shared canon: header/footer markup uses header.site-header.fill / footer.site-footer.fill with the source ids (#navBg, #epLang*, #epResources, #speak, #epAttention, #epNAVEXFooter) so later archetypes paste unchanged; lang-dependent rules (:lang(es) nav 13px etc.) key off <html lang>. Live has no <main>: the content root is the custom <banner> element; the prototype uses <main class=\"banner fill\">, both matched by 'body > .fill:not(header):not(footer)' (use the same --main for later archetypes only if their root is also a body-level .fill; FAQ/report use <main>). Hamburger is an unnamed <button> to keep chrome-parity quiet (source div has no name) — a11y candidate. Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+    },
+    "navex-portal": {
+      "pageType": "navex-portal",
+      "slug": "index",
+      "liveUrl": "https://secure.ethicspoint.com/",
+      "liveFinalUrl": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+      "referenceUrl": "reference-url.mjs: the inventory URL https://secure.ethicspoint.com/ (finalUrl accepted via the redirect the page record followed); gate run against the inventory URL",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "css": [
+        "stardust/prototypes/index.css"
+      ],
+      "mainSelector": "#mainContent",
+      "chromeRegions": "GATE_CHROME_REGION=header=#topNav|.portal-topnav;brandbar=#mainNavBar|.portal-brandbar;footer=#footer|footer.portal-footer (live has no header/footer landmarks)",
+      "widths": {
+        "360": {
+          "rounds": 3,
+          "countedRounds": 2,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": 0,
+          "verdict": "PASS (iter3 --full confirmation)"
+        },
+        "1440": {
+          "rounds": 3,
+          "countedRounds": 1,
+          "pixelAligned": 0.05,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": 0,
+          "verdict": "PASS (iter3 --full confirmation)"
+        }
+      },
+      "capProbe": "PASS at 2560 — wrapper cap 806=806, module 1 412=412, module 2 full-bleed both",
+      "chromeParity": "quiet at 1440 and 360 (header #topNav, brandbar #mainNavBar, footer #footer)",
+      "motion": {
+        "observed": [
+          "hover .submit-button: color (source :hover gradient/colour)"
+        ],
+        "implemented": [
+          ".submit-button:hover / :active (source rules)",
+          "language dropdown li:hover display (source CSS, display not in the probe's property set — kept as the page's only language navigation)",
+          "footer link hover underline (source rule)"
+        ],
+        "dead": [
+          "header scroll-morph (none on live)",
+          "lang li hover: no measured colour/transform diff",
+          "footer link hover: no measured colour diff"
+        ],
+        "compare": "motion-compare: 1 parity, 0 missing, 0 extra"
+      },
+      "dynamicFeatures": {
+        "row1": "form#companyform native, POST https://secure.ethicspoint.com/domain/en/report_company.asp, fields CompanyName, submit, hidden command=submit",
+        "row2": "form#LoginForm native, POST https://secure.ethicspoint.com/domain/en/login_reporter.asp, hidden RedirectToDefaultReporter/TimeZoneOffset/BrowserConfiguredLanguage/Language/PageType, username, password, submit3; TimeZoneOffset + BrowserConfiguredLanguage set by inline script as source; source onsubmit clearSession() (login.js, session-cookie cleanup on the source host) not reproduced",
+        "row3": "TRUSTe seal image + validation link, same URLs (https:)"
+      },
+      "residuals": [
+        "360: source is a fixed 850px column (no viewport meta) and overflows the document by 490px; the HARD overflow assert forbids that on the build, so below 850px the page sits in .portal-scroller (overflow-x:auto, scrollbar hidden). Pixels identical (0.00%), content reachable by horizontal scroll inside the wrapper; source-spec compare @360 reports the right-hand form's 6 nodes as missing (outside the wrapper's visible box) — coordinator decision / register candidate"
+      ],
+      "passed": true,
+      "notes": "Layout re-authored with divs (flex row 412+392, 2px gaps, inner form grids as display:table) instead of the source layout tables; the source's empty <p> spacers are padding/margins. The source page is limited-quirks (XHTML transitional): the TRUSTe img is display:block to match the image-only line height. Fonts: Helvetica/Arial/'Helvetica Neue' system stacks only — no Unity faces, no licensing alert for this page. impeccable hook: added ignore-value design-system-font 'Helvetica Neue' (source .form-container font)."
+    },
+    "report-options": {
+      "pageType": "report-options",
+      "slug": "domain-media-en-gui-51294-report-html",
+      "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+      "prototype": "stardust/prototypes/domain-media-en-gui-51294-report-html-proposed.html",
+      "css": [
+        "stardust/prototypes/shared/canon.css",
+        "stardust/prototypes/domain-media-en-gui-51294-report-html.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js"
+      ],
+      "contentRoot": "main.containReport",
+      "units": "report-cards (n=2, required) declared in stardust/replica/units.json",
+      "widths": {
+        "360": {
+          "rounds": 2,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full: content-diff 0/0, chrome-parity within tolerance, Clipped 0 (advisory horizontal 2 = footer table overflow, same as live), unit-geometry 2 units 0 off; iter2 post-motion pixel round 0.00%, dh 0)"
+        },
+        "1440": {
+          "rounds": 2,
+          "pixelAligned": 0,
+          "dh": 0,
+          "clipped": 0,
+          "contentRed": 0,
+          "contentLost": 0,
+          "overflow": false,
+          "verdict": "PASS (iter1 --full: content-diff 0/0, visual-diff 0 flags, chrome-parity within tolerance, Clipped 0; iter2 post-motion pixel round 0.00%, dh 0)"
+        }
+      },
+      "sourceSpecCompare": "exit 0 at 1440 and 360 before the first gate round (0 section deltas, 0 nodes off)",
+      "capProbe": "PASS at 2560 — 0 of 3 rows failed",
+      "chromeParity": "quiet at 1440 and 360 (gate --full chrome-parity within tolerance)",
+      "motion": {
+        "observed": "motion-observe live+build @1440 (hover .red a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger; hover .red a): no animations/transitions on live; class 'active' on .nav-links fired on live and matched on build (parity)",
+        "implemented": [
+          "hamburger toggles .nav-links.active (shared chrome.js, parity)",
+          "language modal open/close (shared chrome.js; build adds advisory .is-open class, live toggles inline display)"
+        ],
+        "dead": [
+          "header scroll-morph",
+          "hover .red a (no measured diff)",
+          "hover .resources (display swap only, no animated property)",
+          "#epLangButton / .close-modal (no sampled motion)"
+        ]
+      },
+      "residuals": [],
+      "passed": true,
+      "backPortCandidates": [
+        "Footer: live report/faq/compliance pages render <div id=\"epNAVEXFooter\"> WITHOUT class .contain (only index has it). Canon markup (pasted unchanged) carries .contain, which insets the footer table by 18px at <=1024px. Compensated per-archetype with `body.report #epNAVEXFooter { width: auto; margin: 0; }`. Back-port: make .contain on #epNAVEXFooter index-only in the canon markup, or move this override into canon keyed on a non-index body class."
+      ],
+      "notes": "Hidden/collapsed content check: the captured report HTML has no hidden phone-number section (ciPhoneNumbers3.js is loaded but renders nothing on this page); the initial state is the two visible cards only. Source duplicates id=\"reportSection\" on both cards — re-authored as class .report-card (values from #reportSection). The <br> between the sentence and the CTA pill is kept as in the source (it supplies the measured line gap). phone.html is not an in-scope page, so its link is absolute https://secure.ethicspoint.com/domain/media/en/gui/51294/phone.html; Report Online stays https://cocacola.intake.app.navexone.com/where. Header markup pasted unchanged from the index prototype (live report header identical: 108px @1440, 105px @360). Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+    }
+  },
+  "siblings": {
+    "domain-media-es-gui-51294-index-html": {
+      "archetype": "domain-media-en-gui-51294-index-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "variance-probe",
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/domain/media/es/gui/51294/index.html"
+    },
+    "domain-media-es-gui-51294-report-html": {
+      "archetype": "domain-media-en-gui-51294-report-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "variance-probe",
+        "content-count",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/domain/media/es/gui/51294/report.html"
+    },
+    "domain-media-es-gui-51294-faq-html": {
+      "archetype": "domain-media-en-gui-51294-faq-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 2 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "content-count",
+        "variance-probe"
+      ],
+      "migrated": "stardust/migrated/domain/media/es/gui/51294/faq.html"
+    },
+    "domain-media-es-gui-51294-compliance-html": {
+      "archetype": "domain-media-en-gui-51294-compliance-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-fidelity",
+        "variance-probe",
+        "content-count",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/domain/media/es/gui/51294/compliance.html"
+    }
+  }
+}

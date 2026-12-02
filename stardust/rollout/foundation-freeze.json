@@ -1,0 +1,37 @@
+{
+  "frozenAt": "2026-12-01T00:57:23.134Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "5b332d7be920c96d932929b8680f7a1d947b48eebf32f53bc5f24c3e16b7b4ab",
+    "blocks/footer/footer.js": "de47c07d519884b8cde9400c7892b1a6f2b8844d4b2f6c81f514ed1b7518808a",
+    "blocks/header/header.css": "2f5121862d4029b855e20aa94227276ef3cb385fd84692ac88d41a5558f1b650",
+    "blocks/header/header.js": "62a1a59dd0067f5fab1508a29548a789eb352bcd9eab46e7e71059781f5ab285",
+    "fonts/LICENSING.md": "a54d7b626c28bed258d3db735442190a224e0142aee244bbcc9289e67dc2923c",
+    "fonts/roboto-medium.woff2": "3310766b8f58538d07abded74a2babe1acbe1a3ee820d5b8c8265da666f4fb0c",
+    "fonts/roboto-regular.woff2": "796de064b8d80eba7ccacb8ba67d77fdbcdf4b385c844645d452c24537b3108f",
+    "fonts/unity-bold.ttf": "69e76ffbbe8266aa3d51964c5190c12aa8ef9f315206f827e4e79e918dd95094",
+    "fonts/unity-regular.ttf": "6cb56fcd47b98e3764cbfdf1046671d100a9fd57a455a56350691380b7c40544",
+    "head.html": "febf320b5244a1634f688726999064ba4b95335ec71ef14628d4806501baca65",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "ac21f825288cfc82c52a6acd9c57bbb76a2017ee1b06319d493244f32751249a",
+    "scripts/consented.js": "8a0ec7239cfab36c9bbfd8e7cde178c6c9061f68da8539879411ee9fa09b18ab",
+    "scripts/scripts.js": "003ac9ebf3d87a668f78311c53a4b7876e14cbbc0fe9bcc5b1cc16fc65ad1d72",
+    "styles/fonts.css": "b1d3943d6a60e25c67e78ef1dd915ef5a1507c75b2a39532d483a76abea82d71",
+    "styles/images/background.jpeg": "c84e825017cc632752cc95b337a58284557fa0645446e6c6d64bd91082c9875e",
+    "styles/images/gradient.jpg": "7b370ea6c84ba8f3f53d545ab30e4e527fd95f98d5108b76f9aece24896fcbef",
+    "styles/images/lang.png": "c545dc19a99c213dac320018100f27bed03f19473e8ebf20296fad5a1547fe8c",
+    "styles/images/logo-white.svg": "fa0a45f1578ce6ea5ef27c7ca2e837f3d7e5e2177eef3432567dc02abce50008",
+    "styles/images/portal-background.png": "337b7cfc0c3023598f69f619c0717a2c9d8d52613620ae15c43b1440a589ed63",
+    "styles/images/portal-bg-header.png": "52f5371013a7c2c451e2f8505eacd5fdf70a6a348fab20fd9dcbeab6770415d9",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "c4124f15b2a14fa594bc741658eb804a3fc5ddb7dc27cdd8301a7af773a1b94c"
+  }
+}

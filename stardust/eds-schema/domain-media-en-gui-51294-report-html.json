@@ -1,0 +1,59 @@
+{
+ "source": "file:///workspace/e13aac51/stardust/prototypes/domain-media-en-gui-51294-report-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "flex",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Report a Concern Online"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Report confidentially and anonymously online, without fear of retaliation."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Report Online",
+     "href": "https://cocacola.intake.app.navexone.com/where"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Report a Concern by Phone"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Report confidentially and anonymously by phone, without fear of retaliation."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Report by Phone",
+     "href": "https://secure.ethicspoint.com/domain/media/en/gui/51294/phone.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.col-50",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

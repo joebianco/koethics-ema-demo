@@ -1,0 +1,11 @@
+{
+  "variantName": "report-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Two white cards side by side, each with a title, text and a red pill call-to-action button.",
+  "contentPattern": "One row per card: a heading, text paragraphs and a paragraph holding only a link (the CTA).",
+  "options": [],
+  "usage": "Report options page (Report a Concern Online / by Phone).",
+  "reuseGuidance": "Reuse for side-by-side option cards with a single CTA each.",
+  "memberVariantIds": []
+}

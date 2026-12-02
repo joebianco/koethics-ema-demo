@@ -1,0 +1,28 @@
+{
+  "faq-rows": {
+    "origin": "div.faq > div",
+    "build": ".faq > .faq-item",
+    "n": 9,
+    "required": true,
+    "pages": [
+      "domain-media-en-gui-51294-faq-html"
+    ],
+    "templates": [
+      "faq"
+    ]
+  },
+  "report-cards": {
+    "origin": "main.containReport section.flex > .col-50",
+    "build": "main.containReport section.flex > .report-card",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-es-gui-51294-report-html"
+    ],
+    "templates": [
+      "report-options"
+    ],
+    "eds": "main .report-cards .report-card"
+  }
+}

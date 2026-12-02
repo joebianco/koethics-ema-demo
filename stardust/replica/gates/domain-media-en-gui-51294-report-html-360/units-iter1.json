@@ -1,0 +1,370 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T00:15:46.215Z",
+  "tol": 4,
+  "n": 2,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "at": "2026-12-01T00:15:33.763Z",
+  "docH": 1258
+ },
+ "eds": {
+  "url": "http://localhost:8791/domain-media-en-gui-51294-report-html-proposed.html",
+  "at": "2026-12-01T00:15:46.002Z",
+  "docH": 1258
+ },
+ "results": [
+  {
+   "sel": "main.containReport section.flex > .col-50=main.containReport section.flex > .report-card",
+   "family": "report-cards",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "main.containReport > section.flex > div#reportSection"
+     },
+     "eds": {
+      "path": "main.containReport > section.flex > div.col-50.report-card"
+     },
+     "rows": [
+      {
+       "key": "heading:report a concern online",
+       "role": "heading",
+       "text": "report a concern online",
+       "edsText": "report a concern online",
+       "byPosition": false,
+       "origin": {
+        "x": -5,
+        "y": 10,
+        "w": 319,
+        "h": 96
+       },
+       "eds": {
+        "x": -5,
+        "y": 10,
+        "w": 319,
+        "h": 96,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      },
+      {
+       "key": "text:report confidentially and anonymously on",
+       "role": "text",
+       "text": "report confidentially and anonymously online, without fear o",
+       "edsText": "report confidentially and anonymously online, without fear o",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 122,
+        "w": 290,
+        "h": 57
+       },
+       "eds": {
+        "x": 25,
+        "y": 122,
+        "w": 290,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "box:span.red#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 214,
+        "w": 280,
+        "h": 39
+       },
+       "eds": {
+        "x": 30,
+        "y": 214,
+        "w": 280,
+        "h": 39,
+        "sel": "span.red",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:report online",
+       "role": "link",
+       "text": "report online",
+       "edsText": "report online",
+       "byPosition": false,
+       "origin": {
+        "x": 30,
+        "y": 214,
+        "w": 280,
+        "h": 39
+       },
+       "eds": {
+        "x": 30,
+        "y": 214,
+        "w": 280,
+        "h": 39,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 10,
+       "y": 135,
+       "w": 340,
+       "h": 263
+      },
+      "eds": {
+       "x": 10,
+       "y": 135,
+       "w": 340,
+       "h": 263
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "main.containReport > section.flex > div#reportSection"
+     },
+     "eds": {
+      "path": "main.containReport > section.flex > div.col-50.report-card"
+     },
+     "rows": [
+      {
+       "key": "heading:report a concern by phone",
+       "role": "heading",
+       "text": "report a concern by phone",
+       "edsText": "report a concern by phone",
+       "byPosition": false,
+       "origin": {
+        "x": -5,
+        "y": 10,
+        "w": 319,
+        "h": 96
+       },
+       "eds": {
+        "x": -5,
+        "y": 10,
+        "w": 319,
+        "h": 96,
+        "sel": "h2",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      },
+      {
+       "key": "text:report confidentially and anonymously by",
+       "role": "text",
+       "text": "report confidentially and anonymously by phone, without fear",
+       "edsText": "report confidentially and anonymously by phone, without fear",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 122,
+        "w": 290,
+        "h": 57
+       },
+       "eds": {
+        "x": 25,
+        "y": 122,
+        "w": 290,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "box:span.red#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 214,
+        "w": 290,
+        "h": 58
+       },
+       "eds": {
+        "x": 25,
+        "y": 214,
+        "w": 290,
+        "h": 58,
+        "sel": "span.red",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:report by phone",
+       "role": "link",
+       "text": "report by phone",
+       "edsText": "report by phone",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 214,
+        "w": 290,
+        "h": 58
+       },
+       "eds": {
+        "x": 25,
+        "y": 214,
+        "w": 290,
+        "h": 58,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 10,
+       "y": 418,
+       "w": 340,
+       "h": 282
+      },
+      "eds": {
+       "x": 10,
+       "y": 418,
+       "w": 340,
+       "h": 282
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

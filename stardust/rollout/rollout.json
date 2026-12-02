@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-01T00:23:55.963Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://secure.ethicspoint.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "e13aac51",
+      "ref": "main"
+    },
+    "liveHost": "main--e13aac51--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 9,
+    "discovered": 9,
+    "capped": false,
+    "pageCap": 9
+  },
+  "lastRun": {
+    "at": "2026-12-01T02:14:28.898Z",
+    "pages": {
+      "total": 9,
+      "verified": 9,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 7,
+      "converted": 7,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

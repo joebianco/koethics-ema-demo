@@ -1,0 +1,174 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/domain-media-en-gui-51294-faq-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/domain-media-en-gui-51294-faq-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 1716,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 0,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/domain-media-en-gui-51294-faq-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1716,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 0,
+    "compared": {
+      "width": 360,
+      "height": 1716,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1716,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html",
+      "source": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "7209504798e5775f",
+      "options": "f8db89973f508ac3",
+      "reference": "5598eaff19f68116",
+      "archetype": "88765ff151c7e43f",
+      "captures": "75abe4fecb2e9efc",
+      "instruments": "d2a04275ebc8a03a",
+      "prototype": "51b6fba8205eb606",
+      "page content": "a8882395328fa227"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 2,
+          "textNodes": 21,
+          "controls": 6,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": null,
+            "path": "tbody > tr > td > div.line1",
+            "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": null,
+            "path": "td > div.line2 > span.cookie > a",
+            "text": "cookie statement",
+            "cutMin": 41,
+            "cutMax": 41
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      },
+      "units": {
+        "verdict": {
+          "units": 9,
+          "within": 9,
+          "off": 0,
+          "hidden": 0,
+          "missing": 0,
+          "errors": 0,
+          "requiredOff": 0
+        },
+        "required": true,
+        "errors": []
+      }
+    },
+    "at": "2026-12-01T00:22:00.421Z"
+  }
+}

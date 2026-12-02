@@ -1,0 +1,99 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T01:09:25.558Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 0,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 10,
+   "offPage": 8,
+   "textNodes": 21,
+   "controls": 6,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": null,
+    "path": "div.portal-intro-wrapper > div.portal-intro.block > div.portal-intro-tagline > p",
+    "text": "providing anonymous, confidential hotlines for organizations",
+    "cutMin": 88,
+    "cutMax": 443
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": null,
+    "path": "div.portal-intro.block > div.instructions > ol > li",
+    "text": "enter the name of the organization for which you are submitt",
+    "cutMin": 42,
+    "cutMax": 259
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": null,
+    "path": "div.portal-footer > div.portal-footer-inner > div.portal-footer-text > a",
+    "text": "privacy statement",
+    "cutMin": 3,
+    "cutMax": 3
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": null,
+    "path": "div.portal-footer > div.portal-footer-inner > div.portal-footer-text > div.portal-footer-copyright",
+    "text": "© 2026 navex global inc., all rights reserved.",
+    "cutMin": 163,
+    "cutMax": 163
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 10,
+   "offPage": 7,
+   "textNodes": 19,
+   "controls": 6,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

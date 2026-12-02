@@ -1,0 +1,376 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-01T00:02:55.631Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://secure.ethicspoint.com/",
+      "http://localhost:8791/index-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://secure.ethicspoint.com/",
+    "http://localhost:8791/index-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#mainContent",
+      "isBody": false,
+      "leaves": 13,
+      "w2": 810
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 850,
+        "via": "fixed",
+        "selector": "#page",
+        "tier": -2,
+        "share": 1,
+        "section": -1,
+        "w1": 850,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 810,
+        "via": "fixed",
+        "selector": "#mainContent",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 810,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 806,
+        "via": "fixed",
+        "selector": "#feature > table > tbody",
+        "tier": 3,
+        "share": 1,
+        "section": -1,
+        "w1": 806,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 412,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 5,
+        "share": 0.15,
+        "section": 0,
+        "w1": 412,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 395,
+        "via": "fixed",
+        "selector": "tbody > tr > td > div.leftCol",
+        "tier": 6,
+        "share": 0.15,
+        "section": 0,
+        "w1": 395,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 342,
+        "via": "fixed",
+        "selector": "tr > td > div.leftCol > div.form-container",
+        "tier": 7,
+        "share": 0.08,
+        "section": 0,
+        "w1": 342,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "#companyform > table > tbody",
+        "tier": 10,
+        "share": 0.08,
+        "section": 0,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "table > tbody > tr > td",
+        "tier": 5,
+        "share": 0.23,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 375,
+        "via": "fixed",
+        "selector": "tbody > tr > td > div.rightCol",
+        "tier": 6,
+        "share": 0.23,
+        "section": 0,
+        "w1": 375,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 342,
+        "via": "fixed",
+        "selector": "tr > td > div.rightCol > div.form-container",
+        "tier": 7,
+        "share": 0.15,
+        "section": 0,
+        "w1": 342,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "div.form-container > form > table > tbody",
+        "tier": 10,
+        "share": 0.15,
+        "section": 0,
+        "w1": 300,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#feature > table > tbody > tr",
+        "px": 412,
+        "capSelector": "table > tbody > tr > td"
+      },
+      {
+        "index": 1,
+        "selector": "#feature > table > tbody > tr",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 850,
+    "contentMaxWidth": 806,
+    "contentFrom": "content",
+    "maxCap": 850,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 49
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#mainContent",
+      "isBody": false,
+      "leaves": 13,
+      "w2": 810
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 850,
+        "via": "fixed",
+        "selector": "body.portal > div.portal-scroller > div.portal-page",
+        "tier": -1,
+        "share": 1,
+        "section": -1,
+        "w1": 850,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 810,
+        "via": "fixed",
+        "selector": "#mainContent",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 810,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 806,
+        "via": "fixed",
+        "selector": "#feature > div.portal-feature__grid",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 806,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 412,
+        "via": "fixed",
+        "selector": "#feature > div.portal-feature__grid > div.portal-forms > div.portal-forms__cell.portal-forms__cell--left",
+        "tier": 4,
+        "share": 0.15,
+        "section": 0,
+        "w1": 412,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 395,
+        "via": "fixed",
+        "selector": "div.portal-feature__grid > div.portal-forms > div.portal-forms__cell.portal-forms__cell--left > section.portal-form.portal-form--left",
+        "tier": 5,
+        "share": 0.15,
+        "section": 0,
+        "w1": 395,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 342,
+        "via": "fixed",
+        "selector": "div.portal-forms > div.portal-forms__cell.portal-forms__cell--left > section.portal-form.portal-form--left > div.form-container",
+        "tier": 6,
+        "share": 0.08,
+        "section": 0,
+        "w1": 342,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "#companyform > div.form-grid__row",
+        "tier": 8,
+        "share": 0.08,
+        "section": 0,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#feature > div.portal-feature__grid > div.portal-forms > div.portal-forms__cell.portal-forms__cell--right",
+        "tier": 4,
+        "share": 0.23,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 375,
+        "via": "fixed",
+        "selector": "div.portal-feature__grid > div.portal-forms > div.portal-forms__cell.portal-forms__cell--right > section.portal-form.portal-form--right",
+        "tier": 5,
+        "share": 0.23,
+        "section": 0,
+        "w1": 375,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 342,
+        "via": "fixed",
+        "selector": "div.portal-forms > div.portal-forms__cell.portal-forms__cell--right > section.portal-form.portal-form--right > div.form-container",
+        "tier": 6,
+        "share": 0.15,
+        "section": 0,
+        "w1": 342,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "#LoginForm > div.form-grid__row",
+        "tier": 8,
+        "share": 0.08,
+        "section": 0,
+        "w1": 300,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "#LoginForm > div.form-grid__row",
+        "tier": 8,
+        "share": 0.08,
+        "section": 0,
+        "w1": 300,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#feature > div.portal-feature__grid > div.portal-forms",
+        "px": 412,
+        "capSelector": "#feature > div.portal-feature__grid > div.portal-forms > div.portal-forms__cell.portal-forms__cell--left"
+      },
+      {
+        "index": 1,
+        "selector": "#feature > div.portal-feature__grid > div.portal-intro",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 850,
+    "contentMaxWidth": 806,
+    "contentFrom": "content",
+    "maxCap": 850,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 44
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 806px = build 806px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 850px (#page) encloses the 806px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "outer content",
+        "detail": "live 810px (#mainContent) encloses the 806px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "412px = 412px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+}

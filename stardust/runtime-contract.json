@@ -1,0 +1,26 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "templates": {
+    "metadataKey": "Template",
+    "bodyClasses": ["hotline-home", "faq-page", "compliance-tools", "report-options", "navex-portal"],
+    "note": "page metadata Template sets the body class; foundation backgrounds, chrome variant and the #ep-navex-footer container rule key off it"
+  },
+  "language": {
+    "source": "metadata Language, else /domain/media/<lang>/ path segment, else en (scripts.js pageLanguage)",
+    "note": "html lang drives the canon's :lang() rules (es nav 13px) and the chrome document choice"
+  },
+  "chromeDocuments": {
+    "hotline-en": ["/nav", "/footer"],
+    "hotline-es": ["/es/nav", "/es/footer"],
+    "navex-portal": ["/portal/nav", "/portal/footer"],
+    "override": "page metadata nav / footer"
+  },
+  "strapline": "first section of each hotline page: the page h1 with Section Metadata Style = speak; hidden in main, moved into the header band by the header block",
+  "sections": "main > .section and its wrappers carry no margin/padding/max-width; every layout box is block-owned",
+  "bottomLogoAndRainbow": "not foundation: the bottom-logo block renders .bottom-logo-container and hr.rainbow (token --cc-rainbow) above the footer"
+}

@@ -1,0 +1,338 @@
+{
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 326,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 326,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 326,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 326,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#epLangButton",
+      "frames": [
+        {
+          "t": 16371.199999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16584.299999952316,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 16792.599999964237,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 17007.899999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".close-modal",
+      "frames": [
+        {
+          "t": 18059,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18270,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18481.19999998808,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18699.399999976158,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".col-33 a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".resources",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(255, 255, 255)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [],
+    "classMutations": []
+  }
+}

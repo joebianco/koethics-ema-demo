@@ -1,0 +1,179 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/index/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/index/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 900,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 0,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/index/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 900,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 0,
+    "compared": {
+      "width": 360,
+      "height": 900,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 900,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/index-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/index-proposed.html",
+      "source": "https://secure.ethicspoint.com/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f8db89973f508ac3",
+      "reference": "a2f0ad7d7718d614",
+      "archetype": "b02f32a4f6785d9c",
+      "captures": "13aec1e50067323a",
+      "instruments": "d2a04275ebc8a03a",
+      "prototype": "59419ca858061ece",
+      "page content": "ba92cdac4c774128"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 11,
+          "offPage": 11,
+          "textNodes": 19,
+          "controls": 6,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 4,
+            "clipper": "div.portal-scroller",
+            "path": "div.portal-intro > div.instructions > ol > li",
+            "text": "enter the name of the organization for which you are submitt",
+            "cutMin": 42,
+            "cutMax": 259
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.portal-scroller",
+            "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+            "text": "navex's goal is to ensure that you can communicate issues an",
+            "cutMin": 360,
+            "cutMax": 443
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.portal-scroller",
+            "path": "div#feature > div.portal-feature__grid > div.portal-intro > p#tagline",
+            "text": "providing anonymous, confidential hotlines for organizations",
+            "cutMin": 88,
+            "cutMax": 88
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.portal-scroller",
+            "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+            "text": "privacy statement",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.portal-scroller",
+            "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+            "text": "privacy statement",
+            "cutMin": 3,
+            "cutMax": 3
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.portal-scroller",
+            "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > div.portal-footer__copyright",
+            "text": "© 2026 navex global inc., all rights reserved.",
+            "cutMin": 163,
+            "cutMax": 163
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-01T00:22:02.632Z"
+  }
+}

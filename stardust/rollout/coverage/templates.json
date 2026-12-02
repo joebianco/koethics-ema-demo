@@ -1,0 +1,108 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-01T00:23:55.963Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-01T02:14:28.898Z",
+  "templates": [
+    {
+      "id": "domain-media-en-gui-51294-compliance-html",
+      "representativeSlug": "domain-media-en-gui-51294-compliance-html",
+      "pages": [
+        "domain-media-en-gui-51294-compliance-html",
+        "domain-media-es-gui-51294-compliance-html"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "bottom-logo",
+        "compliance-tiles"
+      ],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-faq-html",
+      "representativeSlug": "domain-media-en-gui-51294-faq-html",
+      "pages": [
+        "domain-media-en-gui-51294-faq-html",
+        "domain-media-es-gui-51294-faq-html"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "bottom-logo",
+        "faq"
+      ],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-index-html",
+      "representativeSlug": "domain-media-en-gui-51294-index-html",
+      "pages": [
+        "domain-media-en-gui-51294-index-html",
+        "domain-media-es-gui-51294-index-html"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "bottom-logo",
+        "hotline-banner"
+      ],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-report-html",
+      "representativeSlug": "domain-media-en-gui-51294-report-html",
+      "pages": [
+        "domain-media-en-gui-51294-report-html",
+        "domain-media-es-gui-51294-report-html"
+      ],
+      "pageCount": 2,
+      "blocks": [
+        "bottom-logo",
+        "report-cards"
+      ],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "portal-forms",
+        "portal-intro"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

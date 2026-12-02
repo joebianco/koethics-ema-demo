@@ -1,0 +1,163 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 811 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 40,
+  "textLen": 1184,
+  "images": [
+   {
+    "src": "bu-globe.png",
+    "natural": "202x22",
+    "rendered": "202x32",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "navex_rebrand_name_orange.svg",
+    "natural": "300x66",
+    "rendered": "124x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "navex_rebrand_footer_white.svg",
+    "natural": "300x68",
+    "rendered": "126x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seal?rid=90dc38ca-6e1d-4f98-bbd4-9931d1681c0a",
+    "natural": "142x45",
+    "rendered": "104x33",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "File a New Report via EthicsPoin",
+    "color": "rgb(245, 124, 32)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Follow-up on an Existing Report",
+    "color": "rgb(245, 124, 32)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "leftCol",
+    "width": 395,
+    "left": 23
+   },
+   {
+    "sel": "rightCol",
+    "width": 375,
+    "left": 437
+   },
+   {
+    "sel": "instructions",
+    "width": 804,
+    "left": 23
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 40,
+  "textLen": 1180,
+  "images": [
+   {
+    "src": "bu-globe-05677367.png",
+    "natural": "202x22",
+    "rendered": "202x32",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "navex_rebrand_name_orange-0ebd0b7d.svg",
+    "natural": "300x66",
+    "rendered": "124x30",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "navex_rebrand_footer_white-fd7310c7.svg",
+    "natural": "300x68",
+    "rendered": "126x24",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "seal?rid=90dc38ca-6e1d-4f98-bbd4-9931d1681c0a",
+    "natural": "142x45",
+    "rendered": "104x33",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "File a New Report via EthicsPoin",
+    "color": "rgb(245, 124, 32)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Follow-up on an Existing Report",
+    "color": "rgb(245, 124, 32)",
+    "fontSize": "18px",
+    "family": "Helvetica",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "portal-form",
+    "width": 395,
+    "left": 23
+   },
+   {
+    "sel": "portal-form",
+    "width": 375,
+    "left": 437
+   },
+   {
+    "sel": "instructions",
+    "width": 804,
+    "left": 23
+   }
+  ]
+ }
+}

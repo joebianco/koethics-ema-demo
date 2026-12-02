@@ -1,0 +1,11 @@
+{
+  "variantName": "compliance-tiles",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Red-bordered tool tiles laid out two per row, each with an icon above a bold title that swaps to roll-over text on hover.",
+  "contentPattern": "One row per tile: an icon image and a paragraph with a link whose bold run is the title and the following text is the roll-over text.",
+  "options": [],
+  "usage": "Compliance tools page tool cards (e.g. Disclosures and Approvals).",
+  "reuseGuidance": "Reuse for grids of linked tool tiles with icon, title and hover description.",
+  "memberVariantIds": []
+}

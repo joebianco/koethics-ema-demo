@@ -1,0 +1,712 @@
+{
+  "key": {
+    "probe": 3,
+    "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+    "width": 1440,
+    "regions": [
+      "header=@landmark",
+      "footer=@landmark"
+    ],
+    "state": ""
+  },
+  "probedAt": "2026-11-30T23:46:31.974Z",
+  "regions": {
+    "header": {
+      "selector": "body > header",
+      "how": "outermost <header>",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 108
+      }
+    },
+    "footer": {
+      "selector": "body > footer",
+      "how": "outermost <footer>",
+      "box": {
+        "x": 0,
+        "y": 1068,
+        "w": 1440,
+        "h": 128
+      }
+    }
+  },
+  "data": {
+    "header": {
+      "found": true,
+      "sel": "body > header",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 108
+      },
+      "position": "static",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "backgroundImage": "none",
+      "atoms": [
+        {
+          "key": "home",
+          "text": "Home",
+          "tag": "a",
+          "channel": "visible",
+          "href": "index.html",
+          "rect": {
+            "x": 347,
+            "y": 25,
+            "w": 104,
+            "h": 24
+          },
+          "box": {
+            "x": 347,
+            "y": 25,
+            "w": 104,
+            "h": 24
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "3px",
+            "paddingRight": "40px",
+            "paddingBottom": "3px",
+            "paddingLeft": "15px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "code of business conduct",
+          "text": "Code of Business Conduct",
+          "tag": "a",
+          "channel": "visible",
+          "href": "/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct",
+          "rect": {
+            "x": 450,
+            "y": 25,
+            "w": 268,
+            "h": 24
+          },
+          "box": {
+            "x": 450,
+            "y": 25,
+            "w": 268,
+            "h": 24
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "3px",
+            "paddingRight": "40px",
+            "paddingBottom": "3px",
+            "paddingLeft": "15px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "privacy policy",
+          "text": "Privacy Policy",
+          "tag": "a",
+          "channel": "visible",
+          "href": "privacy.pdf",
+          "rect": {
+            "x": 719,
+            "y": 25,
+            "w": 166,
+            "h": 24
+          },
+          "box": {
+            "x": 719,
+            "y": 25,
+            "w": 166,
+            "h": 24
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "3px",
+            "paddingRight": "40px",
+            "paddingBottom": "3px",
+            "paddingLeft": "15px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "faqs",
+          "text": "FAQs",
+          "tag": "a",
+          "channel": "visible",
+          "href": "faq.html",
+          "rect": {
+            "x": 885,
+            "y": 25,
+            "w": 97,
+            "h": 24
+          },
+          "box": {
+            "x": 885,
+            "y": 25,
+            "w": 97,
+            "h": 24
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "3px",
+            "paddingRight": "40px",
+            "paddingBottom": "3px",
+            "paddingLeft": "15px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "ask a question",
+          "text": "Ask a Question",
+          "tag": "p",
+          "channel": "visible",
+          "rect": {
+            "x": 982,
+            "y": 28,
+            "w": 122,
+            "h": 18
+          },
+          "box": {
+            "x": 982,
+            "y": 28,
+            "w": 122,
+            "h": 18
+          },
+          "boxTag": "p",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "speak up. your voice matters.",
+          "text": "Speak Up. Your Voice Matters.",
+          "tag": "h1",
+          "channel": "visible",
+          "rect": {
+            "x": 0,
+            "y": 80,
+            "w": 1440,
+            "h": 28
+          },
+          "box": {
+            "x": 0,
+            "y": 80,
+            "w": 1440,
+            "h": 28
+          },
+          "boxTag": "h1",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "15px",
+            "fontWeight": "600",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "10px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        }
+      ],
+      "names": [
+        {
+          "key": "the coca-cola company",
+          "text": "The Coca-Cola Company",
+          "channel": "attr-name",
+          "attr": "title",
+          "tag": "a",
+          "href": "/domain/en/link.asp?link=http://www.thecoca-colacompany.com/"
+        }
+      ],
+      "notShown": {
+        "display:none": 27
+      },
+      "icons": [],
+      "bgIcons": [],
+      "triggers": [],
+      "resolved": {
+        "how": "outermost <header>",
+        "hint": "header.fill",
+        "selector": "body > header",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 108
+        },
+        "rejected": []
+      }
+    },
+    "footer": {
+      "found": true,
+      "sel": "body > footer",
+      "rect": {
+        "x": 0,
+        "y": 1068,
+        "w": 1440,
+        "h": 128
+      },
+      "position": "static",
+      "backgroundColor": "rgb(0, 0, 0)",
+      "backgroundImage": "none",
+      "atoms": [
+        {
+          "key": "this site is maintained by an independent third party for the purpose of gathering questions and concerns regarding the coca-cola company's ethics and compliance program.",
+          "text": "This site is maintained by an independent third party for the purpose of gathering questions and concerns regarding The Coca-Cola Company's ethics and compliance program.",
+          "tag": "p",
+          "channel": "visible",
+          "rect": {
+            "x": 220,
+            "y": 1088,
+            "w": 1000,
+            "h": 54
+          },
+          "box": {
+            "x": 220,
+            "y": 1088,
+            "w": 1000,
+            "h": 54
+          },
+          "boxTag": "p",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "10px",
+            "paddingRight": "0px",
+            "paddingBottom": "10px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "attention:",
+          "text": "Attention:",
+          "tag": "strong",
+          "channel": "visible",
+          "rect": {
+            "x": 223,
+            "y": 1098,
+            "w": 79,
+            "h": 17
+          },
+          "box": {
+            "x": 223,
+            "y": 1098,
+            "w": 79,
+            "h": 17
+          },
+          "boxTag": "strong",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "14px",
+            "fontWeight": "700",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "copyright © 2000-2026 navex global, inc. all rights reserved.",
+          "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved.",
+          "tag": "div",
+          "channel": "visible",
+          "rect": {
+            "x": 220,
+            "y": 1162,
+            "w": 423,
+            "h": 14
+          },
+          "box": {
+            "x": 220,
+            "y": 1162,
+            "w": 423,
+            "h": 14
+          },
+          "boxTag": "div",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "10px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "|",
+          "text": "|",
+          "tag": "span",
+          "channel": "visible",
+          "rect": {
+            "x": 698,
+            "y": 1162,
+            "w": 130,
+            "h": 14
+          },
+          "box": {
+            "x": 698,
+            "y": 1162,
+            "w": 130,
+            "h": 14
+          },
+          "boxTag": "span",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "privacy statement",
+          "text": "Privacy Statement",
+          "tag": "a",
+          "channel": "visible",
+          "href": "http://www.navexglobal.com/privacy-statement",
+          "rect": {
+            "x": 698,
+            "y": 1162,
+            "w": 119,
+            "h": 14
+          },
+          "box": {
+            "x": 698,
+            "y": 1162,
+            "w": 119,
+            "h": 14
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "underline"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "|",
+          "text": "|",
+          "tag": "span",
+          "channel": "visible",
+          "rect": {
+            "x": 828,
+            "y": 1162,
+            "w": 155,
+            "h": 14
+          },
+          "box": {
+            "x": 828,
+            "y": 1162,
+            "w": 155,
+            "h": 14
+          },
+          "boxTag": "span",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "acceptable use policy",
+          "text": "Acceptable Use Policy",
+          "tag": "a",
+          "channel": "visible",
+          "href": "/domain/en/acceptableuse.asp",
+          "rect": {
+            "x": 828,
+            "y": 1162,
+            "w": 143,
+            "h": 14
+          },
+          "box": {
+            "x": 828,
+            "y": 1162,
+            "w": 143,
+            "h": 14
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "underline"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "|",
+          "text": "|",
+          "tag": "span",
+          "channel": "visible",
+          "rect": {
+            "x": 983,
+            "y": 1162,
+            "w": 128,
+            "h": 14
+          },
+          "box": {
+            "x": 983,
+            "y": 1162,
+            "w": 128,
+            "h": 14
+          },
+          "boxTag": "span",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "none"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "cookie statement",
+          "text": "Cookie Statement",
+          "tag": "a",
+          "channel": "visible",
+          "href": "https://www.navex.com/cookie-statement/",
+          "rect": {
+            "x": 983,
+            "y": 1162,
+            "w": 117,
+            "h": 14
+          },
+          "box": {
+            "x": 983,
+            "y": 1162,
+            "w": 117,
+            "h": 14
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "underline"
+          },
+          "boxStyle": null
+        },
+        {
+          "key": "contact navex",
+          "text": "Contact NAVEX",
+          "tag": "a",
+          "channel": "visible",
+          "href": "/domain/en/contactus.asp",
+          "rect": {
+            "x": 1111,
+            "y": 1162,
+            "w": 99,
+            "h": 14
+          },
+          "box": {
+            "x": 1111,
+            "y": 1162,
+            "w": 99,
+            "h": 14
+          },
+          "boxTag": "a",
+          "style": {
+            "fontFamily": "unityregular",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "fontStyle": "normal",
+            "lineHeight": "normal",
+            "letterSpacing": "normal",
+            "textTransform": "none",
+            "color": "rgb(255, 255, 255)",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "paddingTop": "0px",
+            "paddingRight": "0px",
+            "paddingBottom": "0px",
+            "paddingLeft": "0px",
+            "borderRadius": "0px",
+            "textDecorationLine": "underline"
+          },
+          "boxStyle": null
+        }
+      ],
+      "names": [],
+      "notShown": {},
+      "icons": [],
+      "bgIcons": [],
+      "triggers": [],
+      "resolved": {
+        "how": "outermost <footer>",
+        "hint": "footer.fill",
+        "selector": "body > footer",
+        "box": {
+          "x": 0,
+          "y": 1068,
+          "w": 1440,
+          "h": 128
+        },
+        "rejected": []
+      }
+    }
+  }
+}

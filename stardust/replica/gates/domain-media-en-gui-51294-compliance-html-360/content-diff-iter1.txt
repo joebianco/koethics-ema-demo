@@ -1,0 +1,24 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+root "main"
+  source: 4 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 0 body; 0 img
+  build: 4 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 4
+root "header"
+  source: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  build: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "footer"
+  source: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  build: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 4 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 4
+  🟡 EXTRA ICON [main]: build css icon bg:yesNo-c53d25da.png (80×80) at "disclosures and approvals make disclosur" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build css icon bg:badge-9baee381.png (80×80) at "government dealings and approval tool (g" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build css icon bg:transparency-d338024e.png (80×80) at "due diligence request (securimate) reque" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [main]: build css icon bg:questions-013503c9.png (80×80) at "ask codegpt: your ai compliance assistan" has no source source. Build-only icon — confirm it is intended.

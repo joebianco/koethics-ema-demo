@@ -1,0 +1,28 @@
+{
+  "pageType": "faq",
+  "slug": "domain-media-en-gui-51294-faq-html",
+  "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "prototype": "stardust/prototypes/domain-media-en-gui-51294-faq-html-proposed.html",
+  "css": ["stardust/prototypes/shared/canon.css", "stardust/prototypes/domain-media-en-gui-51294-faq-html.css"],
+  "js": ["stardust/prototypes/shared/chrome.js", "stardust/prototypes/domain-media-en-gui-51294-faq-html.js"],
+  "contentRoot": "main",
+  "widths": {
+    "1440": { "rounds": 3, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter2 --full: content-diff none, unit-geometry 9/9; iter3 post-motion pixel round 0.00%; iter1 failed only on 9 nothing-lost ROLE DOWNGRADE from a <button> inside each question h2, fixed by keeping the text in the h2)" },
+    "360": { "rounds": 2, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full: content-diff none, unit-geometry 9/9, clip advisory horizontal 2 = live footer nowrap line, same both sides; iter2 post-motion pixel round 0.00%)" }
+  },
+  "sourceSpec": "source-spec compare exit 0 at 1440 and 360 (0 sections with a height delta, 0 nodes off, 0 missing, 0 extra)",
+  "capProbe": "PASS at 2560 — 0 of 11 rows failed",
+  "chromeParity": "quiet at 1440 and 360 (gate chrome-parity within tolerance; header/footer pasted unchanged from the hotline-home prototype)",
+  "motion": {
+    "observed": "motion-observe live+build @1440 with --click '.faq h2': class expand-button-opened on the h2 and expand-text-opened on the answer fired on live (closed class removed); no CSS animations/transitions, no widget frame change, header static",
+    "implemented": ["FAQ accordion (dynamic-features row 7): rows render collapsed; click (or Enter/Space on the focusable h2) swaps expand-button-closed/-opened (+ / x marker via source ::after rules) and expand-text-closed/-opened, toggles the answer's hidden attribute — motion-compare parity 2/2, 0 missing, 0 extra"],
+    "dead": ["header scroll-morph", "accordion height animation (no animation/transition or sampled change recorded on live)"]
+  },
+  "units": "stardust/replica/units.json family faq-rows (origin 'div.faq > div', build '.faq > .faq-item', n 9) — PASS 9/9 at both widths",
+  "residuals": [],
+  "passed": true,
+  "backPortCandidates": [
+    "Live FAQ footer #epNAVEXFooter has no .contain (hotline-home's has); compensated per-archetype with '.faq-page #epNAVEXFooter { width: auto; margin: 0; }'. Canon could make the .contain on #epNAVEXFooter page-specific (or move this rule into canon keyed off a body class)."
+  ],
+  "notes": "Body has no class on live; prototype uses body.faq-page (not 'faq', which would let the source rule '.faq h1 {color:#000}' hit the #speak strapline). Answers verbatim from the captured HTML; first eight are <p class=expand-text>, CodeGPT is a <div class=expand-text> with two <p> (granularity kept — the source 'div.faq div' padding applies only to it). Links: mailto via link.asp and consentFR.html resolved to absolute https://secure.ethicspoint.com/..., KOEthics.com kept. A11y candidate: question h2 is focusable (tabindex=0, aria-controls, Enter/Space) rather than wrapping a <button>, because a button inside the h2 tripped content-diff's role-downgrade check. Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+}

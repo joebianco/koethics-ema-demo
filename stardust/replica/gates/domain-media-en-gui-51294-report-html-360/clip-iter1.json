@@ -1,0 +1,242 @@
+{
+ "url": "http://localhost:8791/domain-media-en-gui-51294-report-html-proposed.html",
+ "at": "2026-12-01T00:15:29.758Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 1258,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 2,
+  "textNodes": 17,
+  "controls": 8,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 63,
+   "path": "tbody > tr > td > div.line1",
+   "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+   "clipper": null,
+   "rect": {
+    "l": 10,
+    "t": 1210,
+    "r": 423,
+    "b": 1224,
+    "w": 413,
+    "h": 14
+   },
+   "clip": null,
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 41,
+   "path": "td > div.line2 > span.cookie > a",
+   "text": "cookie statement",
+   "clipper": null,
+   "rect": {
+    "l": 285,
+    "t": 1224,
+    "r": 401,
+    "b": 1238,
+    "w": 117,
+    "h": 14
+   },
+   "clip": null,
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 59,
+   "y": 77,
+   "w": 242,
+   "h": 18
+  },
+  {
+   "x": 48,
+   "y": 165,
+   "w": 234,
+   "h": 28
+  },
+  {
+   "x": 121,
+   "y": 193,
+   "w": 86,
+   "h": 28
+  },
+  {
+   "x": 71,
+   "y": 257,
+   "w": 218,
+   "h": 19
+  },
+  {
+   "x": 36,
+   "y": 276,
+   "w": 288,
+   "h": 19
+  },
+  {
+   "x": 123,
+   "y": 295,
+   "w": 114,
+   "h": 19
+  },
+  {
+   "x": 120,
+   "y": 359,
+   "w": 120,
+   "h": 19
+  },
+  {
+   "x": 28,
+   "y": 448,
+   "w": 274,
+   "h": 28
+  },
+  {
+   "x": 122,
+   "y": 476,
+   "w": 84,
+   "h": 28
+  },
+  {
+   "x": 71,
+   "y": 540,
+   "w": 218,
+   "h": 19
+  },
+  {
+   "x": 41,
+   "y": 559,
+   "w": 277,
+   "h": 19
+  },
+  {
+   "x": 104,
+   "y": 578,
+   "w": 152,
+   "h": 19
+  },
+  {
+   "x": 137,
+   "y": 642,
+   "w": 86,
+   "h": 19
+  },
+  {
+   "x": 153,
+   "y": 661,
+   "w": 55,
+   "h": 19
+  },
+  {
+   "x": 33,
+   "y": 1095,
+   "w": 79,
+   "h": 17
+  },
+  {
+   "x": 112,
+   "y": 1095,
+   "w": 215,
+   "h": 17
+  },
+  {
+   "x": 19,
+   "y": 1112,
+   "w": 322,
+   "h": 17
+  },
+  {
+   "x": 50,
+   "y": 1129,
+   "w": 259,
+   "h": 17
+  },
+  {
+   "x": 18,
+   "y": 1146,
+   "w": 323,
+   "h": 17
+  },
+  {
+   "x": 83,
+   "y": 1163,
+   "w": 193,
+   "h": 17
+  },
+  {
+   "x": 10,
+   "y": 1210,
+   "w": 413,
+   "h": 14
+  },
+  {
+   "x": 0,
+   "y": 1224,
+   "w": 119,
+   "h": 14
+  },
+  {
+   "x": 119,
+   "y": 1224,
+   "w": 11,
+   "h": 14
+  },
+  {
+   "x": 130,
+   "y": 1224,
+   "w": 143,
+   "h": 14
+  },
+  {
+   "x": 273,
+   "y": 1224,
+   "w": 11,
+   "h": 14
+  },
+  {
+   "x": 285,
+   "y": 1224,
+   "w": 117,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "tbody > tr > td > div.line1",
+   "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+   "cutMin": 63,
+   "cutMax": 63
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "td > div.line2 > span.cookie > a",
+   "text": "cookie statement",
+   "cutMin": 41,
+   "cutMax": 41
+  }
+ ],
+ "tier": "chrome"
+}

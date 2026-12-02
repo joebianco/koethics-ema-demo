@@ -1,0 +1,48 @@
+{
+  "units": {
+    "report-options": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "report-options"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:35:00Z",
+      "endedAt": "2026-12-01T01:42:00Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "faq": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "domain-media-en-gui-51294-faq-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:40:00Z",
+      "endedAt": "2026-12-01T01:37:41.455Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "hotline-home": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "hotline-home"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:33:00Z",
+      "endedAt": "2026-12-01T01:43:30.445Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "compliance-tools": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "compliance-tools"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-01T01:45:00Z",
+      "endedAt": "2026-12-01T01:45:59.175Z",
+      "verdict": "rendered 1, unchanged 0, refused 0, passthrough 0"
+    }
+  }
+}

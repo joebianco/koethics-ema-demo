@@ -1,0 +1,93 @@
+/*
+ * report-cards — the report-options cards. Values lifted from the source ciCLIENT.css
+ * (.containReport, section.flex, .col-50, #reportSection, .red).
+ * The block is the source's main.containReport (with the canon main padding, 30px 0 70px,
+ * which its narrow rule replaces by 10px); .report-cards-row is its section.flex.
+ */
+.report-cards {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  max-width: 1400px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.report-cards .report-cards-row {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.report-cards .report-card {
+  width: 100%;
+  margin: 0 auto 20px;
+  padding: 10px 25px;
+  color: var(--cc-black);
+  text-align: center;
+  background-color: var(--cc-white);
+  border-radius: var(--cc-radius);
+}
+
+.report-cards .report-card a {
+  color: var(--cc-black);
+}
+
+.report-cards .report-card :is(h1, h2, h3, h4, h5, h6) {
+  width: 110%;
+  margin-left: -30px;
+  padding: 20px;
+  color: var(--cc-black);
+  text-align: center;
+  border-radius: 220px;
+}
+
+.report-cards .report-card :is(h1, h2, h3, h4, h5, h6):lang(ar),
+.report-cards .report-card :is(h1, h2, h3, h4, h5, h6):lang(ur) {
+  margin-right: -30px;
+  margin-left: unset;
+}
+
+.report-cards .red {
+  display: inline-block;
+  text-align: center;
+  background-color: var(--cc-red);
+  border-radius: 50px;
+}
+
+.report-cards .red p {
+  display: inline;
+  margin: 0;
+}
+
+.report-cards .red a {
+  display: inline-block;
+  padding: 10px 80px;
+  color: var(--cc-white);
+  font-size: 16px;
+  font-family: var(--cc-font);
+  text-decoration: none;
+  border-radius: 50px;
+}
+
+@media (width >= 769px) {
+  .report-cards .report-card {
+    width: 80%;
+  }
+}
+
+@media (width >= 1025px) {
+  .report-cards {
+    display: block;
+    padding: 30px 0 70px;
+  }
+
+  .report-cards .report-cards-row {
+    flex-direction: row;
+  }
+
+  .report-cards .report-card {
+    width: 46%;
+  }
+}

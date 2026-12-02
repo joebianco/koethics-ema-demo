@@ -1,0 +1,151 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-01T00:05:18.282Z",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 1226,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "UnityRegular, sans-serif",
+    "n": 19
+   }
+  ],
+  "loadedFaces": [
+   "UnityRegular normal normal",
+   "UnityBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "12/normal 400 UnityRegular",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "div": 1,
+     "span": 3,
+     "link": 4
+    },
+    "sample": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "key": "15/normal 600 UnityRegular",
+    "fontSize": 15,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 4,
+     "p": 1,
+     "h1": 1
+    },
+    "sample": "Home"
+   },
+   {
+    "key": "22/normal 600 UnityRegular",
+    "fontSize": 22,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Disclosures and Approvals"
+   },
+   {
+    "key": "14/normal 400 UnityRegular",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Attention: This site is maintained by an independent third party for the purpos…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 15
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 4
+   }
+  ],
+  "container": {
+   "left": 174,
+   "right": 174,
+   "content": 1092,
+   "leftCommon": {
+    "x": 174,
+    "n": 2
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":108,"background":"rgb(0, 0, 0)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.fill","firstText":"Home"},
+  {"i":1,"region":"main","y":138,"h":230,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"section.flex","firstText":"Disclosures and Approvals"},
+  {"i":2,"region":"main","y":368,"h":230,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"section.flex","firstText":"Due Diligence Request (Securimate)"},
+  {"i":3,"region":"footer","y":1098,"h":128,"background":"rgb(0, 0, 0)","paddingTop":20,"paddingBottom":20,"selectorHint":"footer.fill","firstText":"Attention: This site is maintained by an independent third …"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"a","role":"link","text":"The Coca-Cola Company","x":10,"y":10,"w":150,"h":60,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/logo-white.svg","href":"/domain/en/link.asp?link=http://www.thecoca-colacompany.com/"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Home","x":347,"y":25,"w":104,"h":24,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"index.html"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Code of Business Conduct","x":450,"y":25,"w":268,"h":24,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Privacy Policy","x":719,"y":25,"w":166,"h":24,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"privacy.pdf"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"FAQs","x":885,"y":25,"w":97,"h":24,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"faq.html"},
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"Ask a Question","x":982,"y":28,"w":122,"h":18,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":0,"region":"header","kind":"image","tag":"div","role":null,"text":"","x":1175,"y":0,"w":100,"h":73,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/lang.png"},
+  {"section":0,"region":"header","kind":"text","tag":"h1","role":"h1","text":"Speak Up. Your Voice Matters.","x":0,"y":80,"w":1440,"h":28,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":330,"y":171,"w":80,"h":80,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/yesNo.png","href":"https://cocacola.ethicspointvp.com/custom/cocacola/forms/cois/form_data.asp?lang=en"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Disclosures and Approvals","x":174,"y":241,"w":392,"h":26,"fontFamily":"UnityRegular","fontSize":22,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"https://cocacola.ethicspointvp.com/custom/cocacola/forms/cois/form_data.asp?lang=en"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":1030,"y":171,"w":80,"h":80,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/badge.png","href":"https://cocacola.ethicspointvp.com/custom/cocacola/forms/gifts/form_data.asp?lang=en"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"link","text":"Government Dealings and Approval Tool (GDAT)","x":874,"y":241,"w":392,"h":52,"fontFamily":"UnityRegular","fontSize":22,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2,"href":"https://cocacola.ethicspointvp.com/custom/cocacola/forms/gifts/form_data.asp?lang=en"},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":330,"y":401,"w":80,"h":80,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/transparency.png","href":"/domain/en/link.asp?link=http://coca-cola-internal.securimate.com/"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Due Diligence Request (Securimate)","x":174,"y":471,"w":392,"h":52,"fontFamily":"UnityRegular","fontSize":22,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2,"href":"/domain/en/link.asp?link=http://coca-cola-internal.securimate.com/"},
+  {"section":2,"region":"main","kind":"image","tag":"div","role":"link","text":"","x":1030,"y":401,"w":80,"h":80,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/questions.png","href":"/domain/en/link.asp?link=https://nexusai.coke.com/human-resources"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"link","text":"Ask CodeGPT: Your AI Compliance Assistant","x":874,"y":471,"w":392,"h":52,"fontFamily":"UnityRegular","fontSize":22,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2,"href":"/domain/en/link.asp?link=https://nexusai.coke.com/human-resources"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Attention: This site is maintained by an independent third party for the purpos…","x":220,"y":1118,"w":1000,"h":54,"fontFamily":"UnityRegular","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved.","x":220,"y":1192,"w":423,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Privacy Statement |","x":698,"y":1192,"w":130,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Statement","x":698,"y":1192,"w":119,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.navexglobal.com/privacy-statement"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Acceptable Use Policy |","x":828,"y":1192,"w":155,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Acceptable Use Policy","x":828,"y":1192,"w":143,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/domain/en/acceptableuse.asp"},
+  {"section":3,"region":"footer","kind":"text","tag":"span","role":null,"text":"Cookie Statement |","x":983,"y":1192,"w":128,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Statement","x":983,"y":1192,"w":117,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.navex.com/cookie-statement/"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact NAVEX","x":1111,"y":1192,"w":99,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/domain/en/contactus.asp"}
+ ]
+}

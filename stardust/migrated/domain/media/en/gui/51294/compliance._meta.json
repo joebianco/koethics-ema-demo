@@ -1,0 +1,182 @@
+{
+  "slug": "domain-media-en-gui-51294-compliance-html",
+  "type": "compliance-tools",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "compliance-tiles",
+    "bottom-logo"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "flex",
+    "flex"
+  ],
+  "canonShas": {
+    "header": "88a560f10593",
+    "footer": "42f90eb8a077",
+    "css": "36eda962f39b"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "EthicsPoint - The Coca-Cola Company",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "EthicsPoint - The Coca-Cola Company",
+    "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html"
+  },
+  "migratedAt": "2026-12-01T00:23:27Z",
+  "designMdSha": "1c469ff78437",
+  "designJsonSha": "142be2cf2c33",
+  "sourceCurrentSha": "ca72bea8497d",
+  "sourceProposedSha": "f2329428a43e",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=http://www.thecoca-colacompany.com/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/media/en/gui/51294/privacy.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=mailto:compliance@coca-cola.com",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://nexusai.coke.com/human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=http://coca-cola-internal.securimate.com/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://nexusai.coke.com/human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/acceptableuse.asp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/contactus.asp",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "domain/media/en/gui/51294/compliance.html",
+  "outputPathDefault": null,
+  "sidecar": "domain/media/en/gui/51294/compliance._meta.json",
+  "driverVersion": "1"
+}

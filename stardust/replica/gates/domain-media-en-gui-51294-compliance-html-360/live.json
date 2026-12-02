@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "width": 360,
+  "at": "2026-12-01T00:10:42.850Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-01T00:10:42.850Z",
+    "height": 1288
+  }
+}

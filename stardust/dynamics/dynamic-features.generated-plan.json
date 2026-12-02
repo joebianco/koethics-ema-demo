@@ -1,0 +1,93 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-01T00:25:23.256Z",
+  "input": "stardust/current/_dynamics.json",
+  "target": "https://main--e13aac51--aemcoder.aem.page",
+  "migrated": "stardust/migrated",
+  "knowledge": null,
+  "chrome": "stardust/chrome/header-contract.json"
+ },
+ "rows": [
+  {
+   "id": "a-first-party-api-post-ocena-seize-anot-abouths-why-the-bell",
+   "class": "A",
+   "feature": "first-party API POST /ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+   "pages": 5,
+   "probed": 5,
+   "reach": {
+    "pages": 9,
+    "of": 9
+   },
+   "evidence": [
+    "POST /ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d → 200"
+   ],
+   "pattern": "off-origin-data",
+   "disposition": "data-fed",
+   "target": "block",
+   "reproducibility": "needs-business-decision",
+   "status": "pending",
+   "phase": "off-origin data",
+   "decision": "which tier for the target host; consumer on the migrated pages?",
+   "hostBound": "dead on target (404)"
+  },
+  {
+   "id": "f-form-companyform-origin-domain-en-report-company-asp-1-fie",
+   "class": "F",
+   "feature": "form \"companyform\" → origin /domain/en/report_company.asp (1 fields)",
+   "pages": 1,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "text:CompanyName",
+    "command"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "delivered-by-capture",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now",
+   "alreadyDelivered": "output already carries \"command\""
+  },
+  {
+   "id": "f-form-loginform-origin-domain-en-login-reporter-asp-2-field",
+   "class": "F",
+   "feature": "form \"LoginForm\" → origin /domain/en/login_reporter.asp (2 fields)",
+   "pages": 1,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "text:username,password:password",
+    "RedirectToDefaultReporter,TimeZoneOffset,BrowserConfiguredLanguage,Language,PageType"
+   ],
+   "pattern": "forms",
+   "disposition": "rebuild-native",
+   "target": "block",
+   "reproducibility": "needs-backend",
+   "status": "pending",
+   "phase": "forms",
+   "decision": "production endpoint; interim capture ships now"
+  },
+  {
+   "id": "t-unknown-third-party-host-privacy-policy-truste-com",
+   "class": "T",
+   "feature": "unknown third-party host privacy-policy.truste.com",
+   "pages": 1,
+   "probed": 5,
+   "reach": null,
+   "evidence": [
+    "privacy-policy.truste.com"
+   ],
+   "pattern": "consent-gated-tags",
+   "disposition": "embed-passthrough",
+   "target": "embed",
+   "reproducibility": "needs-business-decision",
+   "status": "delivered-by-capture",
+   "phase": "tags",
+   "decision": "which tags run on the new host; property ids",
+   "alreadyDelivered": "output already carries \"privacy-policy.truste.com\""
+  }
+ ]
+}

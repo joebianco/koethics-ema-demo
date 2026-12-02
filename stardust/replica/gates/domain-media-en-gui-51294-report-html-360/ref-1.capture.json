@@ -1,0 +1,29 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "width": 360,
+  "vh": 900,
+  "height": 1258,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 3,
+    "intervals": 2,
+    "chains": 1,
+    "delays": [
+      10000,
+      30000,
+      1800000
+    ]
+  },
+  "at": "2026-12-01T00:14:08.290Z"
+}

@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html
+  shell     1000px  fixed     body.index > banner.fill > div.contain  (tier 1, holds 100% of the text)
+  content    350px  fixed     body.index > banner.fill > div.contain > div.buttons  (tier 2, holds 100% of the text)
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 350px (content) · shellMaxWidth 1000px · root body.index > banner.fill
+build  http://localhost:8791/domain-media-en-gui-51294-index-html-proposed.html
+  shell     1000px  fixed     body.index > main.banner.fill > div.contain  (tier 1, holds 100% of the text)
+  content    350px  fixed     body.index > main.banner.fill > div.contain > div.buttons  (tier 2, holds 100% of the text)
+  modules  3 sections: none capped · full-bleed ×3
+  contentMaxWidth 350px (content) · shellMaxWidth 1000px · root body.index > main.banner.fill
+rows
+  ✓ wrapper cap: live 350px = build 350px (±20)
+  ⚠ outer shell: live 1000px (body.index > banner.fill > div.contain) encloses the 350px wrapper cap — informational, no content bound of its own
+  ✓ module 1/3: full-bleed on both
+  ✓ module 2/3: full-bleed on both
+  ✓ module 3/3: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 5 rows failed (evidence stardust/replica/gates/domain-media-en-gui-51294-index-html-2560/cap-iter.json)

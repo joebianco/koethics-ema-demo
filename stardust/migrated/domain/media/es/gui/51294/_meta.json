@@ -1,0 +1,193 @@
+{
+  "slug": "domain-media-es-gui-51294-index-html",
+  "type": "hotline-home",
+  "renderBranch": "A'",
+  "template": "domain-media-en-gui-51294-index-html",
+  "modules": [
+    "hotline-banner",
+    "bottom-logo"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "contain"
+  ],
+  "canonShas": {
+    "header": "c2390a628d89",
+    "footer": "e4880054f8d9",
+    "css": "36eda962f39b"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "EthicsPoint - The Coca-Cola Company",
+    "description": null,
+    "canonical": null,
+    "lang": "es"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "EthicsPoint - The Coca-Cola Company",
+    "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html"
+  },
+  "migratedAt": "2026-12-01T01:36:12Z",
+  "designMdSha": "1c469ff78437",
+  "designJsonSha": "142be2cf2c33",
+  "sourceCurrentSha": "62564542a8cc",
+  "sourceProposedSha": "6e1dc1c0fd13",
+  "fidelityTier": "sibling",
+  "archetypeSource": "domain-media-en-gui-51294-index-html",
+  "archetypeSha": "4b19a69e0ba4",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 2: only title rect h 26→52 (longer ES text wraps) — content-driven, no variant; stardust/migrate/variance-hotline-home.json",
+    "content-count": "content-diff capture vs render: looks-same 0 · nothing-lost 0 · advisory 3",
+    "content-fidelity": "ES strings verbatim from capture (strapline, 3 tiles); chrome from /es/nav + /es/footer",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /domain/media/es/gui/51294)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://secure.ethicspoint.com/domain/ES/link.asp?link=https://www.thecoca-colacompany.com/",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ES/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/media/es/gui/51294/privacy.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ES/link.asp?link=mailto:compliance@coca-cola.com",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ES/link.asp?link=https://nexusai.coke.com/human-resources",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "compliance.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/acceptableuse.asp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://secure.ethicspoint.com/domain/en/contactus.asp",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "domain/media/es/gui/51294/index.html",
+  "outputPathDefault": null,
+  "sidecar": "domain/media/es/gui/51294/_meta.json",
+  "driverVersion": "1"
+}

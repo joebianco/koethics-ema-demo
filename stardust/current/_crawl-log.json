@@ -1,0 +1,174 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 9,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://secure.ethicspoint.com/domain/en/images/transparent.ico",
+    "file": "assets/favicon.ico"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 9,
+    "pagesWithSameSiteData": 9,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "secure.ethicspoint.com",
+        "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+        "query": [
+          "d"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+        "pages": 9,
+        "examples": [
+          "domain-media-en-gui-51294-index-html",
+          "domain-media-es-gui-51294-faq-html",
+          "domain-media-es-gui-51294-compliance-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "secure.ethicspoint.com",
+        "path": "/domain/rb_bf86045ali",
+        "query": [
+          "app",
+          "bp",
+          "crc",
+          "en",
+          "end",
+          "flavor",
+          "modifiedSince",
+          "type",
+          "vi"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": true,
+        "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali",
+        "pages": 9,
+        "examples": [
+          "domain-media-en-gui-51294-index-html",
+          "domain-media-es-gui-51294-faq-html",
+          "domain-media-es-gui-51294-compliance-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "secure.ethicspoint.com",
+        "path": "/_Incapsula_Resource",
+        "query": [
+          "SWHANEDL"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/javascript",
+        "sameSite": true,
+        "example": "https://secure.ethicspoint.com/_Incapsula_Resource",
+        "pages": 3,
+        "examples": [
+          "domain-media-en-gui-51294-index-html",
+          "domain-media-es-gui-51294-faq-html",
+          "domain-media-es-gui-51294-compliance-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": [
+      {
+        "action": "https://secure.ethicspoint.com/domain/en/report_company.asp",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "CompanyName"
+        ],
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "action": "https://secure.ethicspoint.com/domain/en/login_reporter.asp",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password"
+        ],
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      }
+    ]
+  },
+  "visionCheck": [
+    {
+      "slug": "domain-media-en-gui-51294-index-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-faq-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-compliance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-report-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-index-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-en-gui-51294-report-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "verdict": "ok",
+      "notes": "rendered; hero background, logo, nav and footer visible; record matches pixels"
+    },
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "root redirects to /domain/en/default_reporter.asp (generic NAVEX portal); rendered fully"
+    }
+  ],
+  "siblingCandidates": []
+}
