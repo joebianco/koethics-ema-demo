@@ -1,0 +1,57 @@
+{
+ "url": "https://main--e13aac51--aemcoder.aem.page/domain/media/en/gui/51294/",
+ "at": "2026-12-01T01:18:18.588Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 2,
+  "textNodes": 15,
+  "controls": 9,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "tbody > tr > td > div.line1",
+   "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+   "cutMin": 81,
+   "cutMax": 81
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "td > div.line2 > span > a",
+   "text": "cookie statement",
+   "cutMin": 59,
+   "cutMax": 59
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 2,
+   "textNodes": 15,
+   "controls": 8,
+   "total": 0
+  }
+ }
+}

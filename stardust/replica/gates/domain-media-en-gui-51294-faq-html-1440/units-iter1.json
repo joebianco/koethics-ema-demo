@@ -1,0 +1,877 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T00:10:58.955Z",
+  "tol": 4,
+  "n": 9,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "at": "2026-12-01T00:10:47.186Z",
+  "docH": 1176
+ },
+ "eds": {
+  "url": "http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html",
+  "at": "2026-12-01T00:10:58.816Z",
+  "docH": 1176
+ },
+ "results": [
+  {
+   "sel": "div.faq > div=.faq > .faq-item",
+   "family": "faq-rows",
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what is ethicspoint?",
+       "role": "heading",
+       "text": "what is ethicspoint?",
+       "edsText": "what is ethicspoint?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "what is ethicspoint?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 211,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is ethicspoint?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 186,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 186,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:can i remain anonymous if i file a repor",
+       "role": "heading",
+       "text": "can i remain anonymous if i file a report?",
+       "edsText": "can i remain anonymous if i file a report?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "can i remain anonymous if i file a report?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 288,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:can i remain anonymous if i file a repor"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 263,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 263,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what happens when i report a concern?",
+       "role": "heading",
+       "text": "what happens when i report a concern?",
+       "edsText": "what happens when i report a concern?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "what happens when i report a concern?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 365,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what happens when i report a concern?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 340,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 340,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:how long does the investigation process ",
+       "role": "heading",
+       "text": "how long does the investigation process take?",
+       "edsText": "how long does the investigation process take?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "how long does the investigation process take?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 442,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:how long does the investigation process "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 417,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 417,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:will i be informed about the outcome of ",
+       "role": "heading",
+       "text": "will i be informed about the outcome of an investigation?",
+       "edsText": "will i be informed about the outcome of an investigation?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "will i be informed about the outcome of an investigation?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 519,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:will i be informed about the outcome of "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 494,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 494,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what protections are in place against re",
+       "role": "heading",
+       "text": "what protections are in place against retaliation for report",
+       "edsText": "what protections are in place against retaliation for report",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 56
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 56,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "what protections are in place against retaliation for report",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 56,
+       "absY": 596,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what protections are in place against re"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 571,
+       "w": 950,
+       "h": 105
+      },
+      "eds": {
+       "x": 245,
+       "y": 571,
+       "w": 950,
+       "h": 105
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what if i lose my report key or forget t",
+       "role": "heading",
+       "text": "what if i lose my report key or forget the password i create",
+       "edsText": "what if i lose my report key or forget the password i create",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "what if i lose my report key or forget the password i create",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 701,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what if i lose my report key or forget t"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 676,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 676,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:privacy notices",
+       "role": "heading",
+       "text": "privacy notices",
+       "edsText": "privacy notices",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "privacy notices",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 778,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:privacy notices"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 753,
+       "w": 950,
+       "h": 77
+      },
+      "eds": {
+       "x": 245,
+       "y": 753,
+       "w": 950,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what is codegpt?",
+       "role": "heading",
+       "text": "what is codegpt?",
+       "edsText": "what is codegpt?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 854,
+        "h": 28,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/0/400",
+        "eds": "24/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "button",
+       "tag": "button",
+       "sel": "button",
+       "text": "what is codegpt?",
+       "boxed": false,
+       "x": 24,
+       "y": 25,
+       "w": 854,
+       "h": 28,
+       "absY": 855,
+       "hidden": false,
+       "fs": 24,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(0, 0, 0)",
+       "bg": null,
+       "position": "static",
+       "key": "button:what is codegpt?"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 245,
+       "y": 830,
+       "w": 950,
+       "h": 78
+      },
+      "eds": {
+       "x": 245,
+       "y": 830,
+       "w": 950,
+       "h": 78
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 9,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

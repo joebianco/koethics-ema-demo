@@ -1,0 +1,271 @@
+{
+  "archetype": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "card": ".col-50",
+    "title": ".col-50 h2",
+    "text": ".col-50 p",
+    "cta": ".red a",
+    "flex": "section.flex"
+  },
+  "archetypeRaw": {
+    "sections": [
+      {
+        "label": "flex",
+        "h": 276
+      }
+    ],
+    "probes": {
+      "card": {
+        "sel": ".col-50",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 644,
+            "h": 216
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgb(255, 255, 255)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "10px 25px 10px 25px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "20px",
+          "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report a Concern Online Report confidentially and anonymousl"
+      },
+      "title": {
+        "sel": ".col-50 h2",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 653,
+            "h": 68
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "20px 20px 20px 20px",
+          "font": "unitybold 24px/normal 400",
+          "borderRadius": "220px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report a Concern Online"
+      },
+      "text": {
+        "sel": ".col-50 p",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 594,
+            "h": 38
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "0px 0px 0px 0px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report confidentially and anonymously online, without fear o"
+      },
+      "cta": {
+        "sel": ".red a",
+        "count": 2,
+        "first": {
+          "rect": {
+            "w": 280,
+            "h": 39
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "10px 80px 10px 80px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "50px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report Online"
+      },
+      "flex": {
+        "sel": "section.flex",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1400,
+            "h": 276
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "20px 0px 20px 0px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report a Concern Online Report confidentially and anonymousl"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "cta",
+          "msg": "rect{w 280 → 438}"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "flex",
+            "h": 276
+          }
+        ],
+        "probes": {
+          "card": {
+            "sel": ".col-50",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 644,
+                "h": 216
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgb(255, 255, 255)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "10px 25px 10px 25px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "20px",
+              "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Denunciar una inquietud en línea Presente una denuncia en lí"
+          },
+          "title": {
+            "sel": ".col-50 h2",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 653,
+                "h": 68
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "20px 20px 20px 20px",
+              "font": "unitybold 24px/normal 400",
+              "borderRadius": "220px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Denunciar una inquietud en línea"
+          },
+          "text": {
+            "sel": ".col-50 p",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 594,
+                "h": 38
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "padding": "0px 0px 0px 0px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Presente una denuncia en línea de manera confidencial y anón"
+          },
+          "cta": {
+            "sel": ".red a",
+            "count": 2,
+            "first": {
+              "rect": {
+                "w": 438,
+                "h": 39
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "10px 80px 10px 80px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "50px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Presentar una denuncia en línea"
+          },
+          "flex": {
+            "sel": "section.flex",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1400,
+                "h": 276
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "20px 0px 20px 0px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": "h2 unitybold 24px/normal 400 rgb(0, 0, 0)",
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Denunciar una inquietud en línea Presente una denuncia en lí"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "cta"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "index": {
+    "main": "#mainContent=main",
+    "note": "portal archetype content root (replica progress.json mainSelector); live has no header/footer landmarks"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/ciCLIENT.css": {
+    "file": "stardust/current/assets/css/ciCLIENT-80038b1a.css",
+    "type": "stylesheet",
+    "contentType": "text/css",
+    "bytes": 23810,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/logo-white.svg": {
+    "file": "stardust/current/assets/media/logo-white-d108316c.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "bytes": 13772,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/lang.png": {
+    "file": "stardust/current/assets/media/lang-827f48fa.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 27745,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.png": {
+    "file": "stardust/current/assets/media/report-56ca29da.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 4003,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-index-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/follow.png": {
+    "file": "stardust/current/assets/media/follow-9f443954.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 3210,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-index-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.png": {
+    "file": "stardust/current/assets/media/compliance-ca869cce.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 5313,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-index-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/background.jpeg": {
+    "file": "stardust/current/assets/media/background-8ffabac3.jpeg",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "bytes": 148512,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/Unity-Regular.ttf": {
+    "file": "stardust/current/assets/fonts/Unity-Regular-db7944ec.ttf",
+    "type": "font",
+    "contentType": "font/ttf",
+    "bytes": 183076,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/shared/nglogo.png": {
+    "file": "stardust/current/assets/media/nglogo-f70db50b.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 8802,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/Unity-Bold.ttf": {
+    "file": "stardust/current/assets/fonts/Unity-Bold-8c4b467e.ttf",
+    "type": "font",
+    "contentType": "font/ttf",
+    "bytes": 186856,
+    "pages": [
+      "domain-media-en-gui-51294-index-html",
+      "domain-media-es-gui-51294-faq-html",
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-es-gui-51294-report-html",
+      "domain-media-es-gui-51294-index-html",
+      "domain-media-en-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-report-html",
+      "domain-media-en-gui-51294-faq-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/yesNo.png": {
+    "file": "stardust/current/assets/media/yesNo-c53d25da.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 7693,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/badge.png": {
+    "file": "stardust/current/assets/media/badge-9baee381.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 14617,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/transparency.png": {
+    "file": "stardust/current/assets/media/transparency-d338024e.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 7152,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/ethics.png": {
+    "file": "stardust/current/assets/media/ethics-c8086010.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 34683,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/questions.png": {
+    "file": "stardust/current/assets/media/questions-013503c9.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 8795,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/media/en/gui/51294/gradient.jpg": {
+    "file": "stardust/current/assets/media/gradient-0bcb81cb.jpg",
+    "type": "image",
+    "contentType": "image/jpeg",
+    "bytes": 356212,
+    "pages": [
+      "domain-media-es-gui-51294-compliance-html",
+      "domain-media-en-gui-51294-compliance-html"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/common/style_home.css": {
+    "file": "stardust/current/assets/css/style_home-38dec4e0.css",
+    "type": "stylesheet",
+    "contentType": "text/css",
+    "bytes": 20968,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/common/industryslider.css": {
+    "file": "stardust/current/assets/css/industryslider-d5efba92.css",
+    "type": "stylesheet",
+    "contentType": "text/css",
+    "bytes": 713,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/images/bu-globe.png": {
+    "file": "stardust/current/assets/media/bu-globe-05677367.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 3999,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/images/navex_rebrand_name_orange.svg": {
+    "file": "stardust/current/assets/media/navex_rebrand_name_orange-0ebd0b7d.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "bytes": 2015,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/common/languageoverwrite.css": {
+    "file": "stardust/current/assets/css/languageoverwrite-5fa84dce.css",
+    "type": "stylesheet",
+    "contentType": "text/css",
+    "bytes": 3,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://privacy-policy.truste.com/privacy-seal/seal?rid=90dc38ca-6e1d-4f98-bbd4-9931d1681c0a": {
+    "file": "stardust/current/assets/media/seal-c47e1a31",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "bytes": 12222,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/images/navex_rebrand_footer_white.svg": {
+    "file": "stardust/current/assets/media/navex_rebrand_footer_white-fd7310c7.svg",
+    "type": "image",
+    "contentType": "image/svg+xml",
+    "bytes": 2068,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/images/background.png": {
+    "file": "stardust/current/assets/media/background-82ffeb9f.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 20808,
+    "pages": [
+      "index"
+    ]
+  },
+  "https://secure.ethicspoint.com/domain/en/images/bg_header.png": {
+    "file": "stardust/current/assets/media/bg_header-686f0bd4.png",
+    "type": "image",
+    "contentType": "image/png",
+    "bytes": 272,
+    "pages": [
+      "index"
+    ]
+  }
+}

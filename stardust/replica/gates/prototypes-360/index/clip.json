@@ -1,0 +1,448 @@
+{
+ "url": "http://localhost:8791/index-proposed.html",
+ "at": "2026-12-01T00:22:01.392Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 900,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 11,
+  "textNodes": 19,
+  "controls": 6,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 88,
+   "path": "div#feature > div.portal-feature__grid > div.portal-intro > p#tagline",
+   "text": "providing anonymous, confidential hotlines for organizations",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 33,
+    "t": 418,
+    "r": 448,
+    "b": 432,
+    "w": 415,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 443,
+   "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+   "text": "navex's goal is to ensure that you can communicate issues an",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 43,
+    "t": 463,
+    "r": 803,
+    "b": 477,
+    "w": 760,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 438,
+   "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+   "text": "we strive to make reporting issues and concerns via ethicspo",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 43,
+    "t": 515,
+    "r": 798,
+    "b": 529,
+    "w": 755,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 259,
+   "path": "div.portal-intro > div.instructions > ol > li",
+   "text": "enter the name of the organization for which you are submitt",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 83,
+    "t": 568,
+    "r": 619,
+    "b": 582,
+    "w": 536,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 136,
+   "path": "div.portal-intro > div.instructions > ol > li",
+   "text": "click on the violation category that best describes the issu",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 83,
+    "t": 582,
+    "r": 496,
+    "b": 596,
+    "w": 413,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 42,
+   "path": "div.portal-intro > div.instructions > ol > li",
+   "text": "agree to the \"terms and conditions\" then complete the form",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 83,
+    "t": 596,
+    "r": 402,
+    "b": 610,
+    "w": 319,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 129,
+   "path": "div.portal-intro > div.instructions > ol > li",
+   "text": "before submitting your report, create a password to follow-u",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 83,
+    "t": 610,
+    "r": 489,
+    "b": 624,
+    "w": 406,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 360,
+   "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+   "text": "after submitting your report, you'll be assigned a report ke",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 43,
+    "t": 637,
+    "r": 720,
+    "b": 651,
+    "w": 677,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 3,
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+   "text": "privacy statement",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 265,
+    "t": 728,
+    "r": 363,
+    "b": 742,
+    "w": 97,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 3,
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+   "text": "privacy statement",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 265,
+    "t": 728,
+    "r": 363,
+    "b": 742,
+    "w": 97,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 163,
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > div.portal-footer__copyright",
+   "text": "© 2026 navex global inc., all rights reserved.",
+   "clipper": "div.portal-scroller",
+   "rect": {
+    "l": 265,
+    "t": 742,
+    "r": 523,
+    "b": 756,
+    "w": 257,
+    "h": 14
+   },
+   "clip": {
+    "l": 0,
+    "t": 0,
+    "r": 360,
+    "b": 771,
+    "w": 360,
+    "h": 771
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 33,
+   "y": 121,
+   "w": 298,
+   "h": 20
+  },
+  {
+   "x": 57,
+   "y": 176,
+   "w": 135,
+   "h": 14
+  },
+  {
+   "x": 33,
+   "y": 418,
+   "w": 415,
+   "h": 14
+  },
+  {
+   "x": 43,
+   "y": 463,
+   "w": 760,
+   "h": 14
+  },
+  {
+   "x": 43,
+   "y": 479,
+   "w": 576,
+   "h": 14
+  },
+  {
+   "x": 43,
+   "y": 515,
+   "w": 755,
+   "h": 14
+  },
+  {
+   "x": 43,
+   "y": 531,
+   "w": 752,
+   "h": 14
+  },
+  {
+   "x": 83,
+   "y": 568,
+   "w": 536,
+   "h": 14
+  },
+  {
+   "x": 83,
+   "y": 582,
+   "w": 413,
+   "h": 14
+  },
+  {
+   "x": 83,
+   "y": 596,
+   "w": 319,
+   "h": 14
+  },
+  {
+   "x": 83,
+   "y": 610,
+   "w": 406,
+   "h": 14
+  },
+  {
+   "x": 43,
+   "y": 637,
+   "w": 677,
+   "h": 14
+  },
+  {
+   "x": 265,
+   "y": 728,
+   "w": 97,
+   "h": 14
+  },
+  {
+   "x": 265,
+   "y": 742,
+   "w": 257,
+   "h": 14
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 4,
+   "clipper": "div.portal-scroller",
+   "path": "div.portal-intro > div.instructions > ol > li",
+   "text": "enter the name of the organization for which you are submitt",
+   "cutMin": 42,
+   "cutMax": 259
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 3,
+   "clipper": "div.portal-scroller",
+   "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+   "text": "navex's goal is to ensure that you can communicate issues an",
+   "cutMin": 360,
+   "cutMax": 443
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.portal-scroller",
+   "path": "div#feature > div.portal-feature__grid > div.portal-intro > p#tagline",
+   "text": "providing anonymous, confidential hotlines for organizations",
+   "cutMin": 88,
+   "cutMax": 88
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.portal-scroller",
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+   "text": "privacy statement",
+   "cutMin": 3,
+   "cutMax": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.portal-scroller",
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+   "text": "privacy statement",
+   "cutMin": 3,
+   "cutMax": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.portal-scroller",
+   "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > div.portal-footer__copyright",
+   "text": "© 2026 navex global inc., all rights reserved.",
+   "cutMin": 163,
+   "cutMax": 163
+  }
+ ],
+ "tier": "chrome"
+}

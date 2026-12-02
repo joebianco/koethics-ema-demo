@@ -1,0 +1,20 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://secure.ethicspoint.com/
+  shell      850px  fixed     #page  (tier -2, holds 100% of the text)
+  content    810px  fixed     #mainContent  (tier 0, holds 100% of the text)
+  content    806px  fixed     #feature > table > tbody  (tier 3, holds 100% of the text)
+  modules  2 sections: capped 412 ×1 · full-bleed ×1
+  contentMaxWidth 806px (content) · shellMaxWidth 850px · root #mainContent
+build  http://localhost:8791/index-proposed.html
+  shell      850px  fixed     body.portal > div.portal-scroller > div.portal-page  (tier -1, holds 100% of the text)
+  content    810px  fixed     #mainContent  (tier 0, holds 100% of the text)
+  content    806px  fixed     #feature > div.portal-feature__grid  (tier 2, holds 100% of the text)
+  modules  2 sections: capped 412 ×1 · full-bleed ×1
+  contentMaxWidth 806px (content) · shellMaxWidth 850px · root #mainContent
+rows
+  ✓ wrapper cap: live 806px = build 806px (±20)
+  ⚠ outer shell: live 850px (#page) encloses the 806px wrapper cap — informational, no content bound of its own
+  ⚠ outer content: live 810px (#mainContent) encloses the 806px wrapper cap — informational, no content bound of its own
+  ✓ module 1/2: 412px = 412px
+  ✓ module 2/2: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 5 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

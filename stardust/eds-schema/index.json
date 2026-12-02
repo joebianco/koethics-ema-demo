@@ -1,0 +1,72 @@
+{
+ "source": "http://localhost:8801/index-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "portal-form",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "File a New Report via EthicsPoint®"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Enter Organization Name"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.form-grid__row",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "portal-form",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Follow-up on an Existing Report"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Report Key"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Password"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.form-grid__row",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

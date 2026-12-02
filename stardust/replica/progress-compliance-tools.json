@@ -1,0 +1,24 @@
+{
+  "pageType": "compliance-tools",
+  "slug": "domain-media-en-gui-51294-compliance-html",
+  "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+  "prototype": "stardust/prototypes/domain-media-en-gui-51294-compliance-html-proposed.html",
+  "css": ["stardust/prototypes/shared/canon.css", "stardust/prototypes/domain-media-en-gui-51294-compliance-html.css"],
+  "js": ["stardust/prototypes/shared/chrome.js"],
+  "contentRoot": "main",
+  "widths": {
+    "1440": { "rounds": 1, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full first round; iter2 post-motion confirmation pixel 0.00%, Δh 0)" },
+    "360": { "rounds": 1, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full first round; iter2 post-motion confirmation pixel 0.00%, Δh 0)" }
+  },
+  "sourceSpecCompare": "exit 0 at 1440 and 360 (0 sections with height delta, 0 nodes off/missing/extra)",
+  "capProbe": "PASS at 2560 — 0 of 3 rows failed",
+  "chromeParity": "quiet at 1440 and 360 (gate chrome-parity within tolerance, live cache from source-spec capture)",
+  "motion": {
+    "observed": "motion-observe live+build @1440 (hover .col-33 a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger): 0 animations/transitions on live; class 'active' on .nav-links parity at 360; build-only 'is-open' class on the language modal (advisory, canon mechanism)",
+    "implemented": ["tile hover title -> roll-text via source :hover display swap (dynamic-features row 8; display swap, not visible to the motion probe)", "hamburger .nav-links.active and language modal via shared/chrome.js (unchanged canon)"],
+    "dead": ["header scroll-morph", "hover transitions on .col-33 a and .resources (no animated property)"]
+  },
+  "residuals": [],
+  "passed": true,
+  "notes": "Live main is <main class=containReport> on both sides, so --main 'main'. Header/footer pasted unchanged from the hotline-home prototype; body.compliance swaps the background to gradient.jpg in per-archetype CSS. Bottom logo: .bottom-logo-ethics (ethics.png) + an unstyled .bottom-logo-check (source rule 'bottom-logo-check' lacks its selector dot, so check.png is never requested — replicated as an empty box). Tiles: source repeats id=complianceSection 4x (invalid); the prototype uses class .col-33.tile (two-class specificity keeps the ≤1024 margin-bottom:10px override). Back-port candidate: on compliance the source #epNAVEXFooter has no .contain class (index has it); compensated with 'body.compliance #epNAVEXFooter { width:auto; margin:0 }' in the per-archetype CSS — canon could make .contain on #epNAVEXFooter page-dependent. unit-geometry NOT RUN: no family for this slug in stardust/replica/units.json (4 tiles are a repeated unit; coordinator may declare one). Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+}

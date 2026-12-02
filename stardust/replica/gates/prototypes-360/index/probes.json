@@ -1,0 +1,84 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-01T00:22:01.723Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 11,
+   "textNodes": 19,
+   "controls": 6,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 4,
+    "clipper": "div.portal-scroller",
+    "path": "div.portal-intro > div.instructions > ol > li",
+    "text": "enter the name of the organization for which you are submitt",
+    "cutMin": 42,
+    "cutMax": 259
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.portal-scroller",
+    "path": "div.portal-feature__grid > div.portal-intro > div.instructions > p",
+    "text": "navex's goal is to ensure that you can communicate issues an",
+    "cutMin": 360,
+    "cutMax": 443
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.portal-scroller",
+    "path": "div#feature > div.portal-feature__grid > div.portal-intro > p#tagline",
+    "text": "providing anonymous, confidential hotlines for organizations",
+    "cutMin": 88,
+    "cutMax": 88
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.portal-scroller",
+    "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+    "text": "privacy statement",
+    "cutMin": 3,
+    "cutMax": 3
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.portal-scroller",
+    "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > a",
+    "text": "privacy statement",
+    "cutMin": 3,
+    "cutMax": 3
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.portal-scroller",
+    "path": "footer.portal-footer > div.portal-footer__inner > div.portal-footer__text > div.portal-footer__copyright",
+    "text": "© 2026 navex global inc., all rights reserved.",
+    "cutMin": 163,
+    "cutMax": 163
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

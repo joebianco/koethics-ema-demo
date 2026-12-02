@@ -1,0 +1,48 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/domain-media-en-gui-51294-index-html-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 60,
+  "images": [
+   {
+    "src": "nglogo.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 60,
+  "images": [
+   {
+    "src": "nglogo-f70db50b.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": []
+ }
+}

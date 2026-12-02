@@ -1,0 +1,179 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-30T23:59:43.667Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+      "http://localhost:8791/domain-media-en-gui-51294-index-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+    "http://localhost:8791/domain-media-en-gui-51294-index-html-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.index > banner.fill",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1000,
+        "via": "fixed",
+        "selector": "body.index > banner.fill > div.contain",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1000,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 350,
+        "via": "fixed",
+        "selector": "body.index > banner.fill > div.contain > div.buttons",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 350,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "banner.fill > div.contain > div.buttons > a.report",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "banner.fill > div.contain > div.buttons > a.follow",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "banner.fill > div.contain > div.buttons > a.compliance",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1000,
+    "contentMaxWidth": 350,
+    "contentFrom": "content",
+    "maxCap": 1000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 17
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.index > main.banner.fill",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1000,
+        "via": "fixed",
+        "selector": "body.index > main.banner.fill > div.contain",
+        "tier": 1,
+        "share": 1,
+        "section": -1,
+        "w1": 1000,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "content",
+        "px": 350,
+        "via": "fixed",
+        "selector": "body.index > main.banner.fill > div.contain > div.buttons",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 350,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "main.banner.fill > div.contain > div.buttons > a.report",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main.banner.fill > div.contain > div.buttons > a.follow",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "main.banner.fill > div.contain > div.buttons > a.compliance",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1000,
+    "contentMaxWidth": 350,
+    "contentFrom": "content",
+    "maxCap": 1000,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 17
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 350px = build 350px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1000px (body.index > banner.fill > div.contain) encloses the 350px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/domain-media-en-gui-51294-index-html-2560/cap-iter.json"
+}

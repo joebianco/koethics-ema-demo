@@ -1,0 +1,696 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-01T00:24:12.261Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+   "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+   "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+   "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+   "https://secure.ethicspoint.com/"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/domain/media/en/gui/51294/index.html": {
+   "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+   "status": 200,
+   "host": "secure.ethicspoint.com",
+   "title": "EthicsPoint - The Coca-Cola Company",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 476,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "secure.ethicspoint.com": 22
+   },
+   "thirdPartyHosts": [],
+   "scripts": [
+    "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+    "https://secure.ethicspoint.com/domain/media/shared/ciLangEN.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciCommon3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciPhoneNumbers3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/jquery.js",
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/ciClientVars.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciDP3.js",
+    "https://secure.ethicspoint.com/domain/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+     "query": [
+      "d"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/domain/rb_bf86045ali",
+     "query": [
+      "app",
+      "bp",
+      "crc",
+      "en",
+      "end",
+      "flavor",
+      "modifiedSince",
+      "type",
+      "vi"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [
+    {
+     "url": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d=secure.ethicspoint.com",
+     "body": "{\"solution\":{\"interrogation\":{\"p\":\"YmluMf3b1eUUKSq44M8eAtjv71PSwP3Z1eXdPfqH4c4kANP4IeIC+P141eXd/PqHsOHryv+e+ESFEK+3cGyA2tbEcRJaxjSvv0Q+/228H593+PFljFT2yAtsr3KABwqE0api7c5VQjxRBh460m+PFub4h9uAmNH9fMndRXxGx0xznBK+hrPwLLG78oUfdzDatf2649MJUXnNVlgQ3vHOPVYFoBgQRVq7b7fLuMqQv6x3AwxX8AT4tJ4ScIuSRxaGs0toxXEAznk3C1zG1TZpL92srwTabNnVJ1AcI8atVBeo7+k4oQRQKwTvv7cPqPGNZpSIZg9qaoDjx33gKchL0bye6yWuC1djMfhE1ogk5g4ks"
+    },
+    {
+     "url": "https://secure.ethicspoint.com/domain/rb_bf86045ali?type=js3&flavor=post&vi=EIRWMALBWFUNHEQRILMKAKRQMCNSCNUU-0&modifiedSince=1795443840316&bp=3&app=2f88ba909f44b1e0&crc=1300907692&en=chmafpzk&end=1",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1796084652842%7C1796084654403%7Cdn%7C111%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C3%7C_event_%7C1796084652842%7C_vc_%7CV%7C1300%5Epc%7CVCD%7C1220%7CVCDS%7C2%7CVCS%7C1924%7CVCO%7C3008%7CVCI%7C0%7CTS%7C1%7CVE%7C1186%5Ep33%5Ep2520%5Eps%5Esspan.langBlue%7CS%7C1065%2C2%7C4%7C_event_%7C1796084652842%7C_wv_%7ClcpE%7CSPAN%7ClcpSel%7Ca.com"
+    }
+   ],
+   "textAtLoad": 476,
+   "mainEmptyAtLoad": false
+  },
+  "/domain/media/es/gui/51294/faq.html": {
+   "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+   "status": 200,
+   "host": "secure.ethicspoint.com",
+   "title": "EthicsPoint - The Coca-Cola Company",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "es",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 444,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "secure.ethicspoint.com": 25
+   },
+   "thirdPartyHosts": [],
+   "scripts": [
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3",
+    "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+    "https://secure.ethicspoint.com/domain/media/shared/ciPhoneNumbers3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciCommon3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciLangES.js",
+    "https://secure.ethicspoint.com/domain/media/shared/jquery.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciDP3.js",
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/ciClientVars.js",
+    "https://secure.ethicspoint.com/domain/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js",
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=4&cb=21298022"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "secure.ethicspoint.com",
+     "path": "/_Incapsula_Resource",
+     "query": [
+      "SWHANEDL"
+     ],
+     "status": 200,
+     "contentType": "application/javascript",
+     "example": "https://secure.ethicspoint.com/_Incapsula_Resource"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+     "query": [
+      "d"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/domain/rb_bf86045ali",
+     "query": [
+      "app",
+      "bp",
+      "crc",
+      "en",
+      "end",
+      "flavor",
+      "modifiedSince",
+      "type",
+      "vi"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [
+    {
+     "url": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d=secure.ethicspoint.com",
+     "body": "{\"solution\":{\"interrogation\":{\"p\":\"YmluMYOWQqPZ8c/y4dY6lfjDKiAYtMw01wrxyTnh1pWbwJP2k9+zzDPWDiH6IhQNlZXIkzo7IM2r7Ho3gCPEhaAq4C0jJz/nmRWbBRnCgJMaorwuLdUC0ba00MITUovGcVKxsVCgq0LGQ/8gpWePnkGM6YH1a7QA+RK30QW3CXEY4C3oSl+NSK9xCCLCmuBI6Lq6Y8YrJdLQATqs+oO+U6SxPoIze2WPtlq4xsVhrp4Ke980imF2LlNBrrWLQniaEtL2P2VD1SZbuj8wAVFnw6Ems7BrIhGsGnWyxbkEf9TDhvke4hdsk9iWmQmaJDeuGAG65Bxw/PEASGZH3lu0Vbb9egyMF3Qc2G+QarlNyKE3F"
+    },
+    {
+     "url": "https://secure.ethicspoint.com/domain/rb_bf86045ali?type=js3&flavor=post&vi=JNDOPTMUCNGVFGQICUTKHABPLRECRQEG-0&modifiedSince=1795443840316&bp=3&app=2f88ba909f44b1e0&crc=1959044673&en=chmafpzk&end=1",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1796084665776%7C1796084667478%7Cdn%7C136%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C3%7C_event_%7C1796084665776%7C_vc_%7CV%7C1595%5Epc%7CVCD%7C1157%7CVCDS%7C2%7CVCS%7C1989%7CVCO%7C3016%7CVCI%7C0%7CTS%7C1%7CVE%7C1257%5Ep33%5Ep2520%5Eps%5Esspan.langBlue%7CS%7C1124%2C2%7C4%7C_event_%7C1796084665776%7C_wv_%7ClcpE%7CH2%7ClcpSel%7Cdiv%3An"
+    }
+   ],
+   "textAtLoad": 444,
+   "mainEmptyAtLoad": false
+  },
+  "/domain/media/es/gui/51294/compliance.html": {
+   "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+   "status": 200,
+   "host": "secure.ethicspoint.com",
+   "title": "EthicsPoint - The Coca-Cola Company",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "es",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 228,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "secure.ethicspoint.com": 28
+   },
+   "thirdPartyHosts": [],
+   "scripts": [
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3",
+    "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+    "https://secure.ethicspoint.com/domain/media/shared/ciCommon3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciPhoneNumbers3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciLangES.js",
+    "https://secure.ethicspoint.com/domain/media/shared/jquery.js",
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/ciClientVars.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciDP3.js",
+    "https://secure.ethicspoint.com/domain/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "secure.ethicspoint.com",
+     "path": "/_Incapsula_Resource",
+     "query": [
+      "SWHANEDL"
+     ],
+     "status": 200,
+     "contentType": "application/javascript",
+     "example": "https://secure.ethicspoint.com/_Incapsula_Resource"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+     "query": [
+      "d"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/domain/rb_bf86045ali",
+     "query": [
+      "app",
+      "bp",
+      "crc",
+      "en",
+      "end",
+      "flavor",
+      "modifiedSince",
+      "type",
+      "vi"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [
+    {
+     "url": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d=secure.ethicspoint.com",
+     "body": "{\"solution\":{\"interrogation\":{\"p\":\"YmluMYOegaf0EwP/+ArWBfEuqS/u5IOcgae9J9PO+QncA+w3274eHIM7gae95tPOyByjzd+k9kfri6QoVCweuOdJgsLsiiiY445C2jqyPiYybMdqcylPVn7qjrem9aQxKL2IM8fYRJ2U3Z0Vx+P0dtRSlJafJcVW3MKjX9wkerWqwe1lcHClLwxLo5nn3cfwccO/iaQLZFlftsV503HsTRSqXQz6LU2l/2SmWgeH3oHwZw2o1/qQMwvI5H0dcY53X7kIhBH7fFB0oZs0j8XyuO51xxJVzIBP7iC23kwyz7Lj1finp0VmhFSONWvQjyoTlky/htj4dYhFwPFyUuTUJxn+34Z2zUxgYfKoLZ38mXKza"
+    },
+    {
+     "url": "https://secure.ethicspoint.com/domain/rb_bf86045ali?type=js3&flavor=post&vi=ADRBCAFUKQPKUDPEAOSGJCULFBPHFESS-0&modifiedSince=1795443840316&bp=3&app=2f88ba909f44b1e0&crc=118331100&en=chmafpzk&end=1",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1796084679111%7C1796084680240%7Cdn%7C121%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C3%7C_event_%7C1796084679111%7C_vc_%7CV%7C1076%5Epc%7CVCD%7C1092%7CVCDS%7C2%7CVCS%7C1323%7CVCO%7C2324%7CVCI%7C0%7CTS%7C0%7CVE%7C0%5Ep0%5Ep1296000%5Eps%5Esbody.compliance%7CS%7C824%2C2%7C4%7C_event_%7C1796084679111%7C_wv_%7ClcpE%7CSPAN%7ClcpSel%7C%23co"
+    }
+   ],
+   "textAtLoad": 228,
+   "mainEmptyAtLoad": false
+  },
+  "/domain/media/es/gui/51294/report.html": {
+   "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+   "status": 200,
+   "host": "secure.ethicspoint.com",
+   "title": "EthicsPoint - The Coca-Cola Company",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 1,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "es",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 1,
+   "inlineFetch": false,
+   "mainText": 327,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "secure.ethicspoint.com": 24
+   },
+   "thirdPartyHosts": [],
+   "scripts": [
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3",
+    "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+    "https://secure.ethicspoint.com/domain/media/shared/jquery.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciCommon3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciLangES.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciPhoneNumbers3.js",
+    "https://secure.ethicspoint.com/domain/media/shared/ciDP3.js",
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/ciClientVars.js",
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=4&cb=1821374341",
+    "https://secure.ethicspoint.com/domain/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "secure.ethicspoint.com",
+     "path": "/_Incapsula_Resource",
+     "query": [
+      "SWHANEDL"
+     ],
+     "status": 200,
+     "contentType": "application/javascript",
+     "example": "https://secure.ethicspoint.com/_Incapsula_Resource"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+     "query": [
+      "d"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/domain/rb_bf86045ali",
+     "query": [
+      "app",
+      "bp",
+      "crc",
+      "en",
+      "end",
+      "flavor",
+      "modifiedSince",
+      "type",
+      "vi"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [
+    {
+     "url": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d=secure.ethicspoint.com",
+     "body": "{\"solution\":{\"interrogation\":{\"p\":\"YmluMfvawsTzJCgdLgG6ABUVoT7l3vvYwsS8OPjsLwDA/hAe080VFvt3wsS89/js/hOHyMLF20H6KsZOWWE67PEzlU9IiTGkBEf2ZuVwIgQAwp/Lo5vRiu2IxyN0cq7r+NZtffNERGC80Khwzwnkeohm4C+8Pd8Mc7Zom61UtztEftPycQbpjZva3S4QScsu16GVyvkC/4IJh4dqFo2SnQ8AHYesO309oSsbUF54MdpW+A/8QYmPIUHlCLn134Bx81OJ6/rOjcGCD9BXepVZWIbREl/nP+0rO/yySCZaXC90pN3f1TuxBr5G/0613PvGqLSOf/5BeC8GkCIAirOkGPeg34fdsBmLy0SNbrwGDgW3h"
+    },
+    {
+     "url": "https://secure.ethicspoint.com/domain/rb_bf86045ali?type=js3&flavor=post&vi=KBMMRPQHREABTETRNVKJUDUFTGOPJTBR-0&modifiedSince=1795443840316&bp=3&app=2f88ba909f44b1e0&crc=849126728&en=chmafpzk&end=1",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1796084691496%7C1796084692680%7Cdn%7C112%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%2C2%7C3%7C_event_%7C1796084691496%7C_vc_%7CV%7C1048%5Epc%7CVCD%7C1342%7CVCDS%7C2%7CVCS%7C1565%7CVCO%7C2599%7CVCI%7C0%7CTS%7C1%7CVE%7C1257%5Ep33%5Ep2520%5Eps%5Esspan.langBlue%7CS%7C834%2C2%7C4%7C_event_%7C1796084691496%7C_wv_%7ClcpE%7CDIV%7ClcpSel%7Cdiv.epL"
+    }
+   ],
+   "textAtLoad": 327,
+   "mainEmptyAtLoad": false
+  },
+  "/": {
+   "url": "https://secure.ethicspoint.com/",
+   "status": 200,
+   "host": "secure.ethicspoint.com",
+   "title": "NAVEX - Incident Reporting",
+   "forms": [
+    {
+     "name": "companyform",
+     "action": "https://secure.ethicspoint.com/domain/en/report_company.asp",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 1,
+     "signature": [
+      "text:CompanyName"
+     ],
+     "hidden": [
+      "command"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "LoginForm",
+     "action": "https://secure.ethicspoint.com/domain/en/login_reporter.asp",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 2,
+     "signature": [
+      "text:username",
+      "password:password"
+     ],
+     "hidden": [
+      "RedirectToDefaultReporter",
+      "TimeZoneOffset",
+      "BrowserConfiguredLanguage",
+      "Language",
+      "PageType"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {},
+   "framework": null,
+   "globals": [
+    "dtrum"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1268,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "secure.ethicspoint.com": 22,
+    "privacy-policy.truste.com": 1
+   },
+   "thirdPartyHosts": [
+    "privacy-policy.truste.com"
+   ],
+   "scripts": [
+    "https://secure.ethicspoint.com/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3",
+    "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+    "https://secure.ethicspoint.com/domain/Scripts/login.js",
+    "https://secure.ethicspoint.com/domain/Scripts/jquery-3.7.1.min.js",
+    "https://secure.ethicspoint.com/domain/ruxitagentjs_ICA15789NPRTUVXfqrux_10349261020121938.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "secure.ethicspoint.com",
+     "path": "/_Incapsula_Resource",
+     "query": [
+      "SWHANEDL"
+     ],
+     "status": 200,
+     "contentType": "application/javascript",
+     "example": "https://secure.ethicspoint.com/_Incapsula_Resource"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/domain/rb_bf86045ali",
+     "query": [
+      "app",
+      "bp",
+      "crc",
+      "en",
+      "end",
+      "flavor",
+      "modifiedSince",
+      "type",
+      "vi"
+     ],
+     "status": 200,
+     "contentType": "text/plain",
+     "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali"
+    },
+    {
+     "method": "POST",
+     "host": "secure.ethicspoint.com",
+     "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+     "query": [
+      "d"
+     ],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+    }
+   ],
+   "thirdPartyXhr": [],
+   "postBodies": [
+    {
+     "url": "https://secure.ethicspoint.com/domain/rb_bf86045ali?type=js3&flavor=post&vi=CHEHAEKEFHUOKGMJFAAODKRCHBCTFCFK-0&modifiedSince=1795443840316&bp=3&app=2f88ba909f44b1e0&crc=2219503755&en=chmafpzk&end=1",
+     "body": "$a=1%7C1%7C_load_%7C_load_%7C-%7C1796084704083%7C1796084705630%7Cdn%7C340%7Csvtrg%7C1%7Csvm%7Ci1%5Esk0%5Esh0%7Ctvtrg%7C1%7Ctvm%7Ci1%5Esk0%5Esh0%7Clr%7Chttps%3A%2F%2Fsecure.ethicspoint.com%2F%2C2%7C3%7C_event_%7C1796084704083%7C_vc_%7CV%7C1438%5Epc%7CVCD%7C1556%7CVCDS%7C2%7CVCS%7C1681%7CVCO%7C3085%7CVCI%7C0%7CTS%7C0%7CVE%7C295%5Ep0%5Ep28050%5Eps%5Es%23topNav%7CS%7C1343%2C2%7C4%7C_event_%7C179608470"
+    },
+    {
+     "url": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d=secure.ethicspoint.com",
+     "body": "{\"solution\":{\"interrogation\":{\"p\":\"YmluMQACAADNzAxMDE3MDo0MAGkAAACBAAAA0QAATA1OjUxOjA0MDgBpAAAAgQAAANEAAJAwAADp+/3QJpbmA1OG2ElTbMLhtCCMRXNh796a1Ibx+09kDSoNSATzagucTgXqR4yFynabkxzBhQgntgmsDdvKRwxdDhrqRowVwC0FjIa3y9uWKuidDUrKlQyTDmnqa4yVwpcWlwjVy4OWougmDebKYAx8DtLq+4yqxJa+J/6My3yWmOj5DVrKUQzqDiHqMoz5wrtKpyT2y4eWtuihDdLK6QyHDvvqG4xjxEzlvM/12xeWbeiaDcjKvQz6DuzqiYyxwILEDH0bu5eW1+ilDebKZQxzEB8AADRQ4MEAA"
+    }
+   ],
+   "textAtLoad": 1268,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-first-party-api-post-ocena-seize-anot-abouths-why-the-bell",
+   "class": "A",
+   "feature": "first-party API POST /ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+   "api": {
+    "method": "POST",
+    "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /ocena-Seize-anot-abouths-Why-The-Bell-Treath-any?d → 200"
+   ],
+   "pages": [
+    "/domain/media/en/gui/51294/index.html",
+    "/domain/media/es/gui/51294/faq.html",
+    "/domain/media/es/gui/51294/compliance.html",
+    "/domain/media/es/gui/51294/report.html",
+    "/"
+   ],
+   "reach": {
+    "pages": 9,
+    "of": 9
+   }
+  },
+  {
+   "id": "f-form-companyform-origin-domain-en-report-company-asp-1-fie",
+   "class": "F",
+   "feature": "form \"companyform\" → origin /domain/en/report_company.asp (1 fields)",
+   "signature": [
+    "text:CompanyName"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:CompanyName",
+    "command"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "f-form-loginform-origin-domain-en-login-reporter-asp-2-field",
+   "class": "F",
+   "feature": "form \"LoginForm\" → origin /domain/en/login_reporter.asp (2 fields)",
+   "signature": [
+    "text:username",
+    "password:password"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:username,password:password",
+    "RedirectToDefaultReporter,TimeZoneOffset,BrowserConfiguredLanguage,Language,PageType"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-privacy-policy-truste-com",
+   "class": "T",
+   "feature": "unknown third-party host privacy-policy.truste.com",
+   "hint": "inspect",
+   "evidence": [
+    "privacy-policy.truste.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 9,
+  "of": 9,
+  "endpoints": {
+   "POST secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any": 9,
+   "POST secure.ethicspoint.com/domain/rb_bf86045ali": 9,
+   "GET secure.ethicspoint.com/_Incapsula_Resource": 3
+  },
+  "searchFormPages": 0,
+  "formPages": 1,
+  "triggerPages": {}
+ }
+}

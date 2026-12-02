@@ -1,0 +1,1068 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T01:55:54.156Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+  "at": "2026-12-01T01:55:53.448Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1196,
+  "root": "main.containReport",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > div#navBg > a.logo.contain",
+    "x": 10,
+    "y": 10,
+    "w": 150,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 347,
+    "y": 26,
+    "w": 92,
+    "h": 21,
+    "text": "inicio",
+    "href": "/domain/media/es/gui/51294/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 438,
+    "y": 19,
+    "w": 265,
+    "h": 36,
+    "text": "código de conducta comercial",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 703,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "política de privacidad",
+    "href": "/domain/media/es/gui/51294/privacy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 906,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "preguntas frecuentes",
+    "href": "/domain/media/es/gui/51294/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-links > div.resources > p",
+    "x": 1110,
+    "y": 22,
+    "w": 137,
+    "h": 30,
+    "text": "Hacer una pregunta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > h1#speak",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 28,
+    "level": 1,
+    "text": "no se quede callado. su voz es importante."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.flex > div#reportSection > h2",
+    "x": 43,
+    "y": 168,
+    "w": 653,
+    "h": 68,
+    "level": 2,
+    "text": "denunciar una inquietud en línea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.flex > div#reportSection > p",
+    "x": 73,
+    "y": 252,
+    "w": 594,
+    "h": 38,
+    "text": "Presente una denuncia en línea de manera confidencial y anónima sin temor a las "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#reportSection > span.red > a",
+    "x": 151,
+    "y": 325,
+    "w": 438,
+    "h": 39,
+    "text": "presentar una denuncia en línea",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.flex > div#reportSection > h2",
+    "x": 743,
+    "y": 168,
+    "w": 653,
+    "h": 68,
+    "level": 2,
+    "text": "denunciar una inquietud por teléfono"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.flex > div#reportSection > p",
+    "x": 773,
+    "y": 252,
+    "w": 594,
+    "h": 38,
+    "text": "Presente una denuncia por teléfono de manera confidencial y anónima sin temor a "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#reportSection > span.red > a",
+    "x": 832,
+    "y": 325,
+    "w": 476,
+    "h": 39,
+    "text": "presentar una denuncia por teléfono",
+    "href": "/domain/media/es/gui/51294/phone.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.fill > p#epAttention",
+    "x": 220,
+    "y": 1088,
+    "w": 1000,
+    "h": 54,
+    "text": "Este sitio es mantenido por un agente externo independiente con el propósito de "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 220,
+    "y": 1162,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.privacypolicy > a",
+    "x": 698,
+    "y": 1162,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.acceptableuse > a",
+    "x": 828,
+    "y": 1162,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.cookie > a",
+    "x": 983,
+    "y": 1162,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.contactethicspoint > a.contactethicspoint",
+    "x": 1111,
+    "y": 1162,
+    "w": 99,
+    "h": 14,
+    "text": "contact navex",
+    "href": "/domain/en/contactus.asp"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 22,
+    "controls": 11,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/report",
+  "at": "2026-12-01T01:55:53.989Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1196,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header.fill > div#nav-bg > a.logo.contain",
+    "x": 10,
+    "y": 10,
+    "w": 150,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 347,
+    "y": 26,
+    "w": 92,
+    "h": 21,
+    "text": "inicio",
+    "href": "/domain/media/es/gui/51294/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 438,
+    "y": 19,
+    "w": 265,
+    "h": 36,
+    "text": "código de conducta comercial",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 703,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "política de privacidad",
+    "href": "/domain/media/es/gui/51294/privacy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 906,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "preguntas frecuentes",
+    "href": "/domain/media/es/gui/51294/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#nav-links > div.resources > p",
+    "x": 1110,
+    "y": 22,
+    "w": 137,
+    "h": 30,
+    "text": "Hacer una pregunta"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ep-lang-container.contain > div#ep-lang > button#ep-lang-button",
+    "x": 1247,
+    "y": 0,
+    "w": 15,
+    "h": 50,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ep-lang-container.contain > div#ep-lang > button#ep-lang-button",
+    "x": 1247,
+    "y": 0,
+    "w": 15,
+    "h": 50,
+    "label": "elija su idioma preferido",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.site-header.fill > h1#no-se-quede-callado-su-voz-es-importante",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 28,
+    "level": 1,
+    "text": "no se quede callado. su voz es importante."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.report-cards-row > div.report-card > h2#denunciar-una-inquietud-en-línea",
+    "x": 43,
+    "y": 168,
+    "w": 653,
+    "h": 68,
+    "level": 2,
+    "text": "denunciar una inquietud en línea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.report-cards-row > div.report-card > p",
+    "x": 73,
+    "y": 252,
+    "w": 594,
+    "h": 38,
+    "text": "Presente una denuncia en línea de manera confidencial y anónima sin temor a las "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.red > p > a",
+    "x": 151,
+    "y": 325,
+    "w": 438,
+    "h": 39,
+    "text": "presentar una denuncia en línea",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.report-cards-row > div.report-card > h2#denunciar-una-inquietud-por-teléfono",
+    "x": 743,
+    "y": 168,
+    "w": 653,
+    "h": 68,
+    "level": 2,
+    "text": "denunciar una inquietud por teléfono"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.report-cards-row > div.report-card > p",
+    "x": 773,
+    "y": 252,
+    "w": 594,
+    "h": 38,
+    "text": "Presente una denuncia por teléfono de manera confidencial y anónima sin temor a "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span.red > p > a",
+    "x": 832,
+    "y": 325,
+    "w": 476,
+    "h": 39,
+    "text": "presentar una denuncia por teléfono",
+    "href": "/domain/media/es/gui/51294/phone.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bottom-logo-mark > picture > img",
+    "x": 1145,
+    "y": 998,
+    "w": 275,
+    "h": 50,
+    "text": "the coca-cola company",
+    "file": "media_162a9921f63c36735e8878faeed38a0402"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer.fill > p#ep-attention",
+    "x": 220,
+    "y": 1088,
+    "w": 1000,
+    "h": 54,
+    "text": "Este sitio es mantenido por un agente externo independiente con el propósito de "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 220,
+    "y": 1162,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 698,
+    "y": 1162,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 828,
+    "y": 1162,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 983,
+    "y": 1162,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 1111,
+    "y": 1162,
+    "w": 99,
+    "h": 14,
+    "text": "contact navex",
+    "href": "/domain/en/contactus.asp"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 22,
+    "controls": 12,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "denunciar una inquietud en línea",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "denunciar una inquietud por teléfono",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 362,
+    "y": 29,
+    "w": 37,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 22,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 37,
+    "w": 68,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 22,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 37,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 22,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 37,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 22,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 37,
+    "w": 64,
+    "h": 15
+   },
+   {
+    "x": 545,
+    "y": 80,
+    "w": 351,
+    "h": 18
+   },
+   {
+    "x": 150,
+    "y": 188,
+    "w": 440,
+    "h": 28
+   },
+   {
+    "x": 83,
+    "y": 252,
+    "w": 573,
+    "h": 19
+   },
+   {
+    "x": 254,
+    "y": 271,
+    "w": 232,
+    "h": 19
+   },
+   {
+    "x": 231,
+    "y": 335,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 820,
+    "y": 188,
+    "w": 500,
+    "h": 28
+   },
+   {
+    "x": 804,
+    "y": 252,
+    "w": 532,
+    "h": 19
+   },
+   {
+    "x": 914,
+    "y": 271,
+    "w": 311,
+    "h": 19
+   },
+   {
+    "x": 912,
+    "y": 335,
+    "w": 316,
+    "h": 19
+   },
+   {
+    "x": 222,
+    "y": 1098,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 297,
+    "y": 1098,
+    "w": 922,
+    "h": 17
+   },
+   {
+    "x": 482,
+    "y": 1115,
+    "w": 475,
+    "h": 17
+   },
+   {
+    "x": 230,
+    "y": 1162,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 698,
+    "y": 1162,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 818,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 828,
+    "y": 1162,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 972,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 983,
+    "y": 1162,
+    "w": 117,
+    "h": 14
+   },
+   {
+    "x": 1100,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 1111,
+    "y": 1162,
+    "w": 99,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 362,
+    "y": 29,
+    "w": 37,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 22,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 37,
+    "w": 68,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 22,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 37,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 22,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 37,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 22,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 37,
+    "w": 64,
+    "h": 15
+   },
+   {
+    "x": 545,
+    "y": 80,
+    "w": 351,
+    "h": 18
+   },
+   {
+    "x": 150,
+    "y": 188,
+    "w": 440,
+    "h": 28
+   },
+   {
+    "x": 83,
+    "y": 252,
+    "w": 573,
+    "h": 19
+   },
+   {
+    "x": 254,
+    "y": 271,
+    "w": 232,
+    "h": 19
+   },
+   {
+    "x": 231,
+    "y": 335,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 820,
+    "y": 188,
+    "w": 500,
+    "h": 28
+   },
+   {
+    "x": 804,
+    "y": 252,
+    "w": 532,
+    "h": 19
+   },
+   {
+    "x": 914,
+    "y": 271,
+    "w": 311,
+    "h": 19
+   },
+   {
+    "x": 912,
+    "y": 335,
+    "w": 316,
+    "h": 19
+   },
+   {
+    "x": 222,
+    "y": 1098,
+    "w": 71,
+    "h": 17
+   },
+   {
+    "x": 297,
+    "y": 1098,
+    "w": 922,
+    "h": 17
+   },
+   {
+    "x": 482,
+    "y": 1115,
+    "w": 475,
+    "h": 17
+   },
+   {
+    "x": 230,
+    "y": 1162,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 698,
+    "y": 1162,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 818,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 828,
+    "y": 1162,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 972,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 983,
+    "y": 1162,
+    "w": 117,
+    "h": 14
+   },
+   {
+    "x": 1100,
+    "y": 1162,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 1111,
+    "y": 1162,
+    "w": 99,
+    "h": 14
+   }
+  ]
+ }
+}

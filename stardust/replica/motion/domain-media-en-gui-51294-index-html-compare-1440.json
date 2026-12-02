@@ -1,0 +1,61 @@
+{
+  "live": "stardust/replica/motion/domain-media-en-gui-51294-index-html-live-1440.json",
+  "build": "stardust/replica/motion/domain-media-en-gui-51294-index-html-build-1440.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 6,
+    "parity": 0,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": "#epLangButton",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget #epLangButton: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "widget",
+      "name": ".close-modal",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .close-modal: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".buttons a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .buttons a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".resources",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .resources: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "class",
+      "name": "is-open",
+      "state": "advisory",
+      "note": "added 1× on build, never on live — check it drives no invented behavior",
+      "line": "motion class is-open: extra on build — advisory (added 1× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

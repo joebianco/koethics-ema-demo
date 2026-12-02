@@ -1,0 +1,21 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+
+Content diff @ 360px (profile "generic", roots: main.containReport, header, footer)
+root "main.containReport"
+  source: 6 text nodes — 2 headings, 0 eyebrows, 2 CTAs, 2 body; 0 img
+  build: 6 text nodes — 2 headings, 0 eyebrows, 2 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  build: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 2 / build 2; icons: source 0 / build 0
+root "footer"
+  source: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  build: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

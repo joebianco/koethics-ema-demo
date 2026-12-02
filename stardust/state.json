@@ -1,0 +1,426 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-12-01T00:19:40Z",
+    "stardustVersion": "0.49.0"
+  },
+  "site": {
+    "originUrl": "https://secure.ethicspoint.com/",
+    "deployUrl": null,
+    "extractedAt": "2026-11-30T23:31:00.866Z",
+    "pageCap": 9,
+    "totalDiscovered": 9,
+    "crawled": 9,
+    "captureGaps": []
+  },
+  "direction": {
+    "resolvedAt": "2026-11-30T23:41:16.981Z",
+    "phrase": "same-design migration (replica, hands-off)",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "verbatim"
+  },
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-30T23:31:00.866Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "domain-media-en-gui-51294-index-html",
+      "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "hotline-home",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:28:58.410Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-01T00:04:07Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:04:08Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-en-gui-51294-index-html.json",
+      "prototypePath": "stardust/prototypes/domain-media-en-gui-51294-index-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "domain-media-es-gui-51294-faq-html",
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "faq",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:28:59.662Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-faq-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "domain-media-en-gui-51294-faq-html"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-compliance-html",
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "compliance-tools",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:02.002Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-compliance-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "domain-media-en-gui-51294-compliance-html"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-report-html",
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "report-options",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:08.738Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-report-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "domain-media-en-gui-51294-report-html"
+    },
+    {
+      "slug": "domain-media-es-gui-51294-index-html",
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "hotline-home",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:10.054Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-es-gui-51294-index-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "domain-media-en-gui-51294-index-html"
+    },
+    {
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "compliance-tools",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:11.807Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-01T00:16:06Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:16:06Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-en-gui-51294-compliance-html.json",
+      "prototypePath": "stardust/prototypes/domain-media-en-gui-51294-compliance-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "domain-media-en-gui-51294-report-html",
+      "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "report-options",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:19.003Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-01T00:19:40Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:19:40Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-en-gui-51294-report-html.json",
+      "prototypePath": "stardust/prototypes/domain-media-en-gui-51294-report-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+      "title": "EthicsPoint - The Coca-Cola Company",
+      "type": "faq",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:19.636Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-01T00:19:30Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:19:30Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/domain-media-en-gui-51294-faq-html.json",
+      "prototypePath": "stardust/prototypes/domain-media-en-gui-51294-faq-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "index",
+      "url": "https://secure.ethicspoint.com/",
+      "title": "NAVEX - Incident Reporting",
+      "type": "navex-portal",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-30T23:29:20.667Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-30T23:41:20Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-12-01T00:06:51Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-01T00:06:51Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-01T01:45:33Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/domain/media/en/gui/51294/index.html",
+        "outputPath": "domain/media/en/gui/51294/index.html",
+        "slug": "domain-media-en-gui-51294-index-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/es/gui/51294/faq.html",
+        "outputPath": "domain/media/es/gui/51294/faq.html",
+        "slug": "domain-media-es-gui-51294-faq-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/es/gui/51294/compliance.html",
+        "outputPath": "domain/media/es/gui/51294/compliance.html",
+        "slug": "domain-media-es-gui-51294-compliance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/es/gui/51294/report.html",
+        "outputPath": "domain/media/es/gui/51294/report.html",
+        "slug": "domain-media-es-gui-51294-report-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/es/gui/51294/index.html",
+        "outputPath": "domain/media/es/gui/51294/index.html",
+        "slug": "domain-media-es-gui-51294-index-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/en/gui/51294/compliance.html",
+        "outputPath": "domain/media/en/gui/51294/compliance.html",
+        "slug": "domain-media-en-gui-51294-compliance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/en/gui/51294/report.html",
+        "outputPath": "domain/media/en/gui/51294/report.html",
+        "slug": "domain-media-en-gui-51294-report-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/domain/media/en/gui/51294/faq.html",
+        "outputPath": "domain/media/en/gui/51294/faq.html",
+        "slug": "domain-media-en-gui-51294-faq-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 29,
+    "bundledAssets": [
+      "domain-media-en-gui-51294-compliance-html.css",
+      "domain-media-en-gui-51294-faq-html.css",
+      "domain-media-en-gui-51294-faq-html.js",
+      "domain-media-en-gui-51294-index-html.css",
+      "domain-media-en-gui-51294-report-html.css",
+      "favicon.ico",
+      "fonts/Unity-Bold-8c4b467e.ttf",
+      "fonts/Unity-Regular-db7944ec.ttf",
+      "index.css",
+      "media/background-82ffeb9f.png",
+      "media/background-8ffabac3.jpeg",
+      "media/badge-9baee381.png",
+      "media/bg_header-686f0bd4.png",
+      "media/bu-globe-05677367.png",
+      "media/compliance-ca869cce.png",
+      "media/ethics-c8086010.png",
+      "media/follow-9f443954.png",
+      "media/gradient-0bcb81cb.jpg",
+      "media/lang-827f48fa.png",
+      "media/logo-white-d108316c.svg",
+      "media/navex_rebrand_footer_white-fd7310c7.svg",
+      "media/navex_rebrand_name_orange-0ebd0b7d.svg",
+      "media/nglogo-f70db50b.png",
+      "media/questions-013503c9.png",
+      "media/report-56ca29da.png",
+      "media/transparency-d338024e.png",
+      "media/yesNo-c53d25da.png",
+      "shared/canon.css",
+      "shared/chrome.js"
+    ],
+    "pages": [
+      {
+        "slug": "domain-media-en-gui-51294-index-html",
+        "file": "stardust/migrated/domain/media/en/gui/51294/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "domain-media-en-gui-51294-compliance-html",
+        "file": "stardust/migrated/domain/media/en/gui/51294/compliance.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "domain-media-en-gui-51294-report-html",
+        "file": "stardust/migrated/domain/media/en/gui/51294/report.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "domain-media-en-gui-51294-faq-html",
+        "file": "stardust/migrated/domain/media/en/gui/51294/faq.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "domain-media-es-gui-51294-report-html",
+        "file": "stardust/migrated/domain/media/es/gui/51294/report.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "domain-media-es-gui-51294-index-html",
+        "file": "stardust/migrated/domain/media/es/gui/51294/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "domain-media-es-gui-51294-faq-html",
+        "file": "stardust/migrated/domain/media/es/gui/51294/faq.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "domain-media-es-gui-51294-compliance-html",
+        "file": "stardust/migrated/domain/media/es/gui/51294/compliance.html",
+        "assetsBundled": 6
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-01T01:45:33Z",
+      "rendered": [
+        "domain-media-es-gui-51294-compliance-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+measure  http://localhost:8791/domain-media-en-gui-51294-report-html-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   1258
+  html
+       x     0  y      0  w   360  h  1258  vis  "Speak Up. Your Voice Matters. Report a …"
+      display: block

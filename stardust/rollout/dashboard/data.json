@@ -1,0 +1,181 @@
+{
+  "generatedAt": "2026-12-01T02:15:33.582Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://secure.ethicspoint.com/",
+    "liveHost": "main--e13aac51--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 9,
+    "prototyped": 9,
+    "deployed": 9,
+    "optimised": 9
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 9
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "optimised",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-en-gui-51294-index-html",
+      "path": "/domain/media/en/gui/51294",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-en-gui-51294-compliance-html",
+      "path": "/domain/media/en/gui/51294/compliance",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-en-gui-51294-faq-html",
+      "path": "/domain/media/en/gui/51294/faq",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-en-gui-51294-report-html",
+      "path": "/domain/media/en/gui/51294/report",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-es-gui-51294-index-html",
+      "path": "/domain/media/es/gui/51294",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-index-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-es-gui-51294-compliance-html",
+      "path": "/domain/media/es/gui/51294/compliance",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-compliance-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-es-gui-51294-faq-html",
+      "path": "/domain/media/es/gui/51294/faq",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-faq-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "domain-media-es-gui-51294-report-html",
+      "path": "/domain/media/es/gui/51294/report",
+      "stage": "optimised",
+      "templateId": "domain-media-en-gui-51294-report-html",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "domain-media-en-gui-51294-compliance-html",
+      "archetype": "domain-media-en-gui-51294-compliance-html",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-faq-html",
+      "archetype": "domain-media-en-gui-51294-faq-html",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-index-html",
+      "archetype": "domain-media-en-gui-51294-index-html",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "domain-media-en-gui-51294-report-html",
+      "archetype": "domain-media-en-gui-51294-report-html",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 7,
+    "converted": 7
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 14
+    },
+    "byAutofix": {}
+  }
+}

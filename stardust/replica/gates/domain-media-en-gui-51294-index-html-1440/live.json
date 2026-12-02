@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+  "width": 1440,
+  "at": "2026-11-30T23:52:52.498Z",
+  "originBaseline": {
+    "capturedAt": "2026-11-30T23:52:52.498Z",
+    "height": 1196
+  }
+}

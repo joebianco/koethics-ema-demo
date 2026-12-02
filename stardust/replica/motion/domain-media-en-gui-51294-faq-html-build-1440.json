@@ -1,0 +1,239 @@
+{
+  "url": "http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 276,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 276,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 276,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 276,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 276,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header fill",
+      "position": "static",
+      "height": "108px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "30px",
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".faq h2",
+      "frames": [
+        {
+          "t": 9052.300000011921,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9262.600000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9470.100000023842,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9678.699999988079,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [],
+    "classMutations": [
+      {
+        "added": [
+          "expand-button-opened"
+        ],
+        "el": "body.faq-page > main.contain > div.col-100.faq > div.faq-item > h2.expand-button.expand-button-opened",
+        "y": 0
+      },
+      {
+        "added": [
+          "expand-button-opened"
+        ],
+        "el": "body.faq-page > main.contain > div.col-100.faq > div.faq-item > h2.expand-button.expand-button-opened",
+        "y": 0
+      },
+      {
+        "added": [
+          "expand-text-opened"
+        ],
+        "el": "body.faq-page > main.contain > div.col-100.faq > div.faq-item > p.expand-text.expand-text-opened",
+        "y": 0
+      },
+      {
+        "added": [
+          "expand-text-opened"
+        ],
+        "el": "body.faq-page > main.contain > div.col-100.faq > div.faq-item > p.expand-text.expand-text-opened",
+        "y": 0
+      }
+    ]
+  }
+}

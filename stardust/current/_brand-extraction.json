@@ -1,0 +1,694 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-30T23:38:09.550Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/assets/_harvest.json",
+      "stardust/current/assets/css/ciCLIENT-80038b1a.css",
+      "stardust/current/assets/css/style_home-38dec4e0.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.49.0"
+  },
+  "site": {
+    "name": "EthicsPoint — The Coca-Cola Company",
+    "tagline": "Speak Up. Your Voice Matters.",
+    "originUrl": "https://secure.ethicspoint.com/"
+  },
+  "origins": [
+    {
+      "origin": "https://secure.ethicspoint.com",
+      "role": "primary",
+      "pages": 9
+    }
+  ],
+  "logo": {
+    "source": "css-background",
+    "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/logo-white.svg",
+    "selector": "a.logo (background-image)",
+    "file": "stardust/current/assets/logo.svg",
+    "secondary": [
+      {
+        "url": "/domain/media/shared/nglogo.png",
+        "selector": "#epNAVEXFooter img",
+        "file": "stardust/current/assets/media/nglogo-f70db50b.png"
+      },
+      {
+        "url": "/domain/en/images/navex_rebrand_name_orange.svg",
+        "selector": "portal header logo",
+        "file": "stardust/current/assets/media/navex_rebrand_name_orange-0ebd0b7d.svg"
+      }
+    ]
+  },
+  "palette": [
+    {
+      "hex": "#ffffff",
+      "role": "text on dark / card surface",
+      "weight": 372,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+          "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+          "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+          "selector": "nav > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "hex": "#000000",
+      "role": "surface (header/footer band)",
+      "weight": 196,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+          "selector": "main > div > h1",
+          "prop": "text"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+          "selector": "main > div > h1",
+          "prop": "text"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+          "selector": "header",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "hex": "#d2d2d7",
+      "role": "divider",
+      "weight": 36,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+          "selector": "main > div > div:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+          "selector": "main > div > div:nth-of-type(1)",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "hex": "#414042",
+      "role": "secondary text",
+      "weight": 8,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+          "prop": "button-border"
+        }
+      ]
+    },
+    {
+      "hex": "#f40000",
+      "role": "primary (Coca-Cola red: buttons, card borders, lang accent)",
+      "weight": 24,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+          "selector": "#complianceSection",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+          "selector": "#complianceSection",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+          "selector": "#reportSection > span",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "hex": "#808080",
+      "role": null,
+      "weight": 16,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+          "selector": "header > hr",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+          "selector": "header > hr",
+          "prop": "border"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+          "selector": "header > hr",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "hex": "#f57c20",
+      "role": "NAVEX portal accent (orange)",
+      "weight": 16,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+          "prop": "text"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > h1",
+          "prop": "heading"
+        },
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > h1",
+          "prop": "heading"
+        }
+      ]
+    },
+    {
+      "hex": "#333333",
+      "role": "body text on light",
+      "weight": 14,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#feature > table > tbody > tr:nth-of-type(2) > td > div:nth-of-type(2) > p:nth-of-type(2)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "hex": "#aaaaaa",
+      "role": null,
+      "weight": 10,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "hex": "#f0f0f0",
+      "role": null,
+      "weight": 6,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#CompanyName",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "hex": "#6e3404",
+      "role": null,
+      "weight": 4,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)",
+          "prop": "button-text"
+        }
+      ]
+    },
+    {
+      "hex": "#003863",
+      "role": "NAVEX portal link blue",
+      "weight": 2,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "#footer",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "hex": "#232323",
+      "role": null,
+      "weight": 2,
+      "sources": [
+        {
+          "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+          "selector": "body",
+          "prop": "background"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": "UnityBold",
+    "bodyFamily": "UnityRegular",
+    "families": [
+      {
+        "family": "UnityBold",
+        "count": 48,
+        "headings": 48,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "family": "UnityRegular",
+        "count": 32,
+        "headings": 16,
+        "text": 16,
+        "buttons": 0
+      },
+      {
+        "family": "Arial",
+        "count": 6,
+        "headings": 0,
+        "text": 6,
+        "buttons": 0
+      },
+      {
+        "family": "Helvetica",
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "family": "helvetica",
+        "count": 4,
+        "headings": 0,
+        "text": 0,
+        "buttons": 4
+      }
+    ],
+    "sizes": [
+      {
+        "px": 24,
+        "count": 28,
+        "headings": 28,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 18,
+        "headings": 18,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 18,
+        "count": 6,
+        "headings": 6,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 16,
+        "count": 8,
+        "headings": 0,
+        "text": 8,
+        "buttons": 0
+      },
+      {
+        "px": 15,
+        "count": 16,
+        "headings": 16,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 14,
+        "count": 12,
+        "headings": 0,
+        "text": 8,
+        "buttons": 4
+      },
+      {
+        "px": 12,
+        "count": 6,
+        "headings": 0,
+        "text": 6,
+        "buttons": 0
+      }
+    ],
+    "weights": [
+      {
+        "weight": "400",
+        "count": 70,
+        "headings": 44,
+        "text": 22,
+        "buttons": 4
+      },
+      {
+        "weight": "600",
+        "count": 16,
+        "headings": 16,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "weight": "700",
+        "count": 8,
+        "headings": 8,
+        "text": 0,
+        "buttons": 0
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 15,
+        "fontWeight": "600",
+        "count": 16,
+        "score": 90
+      },
+      "h2": {
+        "fontSize": 24,
+        "fontWeight": "400",
+        "count": 26,
+        "score": 122.38
+      }
+    },
+    "files": [
+      {
+        "family": "UnityRegular",
+        "file": "stardust/current/assets/fonts/Unity-Regular-db7944ec.ttf",
+        "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/Unity-Regular.ttf",
+        "license": "proprietary (The Coca-Cola Company brand face)"
+      },
+      {
+        "family": "UnityBold",
+        "file": "stardust/current/assets/fonts/Unity-Bold-8c4b467e.ttf",
+        "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/Unity-Bold.ttf",
+        "license": "proprietary (The Coca-Cola Company brand face)"
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizes": [
+        24,
+        20,
+        18,
+        16,
+        15,
+        14,
+        12
+      ]
+    }
+  },
+  "spacing": {
+    "container": "1000px fixed (.contain); header/footer .fill min-width 1000px",
+    "cardPadding": "20px"
+  },
+  "motifs": {
+    "radius": {
+      "mode": "20px",
+      "areaMode": "20px",
+      "pill": null,
+      "values": [
+        {
+          "value": "20px",
+          "count": 40,
+          "area": 5052912,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+              "selector": "#complianceSection"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+              "selector": "main > div"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+              "selector": "body > banner > div > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+              "selector": "body > banner > div > div > a:nth-of-type(2)"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+              "selector": "body > banner > div > div > a:nth-of-type(3)"
+            }
+          ]
+        },
+        {
+          "value": "50px",
+          "count": 16,
+          "area": 261876,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+              "selector": "#reportSection > span"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+              "selector": "#reportSection > span > a"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+              "selector": "#reportSection > span"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+              "selector": "#reportSection > span > a"
+            }
+          ]
+        },
+        {
+          "value": "4px",
+          "count": 10,
+          "area": 70424,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#CompanyName"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#username"
+            }
+          ]
+        },
+        {
+          "value": "220px",
+          "count": 8,
+          "area": 309152,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+              "selector": "#reportSection > h2"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+              "selector": "#reportSection > h2"
+            }
+          ]
+        },
+        {
+          "value": "8px",
+          "count": 4,
+          "area": 316692,
+          "sources": [
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+            },
+            {
+              "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+              "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+            }
+          ]
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(0, 0, 0, 0.7) 0px 0px 0px 0px inset",
+        "count": 6,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#CompanyName"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#username"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#password"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.9) 0px 1px 2px 0px, rgba(255, 255, 255, 0.4) 0px 0px 0px 0px inset",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(255, 255, 255, 0.4) 0px 1px 0px 0px, rgba(255, 255, 255, 0.4) 0px 1px 0px 0px inset",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(to right, rgb(244, 0, 0), rgb(255, 86, 14), rgb(229, 129, 62), rgb(247, 153, 0), rgb(215, 184, 91), rgb(181, 158, 116), rgb(106, 206, 127), rgb(106, 201, 206))",
+        "count": 16,
+        "area": 144000,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+            "selector": "body > hr"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+            "selector": "body > hr"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+            "selector": "body > hr"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+            "selector": "body > hr"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/compliance.html",
+            "selector": "body > hr"
+          }
+        ]
+      },
+      {
+        "value": "-webkit-linear-gradient(top, rgb(255, 207, 171), rgb(245, 124, 32))",
+        "count": 4,
+        "area": 11420,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#companyform > table > tbody > tr:nth-of-type(3) > td > input:nth-of-type(1)"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "div > div > form > table > tbody > tr:nth-of-type(3) > td > input"
+          }
+        ]
+      },
+      {
+        "value": "-webkit-linear-gradient(top, rgb(255, 255, 255), rgb(170, 170, 170))",
+        "count": 4,
+        "area": 316692,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > div > div"
+          },
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#feature > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2) > div > div"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgb(170, 170, 170), rgb(65, 64, 66))",
+        "count": 2,
+        "area": 112200,
+        "sources": [
+          {
+            "url": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+            "selector": "#footer"
+          }
+        ]
+      }
+    ],
+    "rainbowRule": "hr.rainbow — multicolour gradient rule above the footer"
+  },
+  "componentStyle": {
+    "buttons": "black rounded tiles with white outline icon + label (home); red pill CTA (report cards)",
+    "cards": "white 20px-radius cards; compliance tiles white with red border"
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "pages": 8,
+      "selector": "header.fill",
+      "notes": "black bar: Coca-Cola logo, 4 links + Ask a Question flyout, language globe modal; Speak Up strapline"
+    },
+    {
+      "name": "rainbow-rule",
+      "pages": 8,
+      "selector": "hr.rainbow"
+    },
+    {
+      "name": "site-footer",
+      "pages": 8,
+      "selector": "footer.fill",
+      "notes": "Attention notice + NAVEX copyright and legal links"
+    },
+    {
+      "name": "portal-chrome",
+      "pages": 1,
+      "selector": "NAVEX default_reporter.asp header/footer"
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Speak Up. Your Voice Matters.",
+    "ctas": [
+      "Report a Concern",
+      "Follow Up",
+      "Compliance Tools"
+    ],
+    "heroImage": {
+      "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/background.jpeg",
+      "file": "stardust/current/assets/media/background-8ffabac3.jpeg",
+      "kind": "css-background (body)"
+    },
+    "heroMedium": null
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "product"
+}

@@ -1,0 +1,24 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "helvetica neue",
+        "createdAt": "2026-11-30T23:50:47.094Z",
+        "reason": "replica of source: secure.ethicspoint.com style_home.css .form-container font-family (portal page, same-design migration)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "helvetica",
+        "createdAt": "2026-12-01T00:04:43.378Z"
+      },
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-01T00:04:47.330Z"
+      }
+    ]
+  }
+}

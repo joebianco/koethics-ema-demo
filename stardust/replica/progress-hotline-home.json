@@ -1,0 +1,23 @@
+{
+  "pageType": "hotline-home",
+  "slug": "domain-media-en-gui-51294-index-html",
+  "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+  "prototype": "stardust/prototypes/domain-media-en-gui-51294-index-html-proposed.html",
+  "css": ["stardust/prototypes/shared/canon.css", "stardust/prototypes/domain-media-en-gui-51294-index-html.css"],
+  "js": ["stardust/prototypes/shared/chrome.js"],
+  "contentRoot": "body > .fill:not(header):not(footer)",
+  "widths": {
+    "1440": { "rounds": 3, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter3 --full, post-motion confirmation; iter1/iter2 failed only on root selector split and the header-contract probe not yet compared, pixel 0.00% in all three)" },
+    "360": { "rounds": 2, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full, iter2 post-motion pixel round)" }
+  },
+  "capProbe": "PASS at 2560 — 0 of 5 rows failed",
+  "chromeParity": "quiet at 1440 and 360 (header 6/6 and 1/1 texts, footer 10/10); header contract chrome-compare 0 errors (390,1440) → stardust/chrome/header-parity.json",
+  "motion": {
+    "observed": "motion-observe live+build @1440 (hover .buttons a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger): no animations/transitions on live; class 'active' on .nav-links fired on live and matched on build",
+    "implemented": ["hamburger toggles .nav-links.active (parity)", "language modal open via globe / close via ✖, Escape, backdrop (display swap; build uses .is-open class — advisory extra class, live toggles inline display)", "tile hover title→roll-text and Ask a Question flyout via source :hover rules (display swaps, not visible to the motion probe; verified on build)"],
+    "dead": ["header scroll-morph", "hover transitions on .buttons a and .resources (no animated property)"]
+  },
+  "residuals": [],
+  "passed": true,
+  "notes": "Shared canon: header/footer markup uses header.site-header.fill / footer.site-footer.fill with the source ids (#navBg, #epLang*, #epResources, #speak, #epAttention, #epNAVEXFooter) so later archetypes paste unchanged; lang-dependent rules (:lang(es) nav 13px etc.) key off <html lang>. Live has no <main>: the content root is the custom <banner> element; the prototype uses <main class=\"banner fill\">, both matched by 'body > .fill:not(header):not(footer)' (use the same --main for later archetypes only if their root is also a body-level .fill; FAQ/report use <main>). Hamburger is an unnamed <button> to keep chrome-parity quiet (source div has no name) — a11y candidate. Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+}

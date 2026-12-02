@@ -1,0 +1,1066 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T01:08:37.059Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/",
+  "at": "2026-12-01T01:08:36.818Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 900,
+  "root": "div#mainContent",
+  "items": [
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > img",
+    "x": 619,
+    "y": 3,
+    "w": 202,
+    "h": 32,
+    "text": "globe",
+    "file": "bu-globe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#mainNavBar > a > img.epLogo",
+    "x": 315,
+    "y": 53,
+    "w": 124,
+    "h": 30,
+    "text": "ethics point - integrity at work",
+    "file": "navex_rebrand_name_orange"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > div.leftCol > h1.form-title",
+    "x": 328,
+    "y": 121,
+    "w": 385,
+    "h": 21,
+    "level": 1,
+    "text": "file a new report via ethicspoint®"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > span.form-title > label",
+    "x": 352,
+    "y": 176,
+    "w": 135,
+    "h": 14,
+    "text": "Enter Organization Name"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td.submit-container > input.submit-button",
+    "x": 568,
+    "y": 324,
+    "w": 82,
+    "h": 35,
+    "text": "submit"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > div.rightCol > h1.form-title",
+    "x": 732,
+    "y": 121,
+    "w": 375,
+    "h": 21,
+    "level": 1,
+    "text": "follow-up on an existing report"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > span.form-title > label",
+    "x": 756,
+    "y": 176,
+    "w": 60,
+    "h": 14,
+    "text": "Report Key"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > span.form-title > label",
+    "x": 756,
+    "y": 247,
+    "w": 53,
+    "h": 14,
+    "text": "Password"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td.submit-container > input.submit-button",
+    "x": 973,
+    "y": 325,
+    "w": 82,
+    "h": 35,
+    "text": "submit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "tr > td > div#tagline",
+    "x": 318,
+    "y": 408,
+    "w": 804,
+    "h": 24,
+    "text": "Providing anonymous, confidential hotlines for organizations worldwide."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > div.instructions > p",
+    "x": 338,
+    "y": 462,
+    "w": 764,
+    "h": 42,
+    "text": "NAVEX's goal is to ensure that you can communicate issues and concerns associate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > div.instructions > p",
+    "x": 338,
+    "y": 514,
+    "w": 764,
+    "h": 42,
+    "text": "We strive to make reporting issues and concerns via EthicsPoint® as straightforw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 568,
+    "w": 724,
+    "h": 14,
+    "text": "Enter the name of the organization for which you are submitting a report and sel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 582,
+    "w": 724,
+    "h": 14,
+    "text": "Click on the Violation Category that best describes the issue you are reporting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 596,
+    "w": 724,
+    "h": 14,
+    "text": "Agree to the \"Terms and Conditions\" then complete the form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 610,
+    "w": 724,
+    "h": 14,
+    "text": "Before submitting your report, create a password to follow-up on your report."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "td > div.instructions > p",
+    "x": 338,
+    "y": 636,
+    "w": 764,
+    "h": 26,
+    "text": "After submitting your report, you'll be assigned a report key. Your password and"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.footer-container__img > a > img",
+    "x": 431,
+    "y": 729,
+    "w": 126,
+    "h": 24,
+    "text": "navex",
+    "file": "navex_rebrand_footer_white"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#footer > div.footer-container > div.footer-container__text",
+    "x": 560,
+    "y": 728,
+    "w": 320,
+    "h": 28,
+    "text": "| |"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.footer-container > div.footer-container__text > a",
+    "x": 560,
+    "y": 728,
+    "w": 97,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.footer-container > div.footer-container__text > a",
+    "x": 677,
+    "y": 728,
+    "w": 71,
+    "h": 14,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.footer-container > div.footer-container__text > a",
+    "x": 768,
+    "y": 728,
+    "w": 95,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > div > a",
+    "x": 959,
+    "y": 742,
+    "w": 104,
+    "h": 14,
+    "text": "truste",
+    "href": "/privacy-seal/validation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div > a > img",
+    "x": 959,
+    "y": 720,
+    "w": 104,
+    "h": 33,
+    "text": "truste",
+    "file": "seal"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 19,
+    "controls": 6,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e13aac51--aemcoder.aem.page/",
+  "at": "2026-12-01T01:08:36.056Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 900,
+  "root": "main",
+  "items": [
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.lang-picker-flags > picture > img",
+    "x": 619,
+    "y": 3,
+    "w": 202,
+    "h": 32,
+    "text": "globe",
+    "file": "media_1b35f8ddb30e7c3dced0a77c1110d842da"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.portal-brandbar-logo > picture > img",
+    "x": 315,
+    "y": 53,
+    "w": 124,
+    "h": 30,
+    "text": "ethics point - integrity at work",
+    "file": "media_1b24a60122412a46e091c5826a7669d1ed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-forms-cell.portal-forms-cell-left > div.portal-form.portal-form-left > h1#file-a-new-report-via-ethicspoint",
+    "x": 328,
+    "y": 121,
+    "w": 385,
+    "h": 21,
+    "level": 1,
+    "text": "file a new report via ethicspoint®"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-grid-row > div.form-grid-cell > p#companyform-CompanyName-label",
+    "x": 352,
+    "y": 176,
+    "w": 298,
+    "h": 14,
+    "text": "Enter Organization Name"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-grid-cell.submit-container > p > a.submit-button",
+    "x": 568,
+    "y": 324,
+    "w": 82,
+    "h": 35,
+    "text": "submit",
+    "href": "/domain/en/report_company.asp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-forms-cell.portal-forms-cell-right > div.portal-form.portal-form-right > h2#follow-up-on-an-existing-report",
+    "x": 732,
+    "y": 121,
+    "w": 375,
+    "h": 21,
+    "level": 2,
+    "text": "follow-up on an existing report"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-grid-row > div.form-grid-cell > p#LoginForm-username-label",
+    "x": 756,
+    "y": 176,
+    "w": 298,
+    "h": 14,
+    "text": "Report Key"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-grid-row > div.form-grid-cell > p#LoginForm-password-label",
+    "x": 756,
+    "y": 247,
+    "w": 298,
+    "h": 14,
+    "text": "Password"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.form-grid-cell.submit-container > p > a.submit-button",
+    "x": 972,
+    "y": 325,
+    "w": 82,
+    "h": 35,
+    "text": "submit",
+    "href": "/domain/en/login_reporter.asp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-intro.block > div.portal-intro-tagline > p",
+    "x": 318,
+    "y": 408,
+    "w": 804,
+    "h": 24,
+    "text": "Providing anonymous, confidential hotlines for organizations worldwide."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-intro.block > div.instructions > p",
+    "x": 338,
+    "y": 462,
+    "w": 764,
+    "h": 42,
+    "text": "NAVEX's goal is to ensure that you can communicate issues and concerns associate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-intro.block > div.instructions > p",
+    "x": 338,
+    "y": 514,
+    "w": 764,
+    "h": 42,
+    "text": "We strive to make reporting issues and concerns via EthicsPoint® as straightforw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 568,
+    "w": 724,
+    "h": 14,
+    "text": "Enter the name of the organization for which you are submitting a report and sel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 582,
+    "w": 724,
+    "h": 14,
+    "text": "Click on the Violation Category that best describes the issue you are reporting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 596,
+    "w": 724,
+    "h": 14,
+    "text": "Agree to the \"Terms and Conditions\" then complete the form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.instructions > ol > li",
+    "x": 378,
+    "y": 610,
+    "w": 724,
+    "h": 14,
+    "text": "Before submitting your report, create a password to follow-up on your report."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.portal-intro.block > div.instructions > p",
+    "x": 338,
+    "y": 636,
+    "w": 764,
+    "h": 26,
+    "text": "After submitting your report, you'll be assigned a report key. Your password and"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.portal-footer-logo > picture > img",
+    "x": 431,
+    "y": 729,
+    "w": 126,
+    "h": 24,
+    "text": "navex",
+    "file": "media_17ec758cc6c35fc8312aaf503517497db4"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer > div.portal-footer-inner > div.portal-footer-text",
+    "x": 560,
+    "y": 728,
+    "w": 320,
+    "h": 28,
+    "text": "| |"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer-inner > div.portal-footer-text > a",
+    "x": 560,
+    "y": 728,
+    "w": 97,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer-inner > div.portal-footer-text > a",
+    "x": 677,
+    "y": 728,
+    "w": 71,
+    "h": 14,
+    "text": "terms of use",
+    "href": "/terms-of-use"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer-inner > div.portal-footer-text > a",
+    "x": 768,
+    "y": 728,
+    "w": 95,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer-img > div.portal-footer-seal > a",
+    "x": 959,
+    "y": 720,
+    "w": 104,
+    "h": 33,
+    "text": "truste",
+    "href": "/privacy-seal/validation"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.portal-footer-seal > a > img",
+    "x": 959,
+    "y": 720,
+    "w": 104,
+    "h": 33,
+    "text": "truste",
+    "file": "seal"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 21,
+    "controls": 6,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "file a new report via ethicspoint®",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "follow-up on an existing report",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 2,
+    "text": 11,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 11,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 328,
+    "y": 121,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 352,
+    "y": 176,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 732,
+    "y": 121,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 756,
+    "y": 176,
+    "w": 60,
+    "h": 14
+   },
+   {
+    "x": 756,
+    "y": 247,
+    "w": 53,
+    "h": 14
+   },
+   {
+    "x": 328,
+    "y": 418,
+    "w": 415,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 463,
+    "w": 760,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 479,
+    "w": 576,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 515,
+    "w": 755,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 531,
+    "w": 752,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 568,
+    "w": 536,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 582,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 596,
+    "w": 319,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 610,
+    "w": 406,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 637,
+    "w": 677,
+    "h": 14
+   },
+   {
+    "x": 560,
+    "y": 728,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 658,
+    "y": 728,
+    "w": 20,
+    "h": 14
+   },
+   {
+    "x": 677,
+    "y": 728,
+    "w": 71,
+    "h": 14
+   },
+   {
+    "x": 748,
+    "y": 728,
+    "w": 20,
+    "h": 14
+   },
+   {
+    "x": 768,
+    "y": 728,
+    "w": 95,
+    "h": 14
+   },
+   {
+    "x": 560,
+    "y": 742,
+    "w": 257,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 328,
+    "y": 121,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 352,
+    "y": 176,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 587,
+    "y": 334,
+    "w": 44,
+    "h": 16
+   },
+   {
+    "x": 732,
+    "y": 121,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 756,
+    "y": 176,
+    "w": 60,
+    "h": 14
+   },
+   {
+    "x": 756,
+    "y": 247,
+    "w": 53,
+    "h": 14
+   },
+   {
+    "x": 991,
+    "y": 335,
+    "w": 44,
+    "h": 16
+   },
+   {
+    "x": 328,
+    "y": 418,
+    "w": 415,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 463,
+    "w": 760,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 479,
+    "w": 576,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 515,
+    "w": 755,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 531,
+    "w": 752,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 568,
+    "w": 536,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 582,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 596,
+    "w": 319,
+    "h": 14
+   },
+   {
+    "x": 378,
+    "y": 610,
+    "w": 406,
+    "h": 14
+   },
+   {
+    "x": 338,
+    "y": 637,
+    "w": 677,
+    "h": 14
+   },
+   {
+    "x": 560,
+    "y": 728,
+    "w": 97,
+    "h": 14
+   },
+   {
+    "x": 658,
+    "y": 728,
+    "w": 20,
+    "h": 14
+   },
+   {
+    "x": 677,
+    "y": 728,
+    "w": 71,
+    "h": 14
+   },
+   {
+    "x": 748,
+    "y": 728,
+    "w": 20,
+    "h": 14
+   },
+   {
+    "x": 768,
+    "y": 728,
+    "w": 95,
+    "h": 14
+   },
+   {
+    "x": 560,
+    "y": 742,
+    "w": 257,
+    "h": 14
+   }
+  ]
+ }
+}

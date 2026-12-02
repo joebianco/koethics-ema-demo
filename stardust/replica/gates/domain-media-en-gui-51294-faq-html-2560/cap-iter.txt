@@ -1,0 +1,22 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html
+  shell     1000px  fixed     body > main.contain  (tier 0, holds 100% of the text)
+  modules  10 sections: capped 854 ×9 · full-bleed ×1
+  contentMaxWidth 1000px (shell) · shellMaxWidth 1000px · root body > main.contain
+build  http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html
+  shell     1000px  fixed     body.faq-page > main.contain  (tier 0, holds 100% of the text)
+  modules  10 sections: capped 854 ×9 · full-bleed ×1
+  contentMaxWidth 1000px (shell) · shellMaxWidth 1000px · root body.faq-page > main.contain
+rows
+  ✓ wrapper cap: live 1000px = build 1000px (±20)
+  ✓ module 1/10: full-bleed on both
+  ✓ module 2/10: 854px = 854px
+  ✓ module 3/10: 854px = 854px
+  ✓ module 4/10: 854px = 854px
+  ✓ module 5/10: 854px = 854px
+  ✓ module 6/10: 854px = 854px
+  ✓ module 7/10: 854px = 854px
+  ✓ module 8/10: 854px = 854px
+  ✓ module 9/10: 854px = 854px
+  ✓ module 10/10: 854px = 854px
+cap-probe: PASS at 2560 — 0 of 11 rows failed (evidence stardust/replica/gates/domain-media-en-gui-51294-faq-html-2560/cap-iter.json)

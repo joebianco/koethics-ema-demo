@@ -1,0 +1,179 @@
+{
+  "archetype": "https://secure.ethicspoint.com/domain/media/en/gui/51294/index.html",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "tile": "banner .buttons a",
+    "title": "banner .buttons .title",
+    "logo": ".bottom-logo"
+  },
+  "archetypeRaw": {
+    "sections": [],
+    "probes": {
+      "tile": {
+        "sel": "banner .buttons a",
+        "count": 3,
+        "first": {
+          "rect": {
+            "w": 350,
+            "h": 100
+          },
+          "backgroundLayers": [
+            "url(…)"
+          ],
+          "backgroundColor": "rgb(0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "15px 15px 15px 100px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "20px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report a Concern Click here to file a report of potential mi"
+      },
+      "title": {
+        "sel": "banner .buttons .title",
+        "count": 3,
+        "first": {
+          "rect": {
+            "w": 215,
+            "h": 26
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "padding": "0px 0px 0px 0px",
+          "font": "unityregular 22px/normal 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Report a Concern"
+      },
+      "logo": {
+        "sel": ".bottom-logo",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 275,
+            "h": 50
+          },
+          "backgroundLayers": [
+            "url(…)"
+          ],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(51, 51, 51)",
+          "padding": "0px 0px 0px 0px",
+          "font": "unityregular 16px/normal 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": ""
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/index.html",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "title",
+          "msg": "rect{h 26 → 52}"
+        }
+      ],
+      "raw": {
+        "sections": [],
+        "probes": {
+          "tile": {
+            "sel": "banner .buttons a",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 350,
+                "h": 100
+              },
+              "backgroundLayers": [
+                "url(…)"
+              ],
+              "backgroundColor": "rgb(0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "15px 15px 15px 100px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "20px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Denunciar una irregularidad Haga clic aquí para presentar un"
+          },
+          "title": {
+            "sel": "banner .buttons .title",
+            "count": 3,
+            "first": {
+              "rect": {
+                "w": 215,
+                "h": 52
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(255, 255, 255)",
+              "padding": "0px 0px 0px 0px",
+              "font": "unityregular 22px/normal 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Denunciar una irregularidad"
+          },
+          "logo": {
+            "sel": ".bottom-logo",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 275,
+                "h": 50
+              },
+              "backgroundLayers": [
+                "url(…)"
+              ],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(51, 51, 51)",
+              "padding": "0px 0px 0px 0px",
+              "font": "unityregular 16px/normal 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 1,
+    "varying": 1,
+    "probesVarying": [
+      "title"
+    ]
+  }
+}

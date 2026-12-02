@@ -1,0 +1,316 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-30T23:29:20.667Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index",
+  "url": "https://secure.ethicspoint.com/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-30T23:29:20.667Z",
+  "finalUrl": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+  "title": "NAVEX - Incident Reporting",
+  "description": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "File a New Report via EthicsPoint®"
+    },
+    {
+      "tag": "h1",
+      "text": "Follow-up on an Existing Report"
+    }
+  ],
+  "body": [
+    "Беларуская моваБългарскиМакедонскиМонголРусскийУкраїнськатоҷикӣҚазақ тіліՀայերենעבריתالعربيةبَاسَا سُوْندَافارسیکوردی中文 (简体)नेपालीमराठीहिंदीবাংলাਪੰਜਾਬੀ日本語Češtinaગુજરાતીଓଡ଼ିଆతెలుగుಕನ್ನಡ繁體中文മലയാളംසිංහලไทยພາສາລາວကညီလံာ်ခီၣ်ထံးဗမာစာဗမာစာ (Unicode)ქართულიአማርኛ한국어ខេមរភាសា‫اردوελληνικάAfrikaansAzərbaycancaBahasa MelayuBahasa Melayu BruneiCрпскиCatalàChichewaChiShonaCymraegDanskDeutschEestiEspañolFilipinoFrançais (Canada)Français (France)GaeilgeHausaHmoobHrvatskiIkirundiIndonesiaIsiNdebeleisiXhosaisiZuluItalianoKiswahiliKreyòl ayisyenLatviašuLietuviškaiLuxembourgishMagyarMalagasyMaltiMooréNederlandsNorskNorthern Sotho/SepediOʻzbekOshikwanyamaPolskiPortuguêsRomânăSesotho sa BorwaSetswanaSinugbuanong BinisayaSiSwatiSlovenčinaSlovenščinaSoomaaligaSrpskiSuomiSvenskaTürkçeTagalogTiếng ViệtVenḓa/TshivenḓaVlaamsXitsongaYorùbáКыргызчаEspañol (European Union)Português (European Union)English (UK)íslenskaதமிழ்Bosanskigjuha shqipe",
+    "NAVEX's goal is to ensure that you can communicate issues and concerns associated with unethical or illegal activities safely and honestly with an organization's management or the board of directors while maintaining your anonymity and confidentiality.",
+    "We strive to make reporting issues and concerns via EthicsPoint® as straightforward and uncomplicated as possible. The following web pages will guide you through the process while maintaining your confidentiality and anonymity at each step. Follow these steps to submit your report:",
+    "Enter the name of the organization for which you are submitting a report and select the correct option",
+    "Click on the Violation Category that best describes the issue you are reporting",
+    "Agree to the \"Terms and Conditions\" then complete the form",
+    "Before submitting your report, create a password to follow-up on your report.",
+    "After submitting your report, you'll be assigned a report key. Your password and report key allow you to follow-up on your report."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Privacy Statement",
+      "href": "http://www.navexglobal.com/privacy-statement"
+    },
+    {
+      "label": "Terms of Use",
+      "href": "http://www.navexglobal.com/terms-of-use"
+    },
+    {
+      "label": "Cookie Statement",
+      "href": "https://www.navex.com/cookie-statement/"
+    }
+  ],
+  "links": [
+    "https://secure.ethicspoint.com/domain/be/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/bg/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mk/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ru/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/uk/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/tg/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/kk/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/hy/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/he/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ar/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/su/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/fa/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ku/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/zhs/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ne/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/hi/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/bn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/pa/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ja/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/cs/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/gu/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/or/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/te/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/kn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/zh/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ml/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/si/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/th/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/lo/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mymr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/my/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mya/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ka/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/am/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ko/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/km/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ur/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/gr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/af/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/az/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ms/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/kxd/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ca/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ny/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/cy/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/da/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/de/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/et/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/es/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/fil/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/frca/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/fr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ga/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ha/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/hmn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/hr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/rn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/id/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/nr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/xh/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/zu/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/it/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ke/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ht/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/lv/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/lt/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/lb/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/hu/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mg/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mt/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/mos/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/nl/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/no/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/nso/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/uz/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/kua/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/pl/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/pt/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ro/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/st/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/tn/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ceb/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ss/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sk/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sl/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/so/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/srcs/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/fi/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sv/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/tr/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/tl/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/vi/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ve/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/nlbe/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ts/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/yo/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ky/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/eseu/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/pteu/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/enuk/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/is/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/ta/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/bs/default_reporter.asp",
+    "https://secure.ethicspoint.com/domain/sq/default_reporter.asp",
+    "http://www.navexglobal.com/",
+    "http://www.navexglobal.com/privacy-statement",
+    "http://www.navexglobal.com/terms-of-use",
+    "https://www.navex.com/cookie-statement/",
+    "https://privacy.truste.com/privacy-seal/validation?rid=90dc38ca-6e1d-4f98-bbd4-9931d1681c0a"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://secure.ethicspoint.com/domain/en/images/bu-globe.png",
+        "alt": "globe",
+        "w": 202,
+        "h": 22
+      },
+      {
+        "src": "https://secure.ethicspoint.com/domain/en/images/navex_rebrand_name_orange.svg",
+        "alt": "Ethics Point - Integrity at Work",
+        "w": 300,
+        "h": 66
+      },
+      {
+        "src": "https://secure.ethicspoint.com/domain/en/images/navex_rebrand_footer_white.svg",
+        "alt": "NAVEX",
+        "w": 300,
+        "h": 68
+      },
+      {
+        "src": "https://privacy-policy.truste.com/privacy-seal/seal?rid=90dc38ca-6e1d-4f98-bbd4-9931d1681c0a",
+        "alt": "TRUSTe",
+        "w": 142,
+        "h": 45
+      }
+    ],
+    "allImgCount": 4,
+    "cssBackgrounds": [
+      "https://secure.ethicspoint.com/domain/en/images/background.png"
+    ],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 2,
+    "mainTextLen": 2195,
+    "realImageCount": 4,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 900
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "POST",
+        "host": "secure.ethicspoint.com",
+        "path": "/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+        "query": [
+          "d"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://secure.ethicspoint.com/ocena-Seize-anot-abouths-Why-The-Bell-Treath-any",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "secure.ethicspoint.com",
+        "path": "/domain/rb_bf86045ali",
+        "query": [
+          "app",
+          "bp",
+          "crc",
+          "en",
+          "end",
+          "flavor",
+          "modifiedSince",
+          "type",
+          "vi"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 243,
+        "hits": 4,
+        "example": "https://secure.ethicspoint.com/domain/rb_bf86045ali",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [
+      {
+        "action": "https://secure.ethicspoint.com/domain/en/report_company.asp",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 1,
+        "fieldNames": [
+          "CompanyName"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://secure.ethicspoint.com/domain/en/login_reporter.asp",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 2,
+        "fieldNames": [
+          "username",
+          "password"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 0,
+    "triggers": [],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 2,
+      "thirdPartyEndpoints": 0,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/index.png",
+  "renderedHtml": "pages/index.html",
+  "slots": {
+    "type": "navex-portal",
+    "headings": [
+      "File a New Report via EthicsPoint®",
+      "Follow-up on an Existing Report"
+    ],
+    "body": 8,
+    "forms": 2
+  }
+}

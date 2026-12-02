@@ -1,0 +1,135 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 896 ms
+
+Content diff @ 360px (profile "generic", roots: #mainContent, header, footer)
+root "#mainContent"
+  source: 13 text nodes — 2 headings, 0 eyebrows, 0 CTAs, 11 body; 0 img
+  build: 13 text nodes — 2 headings, 0 eyebrows, 0 CTAs, 11 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 6 / build 7
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header" — source: absent (no <header> / [role="banner"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 108 text nodes — 0 headings, 0 eyebrows, 108 CTAs, 0 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 1; icons: source 0 / build 0
+root "footer" — source: absent (no <footer> / [role="contentinfo"] outside the main root(s)) — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 5 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 2 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 114 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 114
+  🟠 EXTRA [header]: build cta "Беларуская мова" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Български" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Македонски" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Монгол" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Русский" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Українська" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "тоҷикӣ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Қазақ тілі" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Հայերեն" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "עברית" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "العربية" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "بَاسَا سُوْندَا" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "فارسی" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "کوردی" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "中文 (简体)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "नेपाली" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "मराठी" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "हिंदी" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "বাংলা" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ਪੰਜਾਬੀ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "日本語" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Čeština" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ગુજરાતી" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ଓଡ଼ିଆ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "తెలుగు" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ಕನ್ನಡ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "繁體中文" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "മലയാളം" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "සිංහල" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ไทย" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ພາສາລາວ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ကညီလံာ်ခီၣ်ထံး" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ဗမာစာ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ဗမာစာ (Unicode)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ქართული" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "አማርኛ" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "한국어" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ខេមរភាសា" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "‫اردو" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ελληνικά" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Afrikaans" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Azərbaycanca" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahasa Melayu" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahasa Melayu Brunei" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cрпски" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Català" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Chichewa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ChiShona" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cymraeg" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dansk" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Deutsch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Eesti" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Filipino" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Français (Canada)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Français (France)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gaeilge" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hausa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hmoob" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hrvatski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ikirundi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Indonesia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "IsiNdebele" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "isiXhosa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "isiZulu" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Italiano" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kiswahili" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kreyòl ayisyen" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Latviašu" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lietuviškai" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Luxembourgish" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Magyar" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malagasy" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malti" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mooré" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nederlands" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Norsk" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Northern Sotho/Sepedi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Oʻzbek" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Oshikwanyama" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Polski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Português" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Română" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sesotho sa Borwa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Setswana" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sinugbuanong Binisaya" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "SiSwati" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Slovenčina" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Slovenščina" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Soomaaliga" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Srpski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Suomi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Svenska" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Türkçe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tagalog" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tiếng Việt" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Venḓa/Tshivenḓa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Vlaams" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Xitsonga" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Yorùbá" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Кыргызча" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Español (European Union)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Português (European Union)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "English (UK)" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "íslenska" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "தமிழ்" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bosanski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "gjuha shqipe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Privacy Statement" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Terms of Use" has no source source — Unexpected node with no source.
+  🟠 EXTRA [footer]: build cta "Cookie Statement" has no source source — Unexpected node with no source.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Language" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA [footer]: build body "| |" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [footer]: build body "© 2026 NAVEX Global Inc., All Rights Reserved." has no source source — Build copy with no source — invented/placeholder; confirm intended.

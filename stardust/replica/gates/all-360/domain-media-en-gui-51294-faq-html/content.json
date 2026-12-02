@@ -1,0 +1,1477 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T02:00:58.981Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "at": "2026-12-01T02:00:58.496Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1716,
+  "root": "main.contain",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > div#navBg > a.logo.contain",
+    "x": 10,
+    "y": 22,
+    "w": 111,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/en/link.asp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > h1#speak",
+    "x": 0,
+    "y": 77,
+    "w": 360,
+    "h": 28,
+    "level": 1,
+    "text": "speak up. your voice matters."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "main.contain > div.col-100.faq > h1",
+    "x": 43,
+    "y": 145,
+    "w": 274,
+    "h": 52,
+    "level": 1,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 222,
+    "w": 186,
+    "h": 48,
+    "level": 2,
+    "text": "what is ethicspoint?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 319,
+    "w": 186,
+    "h": 72,
+    "level": 2,
+    "text": "can i remain anonymous if i file a report?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 440,
+    "w": 186,
+    "h": 72,
+    "level": 2,
+    "text": "what happens when i report a concern?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 561,
+    "w": 186,
+    "h": 96,
+    "level": 2,
+    "text": "how long does the investigation process take?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 706,
+    "w": 186,
+    "h": 120,
+    "level": 2,
+    "text": "will i be informed about the outcome of an investigation?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 875,
+    "w": 186,
+    "h": 144,
+    "level": 2,
+    "text": "what protections are in place against retaliation for reporting a concern?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 1068,
+    "w": 186,
+    "h": 120,
+    "level": 2,
+    "text": "what if i lose my report key or forget the password i created?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 1237,
+    "w": 186,
+    "h": 24,
+    "level": 2,
+    "text": "privacy notices"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 67,
+    "y": 1310,
+    "w": 186,
+    "h": 48,
+    "level": 2,
+    "text": "what is codegpt?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.fill > p#epAttention",
+    "x": 18,
+    "y": 1543,
+    "w": 324,
+    "h": 105,
+    "text": "This site is maintained by an independent third party for the purpose of gatheri"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 0,
+    "y": 1668,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.privacypolicy > a",
+    "x": 0,
+    "y": 1682,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.acceptableuse > a",
+    "x": 130,
+    "y": 1682,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.cookie > a",
+    "x": 285,
+    "y": 1682,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 2,
+    "textNodes": 21,
+    "controls": 5,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "tbody > tr > td > div.line1",
+     "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+     "cutMin": 63,
+     "cutMax": 63
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "td > div.line2 > span.cookie > a",
+     "text": "cookie statement",
+     "cutMin": 41,
+     "cutMax": 41
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--e13aac51--aemcoder.aem.live/domain/media/en/gui/51294/faq",
+  "at": "2026-12-01T02:00:58.768Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1716,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header.fill > div#nav-bg > a.logo.contain",
+    "x": 10,
+    "y": 22,
+    "w": 111,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/en/link.asp"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#nav-bg > nav.contain > button.hamburger",
+    "x": 305,
+    "y": 5,
+    "w": 55,
+    "h": 49,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#nav-bg > nav.contain > button.hamburger",
+    "x": 305,
+    "y": 5,
+    "w": 55,
+    "h": 49,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.site-header.fill > h1#speak-up-your-voice-matters",
+    "x": 0,
+    "y": 77,
+    "w": 360,
+    "h": 28,
+    "level": 1,
+    "text": "speak up. your voice matters."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div > h2#frequently-asked-questions",
+    "x": 43,
+    "y": 145,
+    "w": 274,
+    "h": 52,
+    "level": 2,
+    "text": "frequently asked questions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#what-is-ethicspoint",
+    "x": 67,
+    "y": 222,
+    "w": 186,
+    "h": 48,
+    "level": 2,
+    "text": "what is ethicspoint?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#can-i-remain-anonymous-if-i-file-a-report",
+    "x": 67,
+    "y": 319,
+    "w": 186,
+    "h": 72,
+    "level": 2,
+    "text": "can i remain anonymous if i file a report?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#what-happens-when-i-report-a-concern",
+    "x": 67,
+    "y": 440,
+    "w": 186,
+    "h": 72,
+    "level": 2,
+    "text": "what happens when i report a concern?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#how-long-does-the-investigation-process-take",
+    "x": 67,
+    "y": 561,
+    "w": 186,
+    "h": 96,
+    "level": 2,
+    "text": "how long does the investigation process take?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#will-i-be-informed-about-the-outcome-of-an-investigation",
+    "x": 67,
+    "y": 706,
+    "w": 186,
+    "h": 120,
+    "level": 2,
+    "text": "will i be informed about the outcome of an investigation?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#what-protections-are-in-place-against-retaliation-for-reporting-a-concern",
+    "x": 67,
+    "y": 875,
+    "w": 186,
+    "h": 144,
+    "level": 2,
+    "text": "what protections are in place against retaliation for reporting a concern?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#what-if-i-lose-my-report-key-or-forget-the-password-i-created",
+    "x": 67,
+    "y": 1068,
+    "w": 186,
+    "h": 120,
+    "level": 2,
+    "text": "what if i lose my report key or forget the password i created?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#privacy-notices",
+    "x": 67,
+    "y": 1237,
+    "w": 186,
+    "h": 24,
+    "level": 2,
+    "text": "privacy notices"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#what-is-codegpt",
+    "x": 67,
+    "y": 1310,
+    "w": 186,
+    "h": 48,
+    "level": 2,
+    "text": "what is codegpt?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bottom-logo-mark > picture > img",
+    "x": 105,
+    "y": 1453,
+    "w": 150,
+    "h": 50,
+    "text": "the coca-cola company",
+    "file": "media_162a9921f63c36735e8878faeed38a0402"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer.fill > p#ep-attention",
+    "x": 18,
+    "y": 1543,
+    "w": 324,
+    "h": 105,
+    "text": "This site is maintained by an independent third party for the purpose of gatheri"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 0,
+    "y": 1668,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 0,
+    "y": 1682,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 130,
+    "y": 1682,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 285,
+    "y": 1682,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 2,
+    "textNodes": 21,
+    "controls": 6,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "tbody > tr > td > div.line1",
+     "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+     "cutMin": 63,
+     "cutMax": 63
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "td > div.line2 > span > a",
+     "text": "cookie statement",
+     "cutMin": 41,
+     "cutMax": 41
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 63,
+     "path": "tbody > tr > td > div.line1",
+     "text": "copyright © 2000-2026 navex global, inc. all rights reserved",
+     "clipper": null,
+     "rect": {
+      "l": 10,
+      "t": 1668,
+      "r": 423,
+      "b": 1682,
+      "w": 413,
+      "h": 14
+     },
+     "clip": null,
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 41,
+     "path": "td > div.line2 > span > a",
+     "text": "cookie statement",
+     "clipper": null,
+     "rect": {
+      "l": 285,
+      "t": 1682,
+      "r": 401,
+      "b": 1696,
+      "w": 117,
+      "h": 14
+     },
+     "clip": null,
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "frequently asked questions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what is ethicspoint?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "can i remain anonymous if i file a report?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "what happens when i report a concern?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "how long does the investigation process take?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "will i be informed about the outcome of an investigation?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "what protections are in place against retaliation for reporting a concern?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "what if i lose my report key or forget the password i created?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "privacy notices",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "what is codegpt?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 59,
+    "y": 77,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 43,
+    "y": 145,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 43,
+    "y": 166,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 67,
+    "y": 222,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 246,
+    "w": 139,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 319,
+    "w": 139,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 343,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 367,
+    "w": 143,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 440,
+    "w": 162,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 464,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 488,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 561,
+    "w": 167,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 585,
+    "w": 37,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 609,
+    "w": 145,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 633,
+    "w": 155,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 706,
+    "w": 91,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 730,
+    "w": 173,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 754,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 778,
+    "w": 27,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 802,
+    "w": 157,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 875,
+    "w": 60,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 899,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 923,
+    "w": 176,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 947,
+    "w": 153,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 971,
+    "w": 124,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 995,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1068,
+    "w": 186,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1092,
+    "w": 153,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1116,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1140,
+    "w": 123,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1164,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1237,
+    "w": 172,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1310,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1334,
+    "w": 115,
+    "h": 24
+   },
+   {
+    "x": 33,
+    "y": 1553,
+    "w": 79,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 1553,
+    "w": 215,
+    "h": 17
+   },
+   {
+    "x": 19,
+    "y": 1570,
+    "w": 322,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 1587,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 18,
+    "y": 1604,
+    "w": 323,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1621,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 10,
+    "y": 1668,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 0,
+    "y": 1682,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 119,
+    "y": 1682,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 130,
+    "y": 1682,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 273,
+    "y": 1682,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 285,
+    "y": 1682,
+    "w": 117,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 59,
+    "y": 77,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 43,
+    "y": 145,
+    "w": 176,
+    "h": 21
+   },
+   {
+    "x": 43,
+    "y": 166,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 67,
+    "y": 222,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 246,
+    "w": 139,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 319,
+    "w": 139,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 343,
+    "w": 163,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 367,
+    "w": 143,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 440,
+    "w": 162,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 464,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 488,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 561,
+    "w": 167,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 585,
+    "w": 37,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 609,
+    "w": 145,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 633,
+    "w": 155,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 706,
+    "w": 91,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 730,
+    "w": 173,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 754,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 778,
+    "w": 27,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 802,
+    "w": 157,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 875,
+    "w": 60,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 899,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 923,
+    "w": 176,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 947,
+    "w": 153,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 971,
+    "w": 124,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 995,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1068,
+    "w": 186,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1092,
+    "w": 153,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1116,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1140,
+    "w": 123,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1164,
+    "w": 97,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1237,
+    "w": 172,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1310,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 67,
+    "y": 1334,
+    "w": 115,
+    "h": 24
+   },
+   {
+    "x": 33,
+    "y": 1553,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 112,
+    "y": 1553,
+    "w": 215,
+    "h": 17
+   },
+   {
+    "x": 19,
+    "y": 1570,
+    "w": 322,
+    "h": 17
+   },
+   {
+    "x": 50,
+    "y": 1587,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 18,
+    "y": 1604,
+    "w": 323,
+    "h": 17
+   },
+   {
+    "x": 83,
+    "y": 1621,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 10,
+    "y": 1668,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 0,
+    "y": 1682,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 119,
+    "y": 1682,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 130,
+    "y": 1682,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 273,
+    "y": 1682,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 285,
+    "y": 1682,
+    "w": 117,
+    "h": 14
+   }
+  ]
+ }
+}

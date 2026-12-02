@@ -1,0 +1,104 @@
+/*
+ * compliance-tiles — the compliance tools page's tool cards. Values lifted from the source
+ * ciCLIENT.css (.containReport, section.flex, .col-33.tile).
+ */
+.compliance-tiles {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.compliance-tiles .tiles-row {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.compliance-tiles .tile {
+  width: 100%;
+  min-height: 190px;
+  margin: 0 auto 10px;
+  padding: 10px 25px;
+  color: var(--cc-black);
+  font: normal 600 20px var(--cc-font);
+  background-color: var(--cc-white);
+  border: 3px solid var(--cc-red);
+  border-radius: var(--cc-radius);
+}
+
+.compliance-tiles .tile:lang(ru) {
+  min-height: 200px;
+}
+
+.compliance-tiles .tile .tile-text,
+.compliance-tiles .tile :is(h1, h2, h3, h4, h5, h6, p) {
+  display: contents;
+  color: inherit;
+  font: inherit;
+}
+
+.compliance-tiles .tile a {
+  color: var(--cc-black);
+  text-decoration: none;
+}
+
+.compliance-tiles .tile-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto -10px;
+}
+
+.compliance-tiles .tile-icon picture,
+.compliance-tiles .tile-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* the title: the bold run of the tile link */
+.compliance-tiles .tile a :is(strong, b) {
+  display: block;
+  width: 100%;
+  font-size: 22px;
+  font-weight: inherit;
+  text-align: center;
+}
+
+.compliance-tiles .roll-text {
+  display: none;
+  width: 100%;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+/* hover: the roll-over text replaces the title (source :hover display swap, every width) */
+.compliance-tiles .tile a:hover :is(strong, b) {
+  display: none;
+}
+
+.compliance-tiles .tile a:hover .roll-text {
+  display: block;
+}
+
+@media (width >= 1025px) {
+  .compliance-tiles {
+    display: block;
+    max-width: 1400px;
+    padding: 30px 0 70px;
+  }
+
+  .compliance-tiles .tiles-row {
+    flex-direction: row;
+  }
+
+  .compliance-tiles .tile {
+    width: 32%;
+    margin: 0 auto;
+  }
+}

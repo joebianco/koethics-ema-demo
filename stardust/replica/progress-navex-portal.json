@@ -1,0 +1,33 @@
+{
+  "pageType": "navex-portal",
+  "slug": "index",
+  "liveUrl": "https://secure.ethicspoint.com/",
+  "liveFinalUrl": "https://secure.ethicspoint.com/domain/en/default_reporter.asp",
+  "referenceUrl": "reference-url.mjs: the inventory URL https://secure.ethicspoint.com/ (finalUrl accepted via the redirect the page record followed); gate run against the inventory URL",
+  "prototype": "stardust/prototypes/index-proposed.html",
+  "css": ["stardust/prototypes/index.css"],
+  "mainSelector": "#mainContent",
+  "chromeRegions": "GATE_CHROME_REGION=header=#topNav|.portal-topnav;brandbar=#mainNavBar|.portal-brandbar;footer=#footer|footer.portal-footer (live has no header/footer landmarks)",
+  "widths": {
+    "1440": { "rounds": 3, "countedRounds": 1, "pixelAligned": 0.05, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": 0, "verdict": "PASS (iter3 --full confirmation)" },
+    "360": { "rounds": 3, "countedRounds": 2, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": 0, "verdict": "PASS (iter3 --full confirmation)" }
+  },
+  "capProbe": "PASS at 2560 — wrapper cap 806=806, module 1 412=412, module 2 full-bleed both",
+  "chromeParity": "quiet at 1440 and 360 (header #topNav, brandbar #mainNavBar, footer #footer)",
+  "motion": {
+    "observed": ["hover .submit-button: color (source :hover gradient/colour)"],
+    "implemented": [".submit-button:hover / :active (source rules)", "language dropdown li:hover display (source CSS, display not in the probe's property set — kept as the page's only language navigation)", "footer link hover underline (source rule)"],
+    "dead": ["header scroll-morph (none on live)", "lang li hover: no measured colour/transform diff", "footer link hover: no measured colour diff"],
+    "compare": "motion-compare: 1 parity, 0 missing, 0 extra"
+  },
+  "dynamicFeatures": {
+    "row1": "form#companyform native, POST https://secure.ethicspoint.com/domain/en/report_company.asp, fields CompanyName, submit, hidden command=submit",
+    "row2": "form#LoginForm native, POST https://secure.ethicspoint.com/domain/en/login_reporter.asp, hidden RedirectToDefaultReporter/TimeZoneOffset/BrowserConfiguredLanguage/Language/PageType, username, password, submit3; TimeZoneOffset + BrowserConfiguredLanguage set by inline script as source; source onsubmit clearSession() (login.js, session-cookie cleanup on the source host) not reproduced",
+    "row3": "TRUSTe seal image + validation link, same URLs (https:)"
+  },
+  "residuals": [
+    "360: source is a fixed 850px column (no viewport meta) and overflows the document by 490px; the HARD overflow assert forbids that on the build, so below 850px the page sits in .portal-scroller (overflow-x:auto, scrollbar hidden). Pixels identical (0.00%), content reachable by horizontal scroll inside the wrapper; source-spec compare @360 reports the right-hand form's 6 nodes as missing (outside the wrapper's visible box) — coordinator decision / register candidate"
+  ],
+  "passed": true,
+  "notes": "Layout re-authored with divs (flex row 412+392, 2px gaps, inner form grids as display:table) instead of the source layout tables; the source's empty <p> spacers are padding/margins. The source page is limited-quirks (XHTML transitional): the TRUSTe img is display:block to match the image-only line height. Fonts: Helvetica/Arial/'Helvetica Neue' system stacks only — no Unity faces, no licensing alert for this page. impeccable hook: added ignore-value design-system-font 'Helvetica Neue' (source .form-container font)."
+}

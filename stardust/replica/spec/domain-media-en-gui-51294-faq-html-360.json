@@ -1,0 +1,169 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-01T00:05:49.494Z",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 1716,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "UnityBold, sans-serif",
+    "n": 10
+   },
+   {
+    "stack": "UnityRegular, sans-serif",
+    "n": 9
+   }
+  ],
+  "loadedFaces": [
+   "UnityRegular normal normal",
+   "UnityBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "20/normal 400 UnityBold",
+    "fontSize": 20,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityBold",
+    "textTransform": "none",
+    "n": 9,
+    "roles": {
+     "h2": 9
+    },
+    "sample": "What is EthicsPoint?"
+   },
+   {
+    "key": "12/normal 400 UnityRegular",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "div": 1,
+     "span": 3,
+     "link": 3
+    },
+    "sample": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "key": "18/normal 700 UnityBold",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "700",
+    "fontFamily": "UnityBold",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Frequently Asked Questions"
+   },
+   {
+    "key": "15/normal 600 UnityRegular",
+    "fontSize": 15,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Speak Up. Your Voice Matters."
+   },
+   {
+    "key": "14/normal 400 UnityRegular",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Attention: This site is maintained by an independent third party for the purpos…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 10
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 9
+   }
+  ],
+  "container": {
+   "left": 43,
+   "right": 43,
+   "content": 274,
+   "leftCommon": {
+    "x": 67,
+    "n": 9
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":105,"background":"rgb(0, 0, 0)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.fill","firstText":"Speak Up. Your Voice Matters."},
+  {"i":1,"region":"main","y":145,"h":52,"background":"none","paddingTop":0,"paddingBottom":10,"selectorHint":"h1","firstText":"Frequently Asked Questions"},
+  {"i":2,"region":"main","y":197,"h":97,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"What is EthicsPoint?"},
+  {"i":3,"region":"main","y":294,"h":121,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"Can I remain anonymous if I file a report?"},
+  {"i":4,"region":"main","y":415,"h":121,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"What happens when I report a concern?"},
+  {"i":5,"region":"main","y":536,"h":145,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"How long does the investigation process take?"},
+  {"i":6,"region":"main","y":681,"h":169,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"Will I be informed about the outcome of an investigation?"},
+  {"i":7,"region":"main","y":850,"h":193,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"What protections are in place against retaliation for repor…"},
+  {"i":8,"region":"main","y":1043,"h":169,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"What if I lose my Report Key or forget the Password I creat…"},
+  {"i":9,"region":"main","y":1212,"h":73,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"Privacy Notices"},
+  {"i":10,"region":"main","y":1285,"h":98,"background":"none","paddingTop":24,"paddingBottom":24,"selectorHint":"div","firstText":"What is CodeGPT?"},
+  {"i":11,"region":"footer","y":1523,"h":193,"background":"rgb(0, 0, 0)","paddingTop":20,"paddingBottom":20,"selectorHint":"footer.fill","firstText":"Attention: This site is maintained by an independent third …"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"a","role":"link","text":"The Coca-Cola Company","x":10,"y":22,"w":111,"h":60,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/logo-white.svg","href":"/domain/en/link.asp?link=http://www.thecoca-colacompany.com/"},
+  {"section":0,"region":"header","kind":"text","tag":"h1","role":"h1","text":"Speak Up. Your Voice Matters.","x":0,"y":77,"w":360,"h":28,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Frequently Asked Questions","x":43,"y":145,"w":274,"h":52,"fontFamily":"UnityBold","fontSize":18,"lineHeight":"normal","fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What is EthicsPoint?","x":67,"y":222,"w":186,"h":48,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Can I remain anonymous if I file a report?","x":67,"y":319,"w":186,"h":72,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What happens when I report a concern?","x":67,"y":440,"w":186,"h":72,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":5,"region":"main","kind":"text","tag":"h2","role":"h2","text":"How long does the investigation process take?","x":67,"y":561,"w":186,"h":96,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":6,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Will I be informed about the outcome of an investigation?","x":67,"y":706,"w":186,"h":120,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":7,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What protections are in place against retaliation for reporting a concern?","x":67,"y":875,"w":186,"h":144,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":6},
+  {"section":8,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What if I lose my Report Key or forget the Password I created?","x":67,"y":1068,"w":186,"h":120,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":5},
+  {"section":9,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Privacy Notices","x":67,"y":1237,"w":186,"h":24,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":10,"region":"main","kind":"text","tag":"h2","role":"h2","text":"What is CodeGPT?","x":67,"y":1310,"w":186,"h":48,"fontFamily":"UnityBold","fontSize":20,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":11,"region":"footer","kind":"text","tag":"p","role":null,"text":"Attention: This site is maintained by an independent third party for the purpos…","x":18,"y":1543,"w":324,"h":105,"fontFamily":"UnityRegular","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":5},
+  {"section":11,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved.","x":0,"y":1668,"w":423,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Privacy Statement |","x":0,"y":1682,"w":130,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Statement","x":0,"y":1682,"w":119,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.navexglobal.com/privacy-statement"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Acceptable Use Policy |","x":130,"y":1682,"w":155,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Acceptable Use Policy","x":130,"y":1682,"w":143,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/domain/en/acceptableuse.asp"},
+  {"section":11,"region":"footer","kind":"text","tag":"span","role":null,"text":"Cookie Statement |","x":285,"y":1682,"w":128,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":11,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Statement","x":285,"y":1682,"w":117,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.navex.com/cookie-statement/"}
+ ]
+}

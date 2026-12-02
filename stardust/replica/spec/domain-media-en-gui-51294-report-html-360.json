@@ -1,0 +1,157 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-01T00:07:47.013Z",
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 1258,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "UnityRegular, sans-serif",
+    "n": 13
+   },
+   {
+    "stack": "UnityBold, sans-serif",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "UnityRegular normal normal",
+   "UnityBold normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "12/normal 400 UnityRegular",
+    "fontSize": 12,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "div": 1,
+     "span": 3,
+     "link": 3
+    },
+    "sample": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "key": "16/normal 400 UnityRegular",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "Report confidentially and anonymously online, without fear of retaliation."
+   },
+   {
+    "key": "24/normal 400 UnityBold",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityBold",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h2": 2
+    },
+    "sample": "Report a Concern Online"
+   },
+   {
+    "key": "15/normal 600 UnityRegular",
+    "fontSize": 15,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Speak Up. Your Voice Matters."
+   },
+   {
+    "key": "14/normal 400 UnityRegular",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "UnityRegular",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Attention: This site is maintained by an independent third party for the purpos…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 11
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 4
+   }
+  ],
+  "container": {
+   "left": 5,
+   "right": 35,
+   "content": 320,
+   "leftCommon": {
+    "x": 35,
+    "n": 3
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":105,"background":"rgb(0, 0, 0)","paddingTop":0,"paddingBottom":0,"selectorHint":"header.fill","firstText":"Speak Up. Your Voice Matters."},
+  {"i":1,"region":"main","y":115,"h":625,"background":"none","paddingTop":20,"paddingBottom":20,"selectorHint":"section.flex","firstText":"Report a Concern Online"},
+  {"i":2,"region":"footer","y":1065,"h":193,"background":"rgb(0, 0, 0)","paddingTop":20,"paddingBottom":20,"selectorHint":"footer.fill","firstText":"Attention: This site is maintained by an independent third …"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"a","role":"link","text":"The Coca-Cola Company","x":10,"y":22,"w":111,"h":60,"bg":true,"fit":"contain","src":"https://secure.ethicspoint.com/domain/media/en/gui/51294/logo-white.svg","href":"/domain/en/link.asp?link=http://www.thecoca-colacompany.com/"},
+  {"section":0,"region":"header","kind":"text","tag":"h1","role":"h1","text":"Speak Up. Your Voice Matters.","x":0,"y":77,"w":360,"h":28,"fontFamily":"UnityRegular","fontSize":15,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Report a Concern Online","x":5,"y":145,"w":319,"h":96,"fontFamily":"UnityBold","fontSize":24,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Report confidentially and anonymously online, without fear of retaliation.","x":35,"y":257,"w":290,"h":57,"fontFamily":"UnityRegular","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Report Online","x":40,"y":349,"w":280,"h":39,"fontFamily":"UnityRegular","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://cocacola.intake.app.navexone.com/where"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Report a Concern by Phone","x":5,"y":428,"w":319,"h":96,"fontFamily":"UnityBold","fontSize":24,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Report confidentially and anonymously by phone, without fear of retaliation.","x":35,"y":540,"w":290,"h":57,"fontFamily":"UnityRegular","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Report by Phone","x":35,"y":632,"w":290,"h":58,"fontFamily":"UnityRegular","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2,"href":"phone.html"},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"Attention: This site is maintained by an independent third party for the purpos…","x":18,"y":1085,"w":324,"h":105,"fontFamily":"UnityRegular","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":5},
+  {"section":2,"region":"footer","kind":"text","tag":"div","role":null,"text":"Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved.","x":0,"y":1210,"w":423,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"span","role":null,"text":"Privacy Statement |","x":0,"y":1224,"w":130,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy Statement","x":0,"y":1224,"w":119,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"http://www.navexglobal.com/privacy-statement"},
+  {"section":2,"region":"footer","kind":"text","tag":"span","role":null,"text":"Acceptable Use Policy |","x":130,"y":1224,"w":155,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Acceptable Use Policy","x":130,"y":1224,"w":143,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/domain/en/acceptableuse.asp"},
+  {"section":2,"region":"footer","kind":"text","tag":"span","role":null,"text":"Cookie Statement |","x":285,"y":1224,"w":128,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Statement","x":285,"y":1224,"w":117,"h":14,"fontFamily":"UnityRegular","fontSize":12,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.navex.com/cookie-statement/"}
+ ]
+}

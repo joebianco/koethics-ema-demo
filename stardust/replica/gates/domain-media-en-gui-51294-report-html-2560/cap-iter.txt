@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html
+  shell     1400px  max-width body > main.containReport  (tier 0, holds 100% of the text)
+  modules  2 sections: capped 644 ×2 · full-bleed ×0
+  contentMaxWidth 1400px (shell) · shellMaxWidth 1400px · root body > main.containReport
+build  http://localhost:8791/domain-media-en-gui-51294-report-html-proposed.html
+  shell     1400px  max-width body.report > main.containReport  (tier 0, holds 100% of the text)
+  modules  2 sections: capped 644 ×2 · full-bleed ×0
+  contentMaxWidth 1400px (shell) · shellMaxWidth 1400px · root body.report > main.containReport
+rows
+  ✓ wrapper cap: live 1400px = build 1400px (±20)
+  ✓ module 1/2: 644px = 644px
+  ✓ module 2/2: 644px = 644px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/domain-media-en-gui-51294-report-html-2560/cap-iter.json)

@@ -1,0 +1,688 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-01T00:16:29.006Z",
+  "tol": 4,
+  "n": 9,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html",
+  "at": "2026-12-01T00:16:16.830Z",
+  "docH": 1716
+ },
+ "eds": {
+  "url": "http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html",
+  "at": "2026-12-01T00:16:28.844Z",
+  "docH": 1716
+ },
+ "results": [
+  {
+   "sel": "div.faq > div=.faq > .faq-item",
+   "family": "faq-rows",
+   "required": true,
+   "originMatches": 9,
+   "edsMatches": 9,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what is ethicspoint?",
+       "role": "heading",
+       "text": "what is ethicspoint?",
+       "edsText": "what is ethicspoint?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 48,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 197,
+       "w": 274,
+       "h": 97
+      },
+      "eds": {
+       "x": 43,
+       "y": 197,
+       "w": 274,
+       "h": 97
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:can i remain anonymous if i file a repor",
+       "role": "heading",
+       "text": "can i remain anonymous if i file a report?",
+       "edsText": "can i remain anonymous if i file a report?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 72,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 294,
+       "w": 274,
+       "h": 121
+      },
+      "eds": {
+       "x": 43,
+       "y": 294,
+       "w": 274,
+       "h": 121
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what happens when i report a concern?",
+       "role": "heading",
+       "text": "what happens when i report a concern?",
+       "edsText": "what happens when i report a concern?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 72
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 72,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 415,
+       "w": 274,
+       "h": 121
+      },
+      "eds": {
+       "x": 43,
+       "y": 415,
+       "w": 274,
+       "h": 121
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:how long does the investigation process ",
+       "role": "heading",
+       "text": "how long does the investigation process take?",
+       "edsText": "how long does the investigation process take?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 96
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 96,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 536,
+       "w": 274,
+       "h": 145
+      },
+      "eds": {
+       "x": 43,
+       "y": 536,
+       "w": 274,
+       "h": 145
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:will i be informed about the outcome of ",
+       "role": "heading",
+       "text": "will i be informed about the outcome of an investigation?",
+       "edsText": "will i be informed about the outcome of an investigation?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 120,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 681,
+       "w": 274,
+       "h": 169
+      },
+      "eds": {
+       "x": 43,
+       "y": 681,
+       "w": 274,
+       "h": 169
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what protections are in place against re",
+       "role": "heading",
+       "text": "what protections are in place against retaliation for report",
+       "edsText": "what protections are in place against retaliation for report",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 144
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 144,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 850,
+       "w": 274,
+       "h": 193
+      },
+      "eds": {
+       "x": 43,
+       "y": 850,
+       "w": 274,
+       "h": 193
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 6,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what if i lose my report key or forget t",
+       "role": "heading",
+       "text": "what if i lose my report key or forget the password i create",
+       "edsText": "what if i lose my report key or forget the password i create",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 120
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 120,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 1043,
+       "w": 274,
+       "h": 169
+      },
+      "eds": {
+       "x": 43,
+       "y": 1043,
+       "w": 274,
+       "h": 169
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 7,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:privacy notices",
+       "role": "heading",
+       "text": "privacy notices",
+       "edsText": "privacy notices",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 24
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 24,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 1212,
+       "w": 274,
+       "h": 73
+      },
+      "eds": {
+       "x": 43,
+       "y": 1212,
+       "w": 274,
+       "h": 73
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 8,
+     "origin": {
+      "path": "main.contain > div.col-100.faq > div"
+     },
+     "eds": {
+      "path": "main.contain > div.col-100.faq > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "heading:what is codegpt?",
+       "role": "heading",
+       "text": "what is codegpt?",
+       "edsText": "what is codegpt?",
+       "byPosition": false,
+       "origin": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 48
+       },
+       "eds": {
+        "x": 24,
+        "y": 25,
+        "w": 186,
+        "h": 48,
+        "sel": "h2.expand-button.expand-button-closed",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/0/400",
+        "eds": "20/0/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 43,
+       "y": 1285,
+       "w": 274,
+       "h": 98
+      },
+      "eds": {
+       "x": 43,
+       "y": 1285,
+       "w": 274,
+       "h": 98
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 9,
+  "within": 9,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

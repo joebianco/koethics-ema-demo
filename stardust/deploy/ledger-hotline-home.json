@@ -1,0 +1,20 @@
+{
+  "/domain/media/en/gui/51294/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-01T01:08:27.132Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/domain/media/es/gui/51294/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-01T01:37:13.457Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

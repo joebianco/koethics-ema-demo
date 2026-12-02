@@ -1,0 +1,95 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 596 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/domain-media-en-gui-51294-report-html-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 237,
+  "images": [
+   {
+    "src": "nglogo.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Report a Concern Online",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Report a Concern by Phone",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "flex",
+    "width": 1400,
+    "left": 20
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1000,
+  "textLen": 237,
+  "images": [
+   {
+    "src": "nglogo-f70db50b.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Report a Concern Online",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Report a Concern by Phone",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "flex",
+    "width": 1400,
+    "left": 20
+   }
+  ]
+ }
+}

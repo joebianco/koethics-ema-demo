@@ -1,0 +1,33 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 406 ms
+
+Content diff @ 1440px (profile "generic", roots: banner, main.banner, header, footer)
+⚠ root "banner": source has it, build fell back to <main> — both sides measured at <body> (aligned; source has no <main>)
+root "banner" — source: "banner" absent, fell back to <body>
+  source: 46 text nodes — 2 headings, 0 eyebrows, 36 CTAs, 8 body; 1 img
+  build: 46 text nodes — 2 headings, 0 eyebrows, 36 CTAs, 8 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 2 / build 4; icons: source 0 / build 0
+root "main.banner" — source: absent ("main.banner") — measured as empty
+  source: 0 text nodes — 0 headings, 0 eyebrows, 0 CTAs, 0 body; 0 img
+  build: 3 text nodes — 0 headings, 0 eyebrows, 3 CTAs, 0 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  build: 33 text nodes — 2 headings, 0 eyebrows, 29 CTAs, 2 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 2 / build 3; icons: source 0 / build 0
+root "footer"
+  source: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  build: 10 text nodes — 0 headings, 0 eyebrows, 4 CTAs, 6 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+
+Findings: 6 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 6
+  🟠 EXTRA [main.banner]: build cta "Report a Concern Click here to file a report of " has no source source — Unexpected node with no source.
+  🟠 EXTRA [main.banner]: build cta "Follow Up Click here to check the status of a pr" has no source source — Unexpected node with no source.
+  🟠 EXTRA [main.banner]: build cta "Compliance Tools (Employees Only) Click here for" has no source source — Unexpected node with no source.
+  🟡 EXTRA ARIA-LABEL [banner]: build <a> aria-label="The Coca-Cola Company" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [banner]: build <div> aria-label="The Coca-Cola Company" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <a> aria-label="The Coca-Cola Company" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

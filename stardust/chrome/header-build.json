@@ -1,0 +1,820 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:8791/domain-media-en-gui-51294-index-html-proposed.html",
+ "at": "2026-11-30T23:56:17.837Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "The Coca-Cola Company",
+     "key": "the cocacola company",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navBg>a",
+     "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=http://www.thecoca-colacompany.com/",
+     "expanded": null,
+     "rect": [
+      10,
+      22,
+      114,
+      60
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#navBg>nav>button",
+     "expanded": "false",
+     "rect": [
+      335,
+      5,
+      55,
+      49
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Home",
+          "href": "http://localhost:8791/index.html"
+         },
+         {
+          "text": "Code of Business Conduct",
+          "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct"
+         },
+         {
+          "text": "Privacy Policy",
+          "href": "https://secure.ethicspoint.com/domain/media/en/gui/51294/privacy.pdf"
+         },
+         {
+          "text": "FAQs",
+          "href": "http://localhost:8791/faq.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         124,
+         60,
+         266,
+         274
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Home",
+          "href": "http://localhost:8791/index.html"
+         },
+         {
+          "text": "Code of Business Conduct",
+          "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct"
+         },
+         {
+          "text": "Privacy Policy",
+          "href": "https://secure.ethicspoint.com/domain/media/en/gui/51294/privacy.pdf"
+         },
+         {
+          "text": "FAQs",
+          "href": "http://localhost:8791/faq.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         124,
+         60,
+         266,
+         274
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-002-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "",
+       "key": "",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#epLangButton",
+       "expanded": "false",
+       "rect": [
+        137,
+        288,
+        14,
+        46
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "English",
+            "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "العربية",
+            "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "বাংলা",
+            "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Deutsch",
+            "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Español",
+            "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Français (France)",
+            "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "हिंदी",
+            "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Indonesia",
+            "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "日本語",
+            "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ខេមរភាសា",
+            "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "한국어",
+            "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Bahasa Melayu",
+            "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ဗမာစာ",
+            "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "नेपाली",
+            "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Polski",
+            "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Português",
+            "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Русский",
+            "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "සිංහල",
+            "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ไทย",
+            "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Türkçe",
+            "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "اردو",
+            "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Tiếng Việt",
+            "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "中文 (简体)",
+            "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294"
+           }
+          ],
+          "headings": [
+           "Choose your preferred language"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "close language selection"
+          ],
+          "options": 0,
+          "rect": [
+           20,
+           134,
+           351,
+           551
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "390-003-toggle-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "English",
+            "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "العربية",
+            "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "বাংলা",
+            "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Deutsch",
+            "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Español",
+            "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Français (France)",
+            "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "हिंदी",
+            "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Indonesia",
+            "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "日本語",
+            "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ខេមរភាសា",
+            "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "한국어",
+            "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Bahasa Melayu",
+            "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ဗမာစာ",
+            "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "नेपाली",
+            "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Polski",
+            "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Português",
+            "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Русский",
+            "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "සිංහල",
+            "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "ไทย",
+            "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Türkçe",
+            "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "اردو",
+            "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "Tiếng Việt",
+            "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294"
+           },
+           {
+            "text": "中文 (简体)",
+            "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294"
+           }
+          ],
+          "headings": [
+           "Choose your preferred language"
+          ],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "close language selection"
+          ],
+          "options": 0,
+          "rect": [
+           20,
+           134,
+           351,
+           551
+          ]
+         },
+         "expanded": "true",
+         "focus": "panel",
+         "scrollLock": false,
+         "motion": [],
+         "shot": "390-004-toggle-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "close language selection",
+         "key": "close language selection",
+         "role": "toggle",
+         "kind": "locale",
+         "sel": "#epLangDrop>button",
+         "expanded": null,
+         "rect": [
+          30,
+          134,
+          20,
+          34
+         ],
+         "actions": {
+          "click": {
+           "opened": false,
+           "hides": 25
+          },
+          "key": {
+           "opened": false,
+           "hides": 25
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [],
+   "states": 4,
+   "truncated": null,
+   "loads": 1,
+   "requests": 13,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "The Coca-Cola Company",
+     "key": "the cocacola company",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navBg>a",
+     "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=http://www.thecoca-colacompany.com/",
+     "expanded": null,
+     "rect": [
+      10,
+      10,
+      150,
+      60
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Home",
+     "key": "home",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navLinks>a:nth-of-type(1)",
+     "href": "http://localhost:8791/index.html",
+     "expanded": null,
+     "rect": [
+      347,
+      25,
+      104,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Code of Business Conduct",
+     "key": "code of business conduct",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navLinks>a:nth-of-type(2)",
+     "href": "https://secure.ethicspoint.com/domain/en/link.asp?link=https://www.coca-colacompany.com/policies-and-practices/legal-and-practices/code-of-business-conduct",
+     "expanded": null,
+     "rect": [
+      450,
+      25,
+      268,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Privacy Policy",
+     "key": "privacy policy",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navLinks>a:nth-of-type(3)",
+     "href": "https://secure.ethicspoint.com/domain/media/en/gui/51294/privacy.pdf",
+     "expanded": null,
+     "rect": [
+      719,
+      25,
+      166,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "FAQs",
+     "key": "faqs",
+     "role": "link",
+     "kind": "link",
+     "sel": "#navLinks>a:nth-of-type(4)",
+     "href": "http://localhost:8791/faq.html",
+     "expanded": null,
+     "rect": [
+      885,
+      25,
+      97,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#epLangButton",
+     "expanded": "false",
+     "rect": [
+      1175,
+      0,
+      15,
+      50
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "English",
+          "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "العربية",
+          "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "বাংলা",
+          "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Deutsch",
+          "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Español",
+          "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Français (France)",
+          "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "हिंदी",
+          "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Indonesia",
+          "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "日本語",
+          "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ខេមរភាសា",
+          "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "한국어",
+          "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Bahasa Melayu",
+          "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ဗမာစာ",
+          "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "नेपाली",
+          "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Polski",
+          "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Português",
+          "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Русский",
+          "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "සිංහල",
+          "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ไทย",
+          "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Türkçe",
+          "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "اردو",
+          "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Tiếng Việt",
+          "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "中文 (简体)",
+          "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294"
+         }
+        ],
+        "headings": [
+         "Choose your preferred language"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "close language selection"
+        ],
+        "options": 0,
+        "rect": [
+         72,
+         238,
+         1296,
+         405
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "English",
+          "href": "https://secure.ethicspoint.com/domain/en/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "العربية",
+          "href": "https://secure.ethicspoint.com/domain/ar/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "বাংলা",
+          "href": "https://secure.ethicspoint.com/domain/bn/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Deutsch",
+          "href": "https://secure.ethicspoint.com/domain/de/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Español",
+          "href": "https://secure.ethicspoint.com/domain/es/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Français (France)",
+          "href": "https://secure.ethicspoint.com/domain/fr/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "हिंदी",
+          "href": "https://secure.ethicspoint.com/domain/hi/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Indonesia",
+          "href": "https://secure.ethicspoint.com/domain/id/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "日本語",
+          "href": "https://secure.ethicspoint.com/domain/ja/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ខេមរភាសា",
+          "href": "https://secure.ethicspoint.com/domain/km/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "한국어",
+          "href": "https://secure.ethicspoint.com/domain/ko/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Bahasa Melayu",
+          "href": "https://secure.ethicspoint.com/domain/ms/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ဗမာစာ",
+          "href": "https://secure.ethicspoint.com/domain/my/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "नेपाली",
+          "href": "https://secure.ethicspoint.com/domain/ne/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Polski",
+          "href": "https://secure.ethicspoint.com/domain/pl/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Português",
+          "href": "https://secure.ethicspoint.com/domain/pt/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Русский",
+          "href": "https://secure.ethicspoint.com/domain/ru/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "සිංහල",
+          "href": "https://secure.ethicspoint.com/domain/si/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "ไทย",
+          "href": "https://secure.ethicspoint.com/domain/th/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Türkçe",
+          "href": "https://secure.ethicspoint.com/domain/tr/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "اردو",
+          "href": "https://secure.ethicspoint.com/domain/ur/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "Tiếng Việt",
+          "href": "https://secure.ethicspoint.com/domain/vi/report_custom.asp?clientid=51294"
+         },
+         {
+          "text": "中文 (简体)",
+          "href": "https://secure.ethicspoint.com/domain/zhs/report_custom.asp?clientid=51294"
+         }
+        ],
+        "headings": [
+         "Choose your preferred language"
+        ],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "close language selection"
+        ],
+        "options": 0,
+        "rect": [
+         72,
+         238,
+         1296,
+         405
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "close language selection",
+       "key": "close language selection",
+       "role": "toggle",
+       "kind": "locale",
+       "sel": "#epLangDrop>button",
+       "expanded": null,
+       "rect": [
+        82,
+        238,
+        20,
+        34
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 25
+        },
+        "key": {
+         "opened": false,
+         "hides": 25
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [],
+   "states": 2,
+   "truncated": null,
+   "loads": 1,
+   "requests": 13,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

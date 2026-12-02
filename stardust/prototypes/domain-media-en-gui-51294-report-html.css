@@ -1,0 +1,49 @@
+/* report-options — two report cards (replica). Values lifted from ciCLIENT.css
+   (.containReport, section.flex, .col-50, #reportSection, .red). Canon chrome imported unchanged. */
+.containReport { margin: 0 auto; max-width: 1400px; min-height: 100vh; }
+.containReport a { color: var(--cc-black); }
+.containReport h2 {
+  color: var(--cc-black);
+  padding: 20px;
+  border-radius: 220px;
+  width: 110%;
+  margin-left: -30px;
+  text-align: center;
+}
+.containReport h2:lang(ar), .containReport h2:lang(ur) { width: 110% !important; margin-left: unset; margin-right: -30px; }
+
+.containReport section.flex { display: flex; padding: 20px 0; }
+.containReport .col-50 { padding: 10px 25px; width: 46%; }
+
+.report-card {
+  margin: 0 auto 20px;
+  background-color: var(--cc-white);
+  color: var(--cc-black);
+  border-radius: var(--cc-radius);
+  text-align: center;
+}
+
+.red { background-color: #F40000; border-radius: 50px; display: inline-block; text-align: center; }
+.containReport .red a {
+  text-decoration: none;
+  color: var(--cc-white);
+  font-size: 16px;
+  font-family: var(--cc-font);
+  padding: 10px 80px;
+  display: inline-block;
+  border-radius: 50px;
+}
+
+@media (max-width: 1024px) {
+  .containReport { display: flex; flex-direction: column; padding: 10px; width: auto; }
+  .containReport section.flex { flex-direction: column; }
+  .containReport .col-50 { width: 80%; margin-bottom: 20px; }
+}
+@media (max-width: 768px) {
+  .containReport .col-50 { width: 100%; }
+}
+
+/* Chrome compensation (back-port candidate): on report/faq/compliance the live #epNAVEXFooter
+   carries no .contain class (index does), so below 1024px the footer table is not inset by the
+   90% container. Canon markup is pasted unchanged; neutralise .contain here. */
+body.report #epNAVEXFooter { width: auto; margin: 0; }

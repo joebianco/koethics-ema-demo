@@ -1,0 +1,39 @@
+unit-geometry @ 360px, tol 4px — https://secure.ethicspoint.com/domain/media/en/gui/51294/faq.html vs http://localhost:8791/domain-media-en-gui-51294-faq-html-proposed.html
+unit 1 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,197 274×97 vs served 43,197 274×97 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "what is ethicspoint?" | 24,25 186×48 | 24,25 186×48 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,294 274×121 vs served 43,294 274×121 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "can i remain anonymous if i file a r" | 24,25 186×72 | 24,25 186×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,415 274×121 vs served 43,415 274×121 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "what happens when i report a concern" | 24,25 186×72 | 24,25 186×72 | 0 | 0 | 0 | 0 | ✓ |
+unit 4 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,536 274×145 vs served 43,536 274×145 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "how long does the investigation proc" | 24,25 186×96 | 24,25 186×96 | 0 | 0 | 0 | 0 | ✓ |
+unit 5 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,681 274×169 vs served 43,681 274×169 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "will i be informed about the outcome" | 24,25 186×120 | 24,25 186×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 6 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,850 274×193 vs served 43,850 274×193 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "what protections are in place agains" | 24,25 186×144 | 24,25 186×144 | 0 | 0 | 0 | 0 | ✓ |
+unit 7 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,1043 274×169 vs served 43,1043 274×169 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "what if i lose my report key or forg" | 24,25 186×120 | 24,25 186×120 | 0 | 0 | 0 | 0 | ✓ |
+unit 8 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,1212 274×73 vs served 43,1212 274×73 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "privacy notices" | 24,25 186×24 | 24,25 186×24 | 0 | 0 | 0 | 0 | ✓ |
+unit 9 of faq-rows (required) div.faq > div=.faq > .faq-item: origin 43,1285 274×98 vs served 43,1285 274×98 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "what is codegpt?" | 24,25 186×48 | 24,25 186×48 | 0 | 0 | 0 | 0 | ✓ |
+Units: 9 compared; elements within 9, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/domain-media-en-gui-51294-faq-html-360/units-iter1.json

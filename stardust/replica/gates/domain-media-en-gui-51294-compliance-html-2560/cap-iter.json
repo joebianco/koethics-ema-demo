@@ -1,0 +1,309 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-01T00:12:05.583Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+      "http://localhost:8791/domain-media-en-gui-51294-compliance-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://secure.ethicspoint.com/domain/media/en/gui/51294/compliance.html",
+    "http://localhost:8791/domain-media-en-gui-51294-compliance-html-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.compliance > main.containReport",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 1400
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "body.compliance > main.containReport",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "#complianceSection",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#complianceSection > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "#complianceSection",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#complianceSection > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "#complianceSection",
+        "tier": 2,
+        "share": 0.25,
+        "section": 1,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#complianceSection > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 1,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "#complianceSection",
+        "tier": 2,
+        "share": 0.25,
+        "section": 1,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "#complianceSection > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 1,
+        "w1": 392,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.compliance > main.containReport > section.flex",
+        "px": 448,
+        "capSelector": "#complianceSection"
+      },
+      {
+        "index": 1,
+        "selector": "body.compliance > main.containReport > section.flex",
+        "px": 448,
+        "capSelector": "#complianceSection"
+      }
+    ],
+    "shellMaxWidth": 1400,
+    "contentMaxWidth": 1400,
+    "contentFrom": "shell",
+    "maxCap": 1400,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 26
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.compliance > main.containReport",
+      "isBody": false,
+      "leaves": 4,
+      "w2": 1400
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1400,
+        "via": "max-width",
+        "selector": "body.compliance > main.containReport",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1400,
+        "maxWidth": "1400px"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "body.compliance > main.containReport > section.flex > div.col-33.tile",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "main.containReport > section.flex > div.col-33.tile > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "body.compliance > main.containReport > section.flex > div.col-33.tile",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "main.containReport > section.flex > div.col-33.tile > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 0,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "body.compliance > main.containReport > section.flex > div.col-33.tile",
+        "tier": 2,
+        "share": 0.25,
+        "section": 1,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "main.containReport > section.flex > div.col-33.tile > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 1,
+        "w1": 392,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 448,
+        "via": "fixed",
+        "selector": "body.compliance > main.containReport > section.flex > div.col-33.tile",
+        "tier": 2,
+        "share": 0.25,
+        "section": 1,
+        "w1": 448,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 392,
+        "via": "fixed",
+        "selector": "main.containReport > section.flex > div.col-33.tile > a",
+        "tier": 3,
+        "share": 0.25,
+        "section": 1,
+        "w1": 392,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.compliance > main.containReport > section.flex",
+        "px": 448,
+        "capSelector": "body.compliance > main.containReport > section.flex > div.col-33.tile"
+      },
+      {
+        "index": 1,
+        "selector": "body.compliance > main.containReport > section.flex",
+        "px": 448,
+        "capSelector": "body.compliance > main.containReport > section.flex > div.col-33.tile"
+      }
+    ],
+    "shellMaxWidth": 1400,
+    "contentMaxWidth": 1400,
+    "contentFrom": "shell",
+    "maxCap": 1400,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 26
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1400px = build 1400px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "448px = 448px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "448px = 448px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/domain-media-en-gui-51294-compliance-html-2560/cap-iter.json"
+}

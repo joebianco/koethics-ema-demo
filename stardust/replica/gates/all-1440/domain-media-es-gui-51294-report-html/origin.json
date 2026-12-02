@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/report.html",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/domain-media-es-gui-51294-report-html",
+    "capturedAt": "2026-12-01T01:36:57.417Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/domain-media-es-gui-51294-report-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-01T01:54:08.521Z"
+}

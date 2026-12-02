@@ -1,0 +1,1408 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-01T01:55:50.638Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://secure.ethicspoint.com/domain/media/es/gui/51294/faq.html",
+  "at": "2026-12-01T01:55:50.425Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1204,
+  "root": "main.contain",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > div#navBg > a.logo.contain",
+    "x": 10,
+    "y": 10,
+    "w": 150,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 347,
+    "y": 26,
+    "w": 92,
+    "h": 21,
+    "text": "inicio",
+    "href": "/domain/media/es/gui/51294/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 438,
+    "y": 19,
+    "w": 265,
+    "h": 36,
+    "text": "código de conducta comercial",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 703,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "política de privacidad",
+    "href": "/domain/media/es/gui/51294/privacy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div.nav-links > a",
+    "x": 906,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "preguntas frecuentes",
+    "href": "/domain/media/es/gui/51294/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-links > div.resources > p",
+    "x": 1110,
+    "y": 22,
+    "w": 137,
+    "h": 30,
+    "text": "Hacer una pregunta"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "header.fill > h1#speak",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 28,
+    "level": 1,
+    "text": "no se quede callado. su voz es importante."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "main.contain > div.col-100.faq > h1",
+    "x": 245,
+    "y": 148,
+    "w": 950,
+    "h": 38,
+    "level": 1,
+    "text": "preguntas frecuentes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 211,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué es ethicspoint?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 288,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿puedo permanecer anónimo si presento una denuncia?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 365,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué sucede cuando denuncio una inquietud?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 442,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿cuánto dura el proceso de investigación?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 519,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿se me informará el resultado de una investigación?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 596,
+    "w": 854,
+    "h": 56,
+    "level": 2,
+    "text": "¿qué protecciones se encuentran implementadas contra las represalias por denunciar una irregularidad?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 701,
+    "w": 854,
+    "h": 56,
+    "level": 2,
+    "text": "¿qué pasa si pierdo la clave de denuncia u olvido la contraseña que creé?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 806,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "avisos de privacidad"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.col-100.faq > div > h2.expand-button.expand-button-closed",
+    "x": 269,
+    "y": 883,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué es codegpt?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer.fill > p#epAttention",
+    "x": 220,
+    "y": 1096,
+    "w": 1000,
+    "h": 54,
+    "text": "Este sitio es mantenido por un agente externo independiente con el propósito de "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 220,
+    "y": 1170,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.privacypolicy > a",
+    "x": 698,
+    "y": 1170,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.acceptableuse > a",
+    "x": 828,
+    "y": 1170,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.cookie > a",
+    "x": 983,
+    "y": 1170,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span.contactethicspoint > a.contactethicspoint",
+    "x": 1111,
+    "y": 1170,
+    "w": 99,
+    "h": 14,
+    "text": "contact navex",
+    "href": "/domain/en/contactus.asp"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 26,
+    "controls": 9,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--e13aac51--aemcoder.aem.live/domain/media/es/gui/51294/faq",
+  "at": "2026-12-01T01:55:50.003Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 1204,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header.fill > div#nav-bg > a.logo.contain",
+    "x": 10,
+    "y": 10,
+    "w": 150,
+    "h": 60,
+    "text": "the coca-cola company",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 347,
+    "y": 26,
+    "w": 92,
+    "h": 21,
+    "text": "inicio",
+    "href": "/domain/media/es/gui/51294/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 438,
+    "y": 19,
+    "w": 265,
+    "h": 36,
+    "text": "código de conducta comercial",
+    "href": "/domain/ES/link.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 703,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "política de privacidad",
+    "href": "/domain/media/es/gui/51294/privacy.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav.contain > div#nav-links > a",
+    "x": 906,
+    "y": 19,
+    "w": 203,
+    "h": 36,
+    "text": "preguntas frecuentes",
+    "href": "/domain/media/es/gui/51294/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#nav-links > div.resources > p",
+    "x": 1110,
+    "y": 22,
+    "w": 137,
+    "h": 30,
+    "text": "Hacer una pregunta"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ep-lang-container.contain > div#ep-lang > button#ep-lang-button",
+    "x": 1247,
+    "y": 0,
+    "w": 15,
+    "h": 50,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ep-lang-container.contain > div#ep-lang > button#ep-lang-button",
+    "x": 1247,
+    "y": 0,
+    "w": 15,
+    "h": 50,
+    "label": "elija su idioma preferido",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.header.block > div.site-header.fill > h1#no-se-quede-callado-su-voz-es-importante",
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 28,
+    "level": 1,
+    "text": "no se quede callado. su voz es importante."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-head > div > h2#preguntas-frecuentes",
+    "x": 245,
+    "y": 148,
+    "w": 950,
+    "h": 38,
+    "level": 2,
+    "text": "preguntas frecuentes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#qué-es-ethicspoint",
+    "x": 269,
+    "y": 211,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué es ethicspoint?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#puedo-permanecer-anónimo-si-presento-una-denuncia",
+    "x": 269,
+    "y": 288,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿puedo permanecer anónimo si presento una denuncia?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#qué-sucede-cuando-denuncio-una-inquietud",
+    "x": 269,
+    "y": 365,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué sucede cuando denuncio una inquietud?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#cuánto-dura-el-proceso-de-investigación",
+    "x": 269,
+    "y": 442,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿cuánto dura el proceso de investigación?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#se-me-informará-el-resultado-de-una-investigación",
+    "x": 269,
+    "y": 519,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿se me informará el resultado de una investigación?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#qué-protecciones-se-encuentran-implementadas-contra-las-represalias-por-denunciar-una-irregularidad",
+    "x": 269,
+    "y": 596,
+    "w": 854,
+    "h": 56,
+    "level": 2,
+    "text": "¿qué protecciones se encuentran implementadas contra las represalias por denunciar una irregularidad?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#qué-pasa-si-pierdo-la-clave-de-denuncia-u-olvido-la-contraseña-que-creé",
+    "x": 269,
+    "y": 701,
+    "w": 854,
+    "h": 56,
+    "level": 2,
+    "text": "¿qué pasa si pierdo la clave de denuncia u olvido la contraseña que creé?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#avisos-de-privacidad",
+    "x": 269,
+    "y": 806,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "avisos de privacidad"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.faq-item.expand-closed > div.faq-question > h2#qué-es-codegpt",
+    "x": 269,
+    "y": 883,
+    "w": 854,
+    "h": 28,
+    "level": 2,
+    "text": "¿qué es codegpt?"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bottom-logo-mark > picture > img",
+    "x": 1145,
+    "y": 1006,
+    "w": 275,
+    "h": 50,
+    "text": "the coca-cola company",
+    "file": "media_162a9921f63c36735e8878faeed38a0402"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer.block > div.site-footer.fill > p#ep-attention",
+    "x": 220,
+    "y": 1096,
+    "w": 1000,
+    "h": 54,
+    "text": "Este sitio es mantenido por un agente externo independiente con el propósito de "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "tr > td > div.line1",
+    "x": 220,
+    "y": 1170,
+    "w": 423,
+    "h": 14,
+    "text": "Copyright © 2000-2026 NAVEX Global, Inc. All Rights Reserved."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 698,
+    "y": 1170,
+    "w": 119,
+    "h": 14,
+    "text": "privacy statement",
+    "href": "/privacy-statement"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 828,
+    "y": 1170,
+    "w": 143,
+    "h": 14,
+    "text": "acceptable use policy",
+    "href": "/domain/en/acceptableuse.asp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 983,
+    "y": 1170,
+    "w": 117,
+    "h": 14,
+    "text": "cookie statement",
+    "href": "/cookie-statement/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.line2 > span > a",
+    "x": 1111,
+    "y": 1170,
+    "w": 99,
+    "h": 14,
+    "text": "contact navex",
+    "href": "/domain/en/contactus.asp"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 26,
+    "controls": 10,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "preguntas frecuentes",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "¿qué es ethicspoint?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "¿puedo permanecer anónimo si presento una denuncia?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "¿qué sucede cuando denuncio una inquietud?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "¿cuánto dura el proceso de investigación?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "¿se me informará el resultado de una investigación?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "¿qué protecciones se encuentran implementadas contra las represalias por denunciar una irregularidad?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "¿qué pasa si pierdo la clave de denuncia u olvido la contraseña que creé?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "avisos de privacidad",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "¿qué es codegpt?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 362,
+    "y": 29,
+    "w": 37,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 22,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 37,
+    "w": 68,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 22,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 37,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 22,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 37,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 22,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 37,
+    "w": 64,
+    "h": 15
+   },
+   {
+    "x": 545,
+    "y": 80,
+    "w": 351,
+    "h": 18
+   },
+   {
+    "x": 245,
+    "y": 148,
+    "w": 290,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 211,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 288,
+    "w": 747,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 365,
+    "w": 613,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 442,
+    "w": 566,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 519,
+    "w": 700,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 596,
+    "w": 804,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 624,
+    "w": 594,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 701,
+    "w": 847,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 729,
+    "w": 130,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 806,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 883,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 222,
+    "y": 1106,
+    "w": 75,
+    "h": 17
+   },
+   {
+    "x": 297,
+    "y": 1106,
+    "w": 922,
+    "h": 17
+   },
+   {
+    "x": 482,
+    "y": 1123,
+    "w": 475,
+    "h": 17
+   },
+   {
+    "x": 230,
+    "y": 1170,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 698,
+    "y": 1170,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 818,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 828,
+    "y": 1170,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 972,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 983,
+    "y": 1170,
+    "w": 117,
+    "h": 14
+   },
+   {
+    "x": 1100,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 1111,
+    "y": 1170,
+    "w": 99,
+    "h": 14
+   }
+  ],
+  "eds": [
+   {
+    "x": 362,
+    "y": 29,
+    "w": 37,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 22,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 453,
+    "y": 37,
+    "w": 68,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 22,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 718,
+    "y": 37,
+    "w": 74,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 22,
+    "w": 72,
+    "h": 15
+   },
+   {
+    "x": 921,
+    "y": 37,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 22,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 1110,
+    "y": 37,
+    "w": 64,
+    "h": 15
+   },
+   {
+    "x": 545,
+    "y": 80,
+    "w": 351,
+    "h": 18
+   },
+   {
+    "x": 245,
+    "y": 148,
+    "w": 290,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 211,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 288,
+    "w": 747,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 365,
+    "w": 613,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 442,
+    "w": 566,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 519,
+    "w": 700,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 596,
+    "w": 804,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 624,
+    "w": 594,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 701,
+    "w": 847,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 729,
+    "w": 130,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 806,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 269,
+    "y": 883,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 222,
+    "y": 1106,
+    "w": 71,
+    "h": 17
+   },
+   {
+    "x": 297,
+    "y": 1106,
+    "w": 922,
+    "h": 17
+   },
+   {
+    "x": 482,
+    "y": 1123,
+    "w": 475,
+    "h": 17
+   },
+   {
+    "x": 230,
+    "y": 1170,
+    "w": 413,
+    "h": 14
+   },
+   {
+    "x": 698,
+    "y": 1170,
+    "w": 119,
+    "h": 14
+   },
+   {
+    "x": 818,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 828,
+    "y": 1170,
+    "w": 143,
+    "h": 14
+   },
+   {
+    "x": 972,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 983,
+    "y": 1170,
+    "w": 117,
+    "h": 14
+   },
+   {
+    "x": 1100,
+    "y": 1170,
+    "w": 11,
+    "h": 14
+   },
+   {
+    "x": 1111,
+    "y": 1170,
+    "w": 99,
+    "h": 14
+   }
+  ]
+ }
+}

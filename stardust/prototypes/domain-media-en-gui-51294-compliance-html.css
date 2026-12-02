@@ -1,0 +1,69 @@
+/* compliance-tools — compliance tiles (replica). Values lifted from ciCLIENT.css. */
+body.compliance {
+  background: url("assets/media/gradient-0bcb81cb.jpg") center top no-repeat;
+  background-size: cover;
+}
+
+.containReport { margin: 0 auto; max-width: 1400px; min-height: 100vh; }
+.containReport a { color: var(--cc-black); }
+
+section.flex { display: flex; padding: 20px 0; }
+.col-33 { display: inline-block; padding: 10px 25px; width: 32%; }
+
+/* tile: red-bordered card, icon, title → roll-text on hover */
+.col-33.tile {
+  font: normal 600 20px var(--cc-font);
+  margin: 0 auto;
+  background-color: var(--cc-white);
+  color: var(--cc-black);
+  border-radius: var(--cc-radius);
+  border: 3px solid var(--cc-red);
+  min-height: 190px;
+}
+.col-33.tile:lang(ru) { min-height: 200px; }
+.tile a { text-decoration: none; }
+.tile .title { display: block; text-align: center; font-size: 22px; width: 100%; }
+.tile .roll-text { display: none; text-align: center; font-size: 14px; line-height: 20px; width: 100%; }
+.tile a:hover .title { display: none; }
+.tile a:hover .roll-text { display: block; }
+
+.tile .icon {
+  margin: 0 auto -10px;
+  width: 80px;
+  height: 80px;
+  background: center / contain no-repeat;
+}
+.tile .yesNo { background-image: url("assets/media/yesNo-c53d25da.png"); }
+.tile .badge { background-image: url("assets/media/badge-9baee381.png"); }
+.tile .transparency { background-image: url("assets/media/transparency-d338024e.png"); }
+.tile .questions { background-image: url("assets/media/questions-013503c9.png"); }
+
+/* bottom logo: "Ethics & Compliance" variant (the source's check-logo rule has no selector dot, so that box stays unstyled) */
+.bottom-logo-ethics {
+  position: relative;
+  bottom: 10px;
+  left: 50px;
+  width: 275px;
+  height: 80px;
+  background: url("assets/media/ethics-c8086010.png") center / contain no-repeat;
+}
+.bottom-logo-ethics:lang(ar), .bottom-logo-ethics:lang(ur) { left: unset; right: 50px; }
+
+/* chrome compensation (back-port candidate): on this page the source footer's
+   #epNAVEXFooter carries no .contain class, so it spans the footer instead of the container */
+body.compliance #epNAVEXFooter { width: auto; margin: 0; }
+
+@media (max-width: 1024px) {
+  .flex { flex-direction: column; }
+  .containReport { display: flex; flex-direction: column; padding: 10px; width: auto; }
+  .col-33 { width: 100%; margin-bottom: 20px; }
+  .col-33.tile { margin-bottom: 10px; }
+  .bottom-logo-ethics { left: 0; }
+  .bottom-logo-ethics:lang(ar), .bottom-logo-ethics:lang(ur) { right: 0; left: unset; }
+}
+@media (max-width: 768px) {
+  .bottom-logo-ethics { width: 200px; }
+}
+@media (max-width: 480px) {
+  .bottom-logo-ethics { width: 150px; }
+}

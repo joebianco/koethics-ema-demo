@@ -1,0 +1,28 @@
+{
+  "pageType": "report-options",
+  "slug": "domain-media-en-gui-51294-report-html",
+  "liveUrl": "https://secure.ethicspoint.com/domain/media/en/gui/51294/report.html",
+  "prototype": "stardust/prototypes/domain-media-en-gui-51294-report-html-proposed.html",
+  "css": ["stardust/prototypes/shared/canon.css", "stardust/prototypes/domain-media-en-gui-51294-report-html.css"],
+  "js": ["stardust/prototypes/shared/chrome.js"],
+  "contentRoot": "main.containReport",
+  "units": "report-cards (n=2, required) declared in stardust/replica/units.json",
+  "widths": {
+    "1440": { "rounds": 2, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full: content-diff 0/0, visual-diff 0 flags, chrome-parity within tolerance, Clipped 0; iter2 post-motion pixel round 0.00%, dh 0)" },
+    "360": { "rounds": 2, "pixelAligned": 0.0, "dh": 0, "clipped": 0, "contentRed": 0, "contentLost": 0, "overflow": false, "verdict": "PASS (iter1 --full: content-diff 0/0, chrome-parity within tolerance, Clipped 0 (advisory horizontal 2 = footer table overflow, same as live), unit-geometry 2 units 0 off; iter2 post-motion pixel round 0.00%, dh 0)" }
+  },
+  "sourceSpecCompare": "exit 0 at 1440 and 360 before the first gate round (0 section deltas, 0 nodes off)",
+  "capProbe": "PASS at 2560 — 0 of 3 rows failed",
+  "chromeParity": "quiet at 1440 and 360 (gate --full chrome-parity within tolerance)",
+  "motion": {
+    "observed": "motion-observe live+build @1440 (hover .red a, .resources; click #epLangButton, .close-modal) and @360 (click .hamburger; hover .red a): no animations/transitions on live; class 'active' on .nav-links fired on live and matched on build (parity)",
+    "implemented": ["hamburger toggles .nav-links.active (shared chrome.js, parity)", "language modal open/close (shared chrome.js; build adds advisory .is-open class, live toggles inline display)"],
+    "dead": ["header scroll-morph", "hover .red a (no measured diff)", "hover .resources (display swap only, no animated property)", "#epLangButton / .close-modal (no sampled motion)"]
+  },
+  "residuals": [],
+  "passed": true,
+  "backPortCandidates": [
+    "Footer: live report/faq/compliance pages render <div id=\"epNAVEXFooter\"> WITHOUT class .contain (only index has it). Canon markup (pasted unchanged) carries .contain, which insets the footer table by 18px at <=1024px. Compensated per-archetype with `body.report #epNAVEXFooter { width: auto; margin: 0; }`. Back-port: make .contain on #epNAVEXFooter index-only in the canon markup, or move this override into canon keyed on a non-index body class."
+  ],
+  "notes": "Hidden/collapsed content check: the captured report HTML has no hidden phone-number section (ciPhoneNumbers3.js is loaded but renders nothing on this page); the initial state is the two visible cards only. Source duplicates id=\"reportSection\" on both cards — re-authored as class .report-card (values from #reportSection). The <br> between the sentence and the CTA pill is kept as in the source (it supplies the measured line gap). phone.html is not an in-scope page, so its link is absolute https://secure.ethicspoint.com/domain/media/en/gui/51294/phone.html; Report Online stays https://cocacola.intake.app.navexone.com/where. Header markup pasted unchanged from the index prototype (live report header identical: 108px @1440, 105px @360). Unity TTFs self-hosted as-is (proprietary — licensing alert for deploy)."
+}

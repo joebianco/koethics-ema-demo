@@ -1,0 +1,53 @@
+/*
+ * Portal intro — stardust/prototypes/index.css (.portal-intro, .instructions): the full-width
+ * row under the forms. The block also closes the source's #feature box (its 20px bottom
+ * margin inside the 20px-inset #mainContent column), as sections carry no spacing.
+ */
+.portal-intro {
+  margin: 2px 22px 22px;
+  padding: 1px;
+  color: var(--portal-text);
+}
+
+.portal-intro a {
+  color: var(--portal-link);
+}
+
+.portal-intro a:hover {
+  color: var(--portal-link-hover);
+}
+
+.portal-intro .portal-intro-tagline p {
+  margin: 0;
+  padding: 10px 10px 0;
+  line-height: normal;
+  color: var(--portal-orange-tag);
+  font-weight: bold;
+}
+
+.portal-intro .instructions {
+  padding: 30px 20px 20px;
+  font-family: arial, helvetica, sans-serif;
+  font-size: 9pt;
+  color: var(--portal-body-text);
+}
+
+.portal-intro .instructions p {
+  margin: 0;
+  padding: 0 0 10px;
+  line-height: 16px;
+}
+
+.portal-intro .instructions p + p {
+  margin-top: 10px;
+}
+
+.portal-intro .instructions ol {
+  margin: 12px 0;
+  padding: 0 0 0 40px;
+}
+
+.portal-intro .instructions li {
+  margin: 0;
+  padding: 0;
+}

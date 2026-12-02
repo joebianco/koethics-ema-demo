@@ -1,0 +1,142 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-01T02:13:53.515Z",
+  "origin": "https://main--e13aac51--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json"
+ },
+ "results": [
+  {
+   "feature": "portal organisation search form",
+   "id": "f-form-companyform",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × form#companyform input[name='CompanyName'] (min 1)",
+   "thirdParty": "privacy-policy.truste.com:200×1",
+   "ms": 3092,
+   "environmentLimit": null
+  },
+  {
+   "feature": "portal follow-up login form",
+   "id": "f-form-loginform",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × form#LoginForm input[name='password'] (min 1)",
+   "thirdParty": "privacy-policy.truste.com:200×1",
+   "ms": 2361,
+   "environmentLimit": null
+  },
+  {
+   "feature": "TRUSTe privacy seal link",
+   "id": "t-truste-seal",
+   "class": "T",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × a[href*='truste'] img (min 1)",
+   "thirdParty": "privacy-policy.truste.com:200×1",
+   "ms": 2357,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header Ask a Question flyout",
+   "id": "chrome-ask-a-question",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "2 × #ep-resources a (min 2)",
+   "thirdParty": "",
+   "ms": 2381,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header language chooser",
+   "id": "chrome-language-modal",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "23 × #ep-lang-modal a (min 23)",
+   "thirdParty": "",
+   "ms": 2355,
+   "environmentLimit": null
+  },
+  {
+   "feature": "mobile nav toggle",
+   "id": "chrome-hamburger",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × #nav-links (min 1)",
+   "thirdParty": "",
+   "ms": 2263,
+   "environmentLimit": null
+  },
+  {
+   "feature": "FAQ accordion",
+   "id": "faq-accordion",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "9 × .faq .faq-item (min 2)",
+   "thirdParty": "",
+   "ms": 2297,
+   "environmentLimit": null
+  },
+  {
+   "feature": "FAQ accordion",
+   "id": "faq-accordion",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "9 × .faq .faq-item (min 2)",
+   "thirdParty": "",
+   "ms": 2296,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tile hover roll text",
+   "id": "tile-roll-text",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × .hotline-banner a (min 2)",
+   "thirdParty": "",
+   "ms": 2305,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tile hover roll text",
+   "id": "tile-roll-text",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .compliance-tiles a (min 2)",
+   "thirdParty": "",
+   "ms": 2294,
+   "environmentLimit": null
+  },
+  {
+   "feature": "no uncaught errors",
+   "id": "page-errors",
+   "class": "M",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 9 page(s)",
+   "thirdParty": "",
+   "ms": 20827,
+   "environmentLimit": null
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+/* faq — accordion card (replica). Values lifted from ciCLIENT.css (.col-100, div.faq …, .faq h2, .faq .expand-button-*). */
+
+/* white card */
+.col-100 {
+  display: inline-block;
+  padding: 10px 25px;
+  width: 100%;
+  background-color: var(--cc-white);
+  color: var(--cc-black);
+  border-radius: var(--cc-radius);
+}
+.col-100 a { color: var(--cc-black); }
+
+/* rows (source: div.faq div) */
+.faq h1 { color: var(--cc-black); }
+.faq > .faq-item,
+.faq div.expand-text { padding: 1.5em; color: var(--cc-black); }
+.faq > .faq-item { border-top: 1px solid #d2d2d7; }
+.faq > .faq-item:last-of-type { border-bottom: 1px solid #d2d2d7; }
+
+/* question row */
+.faq h2 {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-right: 2em;
+  color: var(--cc-black);
+  cursor: pointer;
+}
+.faq h2:lang(ar) { margin-left: 2em; margin-right: 0; }
+.faq .expand-button-closed::after,
+.faq .expand-button-opened::after { color: grey; position: absolute; right: -1.25em; }
+.faq .expand-button-closed::after { content: '+'; }
+.faq .expand-button-opened::after { content: 'x'; }
+.faq .expand-button-closed:lang(ar)::after,
+.faq .expand-button-opened:lang(ar)::after { left: -1.25em; right: auto; }
+
+/* answer */
+.faq p { text-align: justify; }
+.faq .expand-text[hidden] { display: none; }
+
+/* Page-level chrome compensation (back-port candidate): the live FAQ footer's
+   #epNAVEXFooter carries no .contain (the hotline-home one does) — release the canon width. */
+.faq-page #epNAVEXFooter { width: auto; margin: 0; }
+
+@media (max-width: 768px) {
+  .faq h2 { font-size: 1.25em; text-align: left; }
+}

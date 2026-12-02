@@ -1,0 +1,263 @@
+[live-session] waiting to pace live navigations to secure.ethicspoint.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 29 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/domain-media-en-gui-51294-faq-html-360/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1358,
+  "textLen": 403,
+  "images": [
+   {
+    "src": "nglogo.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What is EthicsPoint?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Can I remain anonymous if I file",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What happens when I report a con",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How long does the investigation ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Will I be informed about the out",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What protections are in place ag",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What if I lose my Report Key or ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Privacy Notices",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What is CodeGPT?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "col-100",
+    "width": 324,
+    "left": 18
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1358,
+  "textLen": 403,
+  "images": [
+   {
+    "src": "nglogo-f70db50b.png",
+    "natural": "151x33",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Frequently Asked Questions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What is EthicsPoint?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Can I remain anonymous if I file",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What happens when I report a con",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How long does the investigation ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Will I be informed about the out",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What protections are in place ag",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What if I lose my Report Key or ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Privacy Notices",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What is CodeGPT?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "UnityBold",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   },
+   {
+    "sel": "faq-item",
+    "width": 274,
+    "left": 43
+   }
+  ]
+ }
+}
