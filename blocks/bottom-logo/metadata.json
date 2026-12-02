@@ -1,0 +1,16 @@
+{
+  "variantName": "bottom-logo",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Brand logo mark in a row above a rainbow-coloured horizontal rule; the mark sits at the end of the row by default, or at the start with a taller box.",
+  "contentPattern": "One cell holding the logo image (with alt text).",
+  "options": [
+    {
+      "class": "start",
+      "label": "Start"
+    }
+  ],
+  "usage": "Sign-off logo and rainbow rule at the bottom of every hotline page (home, FAQ, compliance tools, report options).",
+  "reuseGuidance": "Reuse for any hotline page footer sign-off logo; use the start option when the mark should sit on the left.",
+  "memberVariantIds": []
+}

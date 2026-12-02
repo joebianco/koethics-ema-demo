@@ -1,0 +1,10 @@
+{
+  "sites": {
+    "koethics-ema-demo": {
+      "previewOrg": "joebianco",
+      "previewSite": "koethics-ema-demo",
+      "contentHostUrl": "https://content.da.live/joebianco/koethics-ema-demo/"
+    }
+  },
+  "type": "da"
+}

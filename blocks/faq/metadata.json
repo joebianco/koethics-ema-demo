@@ -1,0 +1,11 @@
+{
+  "variantName": "faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "White card with a title and an accordion of questions; each question toggles its answer with a + / x marker, collapsed by default.",
+  "contentPattern": "Optional first row with only a heading (card title), then one row per question: question heading | answer paragraphs (or a single cell with the heading followed by the answer).",
+  "options": [],
+  "usage": "Hotline FAQ page questions and answers.",
+  "reuseGuidance": "Reuse for any expandable question/answer list.",
+  "memberVariantIds": []
+}

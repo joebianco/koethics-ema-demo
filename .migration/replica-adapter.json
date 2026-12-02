@@ -1,0 +1,102 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "0.49.0",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://secure.ethicspoint.com/",
+  "previewBase": "https://main--e13aac51--aemcoder.aem.live/domain/media/en/gui/51294/compliance",
+  "convertedAt": "2026-12-02T21:25:45.877Z",
+  "counts": {
+    "pages": 9,
+    "templates": 5,
+    "blockVariants": 7
+  },
+  "templateNames": {
+    "domain-media-en-gui-51294-compliance-html": {
+      "name": "compliance-tools",
+      "description": "Hotline compliance tools page with linked tool tiles (EN/ES)."
+    },
+    "domain-media-en-gui-51294-faq-html": {
+      "name": "faq",
+      "description": "Hotline frequently asked questions page with an expandable Q&A list (EN/ES)."
+    },
+    "domain-media-en-gui-51294-index-html": {
+      "name": "hotline-home",
+      "description": "Hotline home page with primary action tiles (EN/ES)."
+    },
+    "domain-media-en-gui-51294-report-html": {
+      "name": "report-options",
+      "description": "Report options page with online and phone reporting cards (EN/ES)."
+    },
+    "index": {
+      "name": "homepage",
+      "description": "NAVEX incident reporting portal homepage with company search and reporter login forms."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-02T21:26:19.515Z",
+    "pages": [
+      {
+        "slug": "secure_ethicspoint_com--7a04ccb1",
+        "captured": 2,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_en_gui_51294_compliance_html--659cb608",
+        "captured": 2,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/en/gui/51294/compliance"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_en_gui_51294_faq_html--e63f1288",
+        "captured": 1,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/en/gui/51294/faq"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_en_gui_51294_index_html--96ebdeb2",
+        "captured": 1,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/en/gui/51294"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_en_gui_51294_report_html--a7fc28d2",
+        "captured": 1,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/en/gui/51294/report"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_es_gui_51294_compliance_html--b34d3b42",
+        "captured": 0,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/es/gui/51294/compliance"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_es_gui_51294_faq_html--07ed5cd8",
+        "captured": 0,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/es/gui/51294/faq"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_es_gui_51294_index_html--8bb467b1",
+        "captured": 0,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/es/gui/51294"
+      },
+      {
+        "slug": "secure_ethicspoint_com_domain_media_es_gui_51294_report_html--37d962e5",
+        "captured": 0,
+        "total": 2,
+        "url": "https://aem-20261202--koethics-ema-demo--joebianco.aem.page/domain/media/es/gui/51294/report"
+      }
+    ],
+    "variants": {
+      "total": 7,
+      "cropped": 7
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "portal-forms",
+  "baseBlock": "columns",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Two side-by-side forms (company search and reporter login) with labelled inputs and a submit button.",
+  "contentPattern": "One row per form, one cell each: a heading (form title), one paragraph per field label, and a link paragraph whose href is the form action and text the submit label.",
+  "options": [],
+  "usage": "NAVEX portal homepage forms posting to the EthicsPoint service.",
+  "reuseGuidance": "Only for the known EthicsPoint actions (report_company.asp, login_reporter.asp); other links render the content without a form.",
+  "memberVariantIds": []
+}

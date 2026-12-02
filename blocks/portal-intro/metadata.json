@@ -1,0 +1,11 @@
+{
+  "variantName": "portal-intro",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Tagline paragraph followed by reporting instructions text and an ordered list.",
+  "contentPattern": "A row with a single paragraph (tagline), then rows with paragraphs and/or an ordered list (instructions).",
+  "options": [],
+  "usage": "Tagline and reporting instructions under the portal forms on the NAVEX homepage.",
+  "reuseGuidance": "Reuse for an intro tagline plus step-by-step instructions.",
+  "memberVariantIds": []
+}
